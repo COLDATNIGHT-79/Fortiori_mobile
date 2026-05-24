@@ -1,0 +1,10 @@
+__pycache__/
+savegame.json
+stats.json
+build
+dist
+settings.txt
+*.zip
+*.cache
+__pycache__
+dating_run.json

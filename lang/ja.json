@@ -1,0 +1,1920 @@
+{
+    "ui": {
+        "multiply": "マルチプライ（掛ける）",
+        "ok": "OK",
+        "back": "戻る",
+        "menu": "メニュー",
+        "continue": "コンティニュー",
+        "hide_ui": "UIを隠す",
+        "run_history": "ラン履歴",
+        "settings": "設定",
+        "help": "ヘルプ",
+        "main_menu": "メインメニュー",
+        "resume": "再開",
+        "basic_controls": "基本操作",
+        "advanced": "上級者向け",
+        "how_to_win": "勝利条件",
+        "endless_mode": "エンドレスモード",
+        "play": "プレイ",
+        "new_game": "ニューゲーム",
+        "challenges": "チャレンジ",
+        "options": "オプション",
+        "credits": "クレジット",
+        "exit": "終了",
+        "stats": "戦績",
+        "index": "図鑑",
+        "wallpaper": "壁紙",
+        "date": "デート",
+        "start_challenge": "チャレンジを開始",
+        "start_new_game": "ニューゲームを開始",
+        "normal": "ノーマル",
+        "bossless_run": "ボス無しラン",
+        "chill_mode": "チルモード",
+        "apply_changes": "変更を適用",
+        "video": "ビデオ",
+        "audio": "オーディオ",
+        "graphics": "グラフィック",
+        "interface": "インターフェース",
+        "controller": "コントローラー",
+        "awesome": "ヤバい！最高！",
+        "unlock_all_themes": "全テーマをアンロック",
+        "sold": "SOLD",
+        "locked": "ロック",
+        "buffs_label": "バフ ({count})",
+        "show_buffs": "表示: バフ",
+        "show_debuffs": "表示: デバフ",
+        "score_text": "スコア:",
+        "last_product": "前回の積:",
+        "select_play_style": "プレイスタイルを選択",
+        "challenge": "チャレンジ: {name}",
+        "normal_run": "ノーマルラン",
+        "theme_label": "テーマ: {theme}",
+        "operation_label": "演算: {op}",
+        "how_to_play": "遊び方",
+        "the_goal": "ゲームの目的",
+        "ultimate_victory": "完全勝利",
+        "card_milestones": "カード・マイルストーン",
+        "tapping_holding": "タップ、ホールド＆スクロール",
+        "help_1": "- タップ [左クリック]: カードを左クリックして数値を増やします。ただし、タップするたびにカードが壊れるリスクも上がります。\n- ホールド [左クリック]: 「スプリット」を持っている場合、カードを2秒間長押しすると数値を2つの新しいカードに分割できます。\n- 詳細 [右クリック]: カードを右クリックして、数値、ライフ、アクティブな効果などの詳細ステータスを確認します。\n- スクロール: 重なっているカード（スタック）の上でマウスホイールを使うと、カードを切り替えられます。",
+        "help_2": "スコアが10の累乗（10、100、1000など）に達するたびに、新しいカードを獲得するチャンスがあります。\n- 最初の13マイルストーンまでは確定で獲得できます。\n- 13を過ぎると、クリアするたびに50%の確率で新しいカードを獲得します。\n- 3番目のマイルストーン（スコア > 1,000）以降、この方法で獲得したカードはライフ0で追加されるため、非常にリスキーになります！",
+        "help_3": "ゲームを進めるには、カードを掛け合わせた「積」が現在のスコアよりも大きくなければなりません。\n積がスコア以下になった場合、ゲームオーバーになります。",
+        "help_4": "ゲームに勝利するには、マップのタイムライン上に現れる5体のボスをすべて倒す必要があります。",
+        "setup_new_game": "新規ゲームのセットアップ",
+        "from": "from",
+        "79games": "79GAMES",
+        "with_love": "愛をこめて <3",
+        "select_game_mode": "ゲームモードの選択",
+        "total_games_played": "総プレイ回数: {count}",
+        "total_games_won": "総勝利回数: {count}",
+        "status_completed": "ステータス: クリア済",
+        "status_incomplete": "ステータス: 未クリア",
+        "run_history_title": "ラン履歴",
+        "no_history": "デバフやボスの結果はまだ記録されていません。",
+        "coins_tooltip": "現在持っているコインの量です。",
+        "splits_tooltip": "スプリットを使うと、カードを長押しして複製できます。",
+        "turn_tooltip": "現在のターン数です。",
+        "add": "追加",
+        "hold_to_split": "長押ししてカードを分割",
+        "rmb_to_learn_more": "[右クリック]で詳細を確認",
+        "score_tooltip": "これが現在のスコアです。次の積がこれより低くならないようにしましょう！",
+        "last_product_tooltip": "これが前回の掛け算の値です。",
+        "click_to_continue": "クリックしてコンティニュー",
+        "click_to_continue_ellipsis": "クリックしてコンティニュー...",
+        "click_to_exit": "クリックして終了",
+        "time_to_play": "プレイ時間: {theme_text}",
+        "impress_iori": "スコア {threshold} 以上を出して伊織を驚かせよう！",
+        "click_to_start": "クリックか任意のキーを押してスタート！",
+        "return_to_menu_q": "メニューに戻る？",
+        "yes": "はい",
+        "no": "いいえ",
+        "date_iori": "伊織とデート",
+        "ending_gallery_count": "エンディングギャラリー {unlocked}/{total}",
+        "click_ending_to_enlarge": "クリックでエンディングを拡大",
+        "hp_label": "HP:",
+        "turns_label": "ターン:",
+        "choose_debuff": "デバフを1つ選択",
+        "your_buffs": "所持バフ",
+        "hold_lmb_to_activate": "1.5秒間 [左クリック] を長押しして発動。",
+        "no_buffs_inventory": "インベントリにバフがありません。",
+        "paused": "ポーズ中",
+        "fortiori_title": "FORTIORI",
+        "ending_unlocked": "「{name}」をアンロック！ {count}/{total} エンディング",
+        "iori_name": "伊織",
+        "buff_name": "バフ",
+        "buffs_unlocked": "アンロック済みのバフ: {count}",
+        "compendium_buffs": "図鑑: バフ",
+        "compendium_debuffs": "図鑑: デバフ",
+        "show_buffs_toggle": "表示: バフ",
+        "show_debuffs_toggle": "表示: デバフ",
+        "dating_continue": "デートを続ける",
+        "dating_new": "新しいデート",
+        "dating_gallery": "ギャラリー",
+        "ending_together": "トゥギャザー",
+        "ending_image": "イメージ",
+        "ending_famous": "フェイマス",
+        "ending_lol": "草(LOL)",
+        "ending_fort_iori": "フォート・イオリ",
+        "ending_equality": "イクオリティ",
+        "ending_iam": "アイ・アム",
+        "ending_chaos": "カオス",
+        "card_stack_details": "カードスタック詳細 ({num_cards}枚)",
+        "card_value": "価値: {value}",
+        "card_lives": "ライフ: {lives}",
+        "card_risk": "破壊確率: {percentage}%",
+        "card_gift": "ランダム数値発動",
+        "card_shattering_in": "破壊まであと: {turns}ターン",
+        "card_frozen_now": "凍結中 (次ターンで破壊)",
+        "card_freezing_in": "凍結まであと: {turns}ターン",
+        "card_freezing_now": "凍結予定 (次ターン)",
+        "card_active_effects": "発動中の効果:",
+        "card_no_effects": "発動中の効果なし"
+    },
+    "game": {
+        "score_label": "スコア: {score}",
+        "turn_label": "ターン: {turn}",
+        "game_over": "ゲームオーバー",
+        "you_won": "クリア！",
+        "fortiori": "Fortiori",
+        "how_to_play": "遊び方",
+        "coins_tooltip": "現在持っているコインの量です。",
+        "splits_tooltip": "スプリットを使うと、カードを長押しして複製できます。",
+        "turn_tooltip": "現在のターン数です。",
+        "no_cards_life": "ライフを付与できるカードがありません！",
+        "no_cards_lives": "ライフを付与できるカードがありません！",
+        "plus_one_life": "+1 ライフ！",
+        "plus_ten_lives": "+10 ライフを分配！",
+        "boss_skip_token": "ボススキップトークンを獲得！",
+        "cannot_boss_fight": "ボス戦中は使用できません！",
+        "no_effect_turn_zero": "ターン0では効果がありません！",
+        "royal_pardon_anim": "ロイヤル・パードン！",
+        "cards_assimilated": "カードが同化しました！",
+        "no_deals": "取引できるカードがありません。",
+        "pudding_king_gift": "プリンキングからの贈り物！"
+    },
+    "stats": {
+        "title": "戦績",
+        "highest_score": "ハイスコア: {prefix}{score}",
+        "games_played": "総プレイ回数: {count}",
+        "games_won": "総勝利回数: {count}",
+        "bosses_defeated": "倒したボス: {count}",
+        "buffs_unlocked": "アンロック済みのバフ: {count}",
+        "challenges_completed": "クリアしたチャレンジ: {done}/{total}"
+    },
+    "credits": {
+        "title": "クレジット",
+        "designer": "ゲームデザインなど:",
+        "tester": "ゲームテスター:",
+        "font_used": "使用フォント:",
+        "assets_used": "3Dカバーのアセット:",
+        "soundtrack": "サウンドトラック:"
+    },
+    "compendium": {
+        "title_buffs": "図鑑: バフ",
+        "title_debuffs": "図鑑: デバフ",
+        "page": "ページ {current}/{total}"
+    },
+    "settings_labels": {
+        "title": "設定",
+        "resolution": "解像度: {res}",
+        "mode_fullscreen": "モード: フルスクリーン",
+        "mode_windowed": "モード: ウィンドウ",
+        "music_volume": "BGM音量",
+        "sfx_volume": "SE音量",
+        "menu_music": "メニューBGM: {track}",
+        "menu_music_1": "1 (デフォルト)",
+        "menu_music_2": "2 (オルタナティブ)",
+        "darkness": "暗さ",
+        "crt_lines": "CRTライン（ブラウン管風）",
+        "scroll_speed": "スクロール速度",
+        "background_color": "背景: カラー",
+        "background_black": "背景: 黒",
+        "silhouette_on": "シルエット: オン",
+        "silhouette_off": "シルエット: オフ",
+        "motion": "モーション: {mode}",
+        "text_size": "文字サイズ: {size}",
+        "readability_on": "読みやすいフォント: オン",
+        "readability_off": "読みやすいフォント: オフ",
+        "language": "言語: {lang}",
+        "controller_mapping": "コントローラー設定",
+        "ctrl_joystick": "左スティック: ゲーム内の移動",
+        "ctrl_lt": "左トリガー: クリック（選択）",
+        "ctrl_rt": "右トリガー: 右クリック",
+        "ctrl_shoulder": "ショルダーボタン: マウスホイール",
+        "ctrl_b": "B / ○ ボタン: キャンセル（戻る）"
+    },
+    "tutorial": {
+        "welcome": "Fortioriへようこそ :D クリックして進んでね。",
+        "multiply": "「マルチプライ（掛ける）」をクリックして何が起こるか見てみよう ,':)",
+        "waiting_for_score": "ワクワク :o",
+        "score": "結果が新しいスコアになったよ！ゲームを続けるには、次の積がこれより大きくないといけないから気をつけてね :O",
+        "tap_card": "それじゃあ、カードをタップ [左クリック] して数値を増やしてみよう :) または [右クリック] して詳細を見ることもできるよ。",
+        "split_gained": "「スプリット」を手に入れたよ！カードの上で [左クリック] を長押しすると分割できるんだ。",
+        "stack_created": "カードは重ね（スタック）られるよ！重なったカードの上で [スクロール] すると、カードを切り替えられるよ。",
+        "buff_gained": "バフを保存したよ！ボタンをクリックするか、TABキーを押してインベントリを開いてみて。",
+        "use_buff": "これがバフのインベントリ。バフを使うには、その上で [左クリック] を長押ししてね :)",
+        "pre_boss_warning": "注意！次のターンはボスが来るよ >:D",
+        "boss_hover_tip": "ボスの名前にカーソルを合わせるとギミックがわかるよ。ボスのHPをゼロにしよう！",
+        "post_boss_info": "これでFortioriの基本は全部マスターしたね！5体目のボスを倒すとエンドレスモードに入れるよ :D",
+        "finished": "これがFortioriだよ！特に深い世界観とかストーリーの考察はないから、ただ楽しんで！何か追加してほしいことがあったら教えてね :)"
+    },
+    "help": {
+        "tapping_holding": "タップ、ホールド＆スクロール",
+        "basic_text": "- タップ [左クリック]: カードを左クリックして数値を増やします。タップするたびに壊れるリスクも上がります。\n- ホールド [左クリック]: 「スプリット」を持っている場合、カードを2秒間長押しすると数値を2つの新しいカードに分割できます。\n- 詳細 [右クリック]: カードを右クリックして、数値、ライフ、アクティブな効果などの詳細ステータスを確認します。\n- スクロール: 重なっているカード（スタック）の上でマウスホイールを使うと、カードを切り替えられます。",
+        "card_milestones": "カード・マイルストーン",
+        "advanced_text": "スコアが10の累乗（10、100、1000など）に達するたびに、新しいカードを獲得するチャンスがあります。\n- 最初の13マイルストーンまでは確定で獲得できます。\n- 13を過ぎると、クリアするたびに50%の確率で新しいカードを獲得します。\n- 3番目のマイルストーン（スコア > 1,000）以降、この方法で獲得したカードはライフ0で追加されるため、非常にリスキーになります！",
+        "the_goal": "ゲームの目的",
+        "win_text_1": "ゲームを進めるには、カードを掛け合わせた「積」が現在のスコアよりも大きくなければなりません。\n積がスコア以下になった場合、ゲームオーバーになります。",
+        "ultimate_victory": "完全勝利",
+        "win_text_2": "ゲームに勝利するには、マップのタイムライン上に現れる5体のボスをすべて倒す必要があります。"
+    },
+    "challenges": {
+        "corn_road_name": "コーンロード",
+        "corn_road_desc": "20ターン生き残る。毎ターン、ランダムなデバフが適用される。",
+        "day_stalker_name": "デイストーカー",
+        "day_stalker_desc": "すべてのノーマルボスと戦い、最後にランダムなエンドゲームボス1体と戦う。",
+        "night_prowler_name": "ナイトプロウラー",
+        "night_prowler_desc": "ゲーム内のすべてのボスと連続で戦う。",
+        "weed_plants_name": "ウィード・プランツ",
+        "weed_plants_desc": "すべてのカードのリスクが+25%の状態で始まる。",
+        "you_are_done_name": "ユー・アー・ダン",
+        "you_are_done_desc": "新しいカードは一切獲得できない。",
+        "presents_mode_name": "ギフト 4 U",
+        "presents_mode_desc": "すべてのカードが50%の確率で「プレゼント」になる。プレゼントはランダムなボーナス値 (-3 ～ +3) を与える。",
+        "corn_road.name": "コーンロード",
+        "corn_road.desc": "20ターン生き残る。毎ターン、ランダムなデバフが適用される。",
+        "day_stalker.name": "デイストーカー",
+        "day_stalker.desc": "すべてのノーマルボスと戦い、最後にランダムなエンドゲームボス1体と戦う。",
+        "night_prowler.name": "ナイトプロウラー",
+        "night_prowler.desc": "ゲーム内のすべてのボスと連続で戦う。",
+        "weed_plants.name": "ウィード・プランツ",
+        "weed_plants.desc": "すべてのカードのリスクが+25%の状態で始まる。",
+        "you_are_done.name": "ユー・アー・ダン",
+        "you_are_done.desc": "新しいカードは一切獲得できない。",
+        "presents_mode.name": "ギフト 4 U",
+        "presents_mode.desc": "すべてのカードが50%の確率で「プレゼント」になる。プレゼントはランダムなボーナス値 (-3 ～ +3) を与える。"
+    },
+    "play_styles": {
+        "royal_desc": "クラシックなFortiori体験。",
+        "ancient_desc": "カード3枚とバフ1つでスタート。リスクの上昇は1%のみ。",
+        "synth_desc": "マップの空きノードがすべてランダムなイベントに置き換わる。",
+        "the_matrix_desc": "10枚のカードでスタート。これ以上カードは得られない。",
+        "frosty_desc": "カードは10ターン後に凍結し、さらに5ターン経つと砕ける。ライフを失った場合は凍結タイマーのみリセットされる。",
+        "the_stage_desc": "1枚のカードをタップすると、すべてのカードが同時にタップされる。",
+        "jungle_desc": "ショップなし、コインなし。純粋なプレイ体験。",
+        "flower_bed_desc": "ライフを持つカードは「掛け算」ではなく「足し算」になる。",
+        "mix_desc": "2つのランダムなスタイル（ロイヤルを除く）のゲームプレイとテーマを組み合わせる。",
+        "royal": "ロイヤル",
+        "ancient": "エンシェント",
+        "synth": "シンセ",
+        "the_matrix": "マトリックス",
+        "frosty_heights": "フロスティ",
+        "the_stage": "ザ・ステージ",
+        "jungle": "ジャングル",
+        "flower_bed": "フラワーベッド",
+        "mix": "ミックス",
+        "frosty_heights_desc": "カードは10ターン後に凍結し、さらに5ターン経つと砕ける。ライフを失った場合は凍結タイマーのみリセットされる。",
+        "Royal_desc": "クラシックなFortiori体験。",
+        "Ancient_desc": "カード3枚とバフ1つでスタート。リスクの上昇は1%のみ。",
+        "Synth_desc": "マップの空きノードがすべてランダムなイベントに置き換わる。",
+        "The Matrix_desc": "10枚のカードでスタート。これ以上カードは得られない。",
+        "Frosty Heights_desc": "カードは10ターン後に凍結し、さらに5ターン経つと砕ける。ライフを失った場合は凍結タイマーのみリセットされる。",
+        "The Stage_desc": "1枚のカードをタップすると、すべてのカードが同時にタップされる。",
+        "Jungle_desc": "ショップなし、コインなし。純粋なプレイ体験。",
+        "Flower Bed_desc": "ライフを持つカードは「掛け算」ではなく「足し算」になる。",
+        "Mix_desc": "2つのランダムなスタイル（ロイヤルを除く）のゲームプレイとテーマを組み合わせる。"
+    },
+    "unlock_hints": {
+        "royal": "デフォルトで解放済み。",
+        "ancient": "ゲームをプレイし続けると解放。",
+        "jungle": "2体の異なるボスを倒すと解放。",
+        "frosty_heights": "ハイスコア 8,848 を達成すると解放。",
+        "synth": "ハイスコア 384,400 を達成すると解放。",
+        "the_matrix": "ゲームをプレイし続けると解放。",
+        "the_stage": "ボスを2体倒し、バフを11回使用すると解放。",
+        "flower_bed": "ゲームをプレイし続けると解放。",
+        "mix": "初めてゲームをクリアすると解放。"
+    },
+    "shop": {
+        "buy_one_life": "+1 ライフ (3c)",
+        "buy_ten_lives": "+10 ライフ (25c)",
+        "buy_split": "+1 スプリット (8c)",
+        "buy_card": "+1 カード (12c)",
+        "skip_boss": "ボスをスキップ (50c)",
+        "reroll": "リロール (1c)"
+    },
+    "buff": {
+        "royal_pardon": {
+            "name": "ロイヤル・パードン"
+        },
+        "countryside_robbery": {
+            "name": "カントリーサイド・ロバリー"
+        },
+        "knighting_ceremony": {
+            "name": "ナイティング・セレモニー"
+        },
+        "divine_favor": {
+            "name": "アイ・プロミサー"
+        },
+        "foul_hooters": {
+            "name": "ファウル・フーターズ"
+        },
+        "breastfeeding": {
+            "name": "ブレストフィーディング"
+        },
+        "vaccine": {
+            "name": "ワクチン"
+        },
+        "amulet_of_warding": {
+            "name": "アミュレット・オブ・ウォーディング"
+        },
+        "its_a_boy": {
+            "name": "イッツ・ア・ボーイ"
+        },
+        "banner_of_unity": {
+            "name": "バナー・オブ・ユニティ"
+        },
+        "unwavering_loyalty": {
+            "name": "プリーズ・カムバック"
+        },
+        "master_blacksmith": {
+            "name": "リテラリー・ドラッグ"
+        },
+        "balls": {
+            "name": "ユー・メイド・ミー"
+        },
+        "peenur": {
+            "name": "ラブ・ユー"
+        },
+        "veteran_warrior": {
+            "name": "ザ・スリーナイツ"
+        },
+        "harnessing_fear": {
+            "name": "ハーネシング・フィア"
+        },
+        "war_bonds": {
+            "name": "ウォーボンド"
+        },
+        "leg_day": {
+            "name": "レッグ・デイ"
+        },
+        "shield_wall": {
+            "name": "シールド・ウォール"
+        },
+        "pudding_king": {
+            "name": "プリン・キング"
+        },
+        "guardian_angel": {
+            "name": "アイホープ・ディスワークス"
+        },
+        "cookie_clicker": {
+            "name": "クッキークリッカー"
+        },
+        "four_of_a_kind": {
+            "name": "イッツ・ファンタスティック！"
+        },
+        "time_travel": {
+            "name": "タイムトラベル"
+        },
+        "asmongold": {
+            "name": "アスモンゴールド"
+        },
+        "three_fools": {
+            "name": "スリー・イディオッツ"
+        },
+        "gripping_tale": {
+            "name": "グリッピング・テイル"
+        },
+        "for_those_who_come_after": {
+            "name": "フォー・ゾーズ・フー・カム・アフター"
+        },
+        "this_ffffire": {
+            "name": "ディス・ファッファファイア"
+        },
+        "reboot": {
+            "name": "リブート"
+        },
+        "nrg_drink": {
+            "name": "エナジードリンク"
+        },
+        "card_assimilation": {
+            "name": "カード・アッシミレーション"
+        },
+        "jesters_folly": {
+            "name": "ジェスターズ・フォリー"
+        },
+        "equalizer": {
+            "name": "イコライザー"
+        },
+        "siphon": {
+            "name": "サイフォン"
+        },
+        "chain_reaction": {
+            "name": "チェーンリアクション"
+        },
+        "value_inversion": {
+            "name": "バリュー・インバージョン"
+        },
+        "odd_job": {
+            "name": "オッドジョブ"
+        },
+        "fibonacci_sequence": {
+            "name": "フィボナッチ・シーケンス"
+        },
+        "perfect_squares": {
+            "name": "パーフェクト・スクエア"
+        },
+        "the_underdog": {
+            "name": "ジ・アンダードッグ"
+        },
+        "life_for_power": {
+            "name": "ライフ・フォー・パワー"
+        },
+        "gamblers_charm": {
+            "name": "ギャンブラーズ・チャーム"
+        },
+        "divine_shield": {
+            "name": "ディバインシールド"
+        },
+        "last_stand": {
+            "name": "ラストスタンド"
+        },
+        "risk_harmonization": {
+            "name": "リスク・ハーモナイゼーション"
+        },
+        "tontine": {
+            "name": "トンティーン"
+        },
+        "battle_hardened": {
+            "name": "バトルハーデン"
+        },
+        "overcharge": {
+            "name": "オーバーチャージ"
+        },
+        "mitosis": {
+            "name": "マイトーシス（細胞分裂）"
+        },
+        "royal_marriage": {
+            "name": "ロイヤル・マリッジ"
+        },
+        "cloning_vat": {
+            "name": "ターゲテッド・クローン"
+        },
+        "smelting": {
+            "name": "スメルティング（製錬）"
+        },
+        "growth_spurt": {
+            "name": "グロース・スパート"
+        },
+        "ancestral_knowledge": {
+            "name": "アンセストラル・ナレッジ"
+        },
+        "juggernaut": {
+            "name": "ジャガーノート"
+        },
+        "re-roll": {
+            "name": "最低/最高リロール"
+        },
+        "payday": {
+            "name": "ペイデイ（給料日）"
+        },
+        "tax_refund": {
+            "name": "タックスリファンド（税金還付）"
+        },
+        "scavenger": {
+            "name": "スカベンジャー"
+        },
+        "gilding": {
+            "name": "ギルディング（金メッキ）"
+        },
+        "numerical_harmony": {
+            "name": "ニューメリカル・ハーモニー"
+        },
+        "debt_forgiven": {
+            "name": "デット・フォーギブン（借金免除）"
+        },
+        "echo_chamber": {
+            "name": "エコーチェンバー"
+        },
+        "glimpse_of_the_future": {
+            "name": "グリンプス・オブ・ザ・フューチャー"
+        },
+        "turn_the_tide": {
+            "name": "ターン・ザ・タイド（形勢逆転）"
+        },
+        "royal_guard": {
+            "name": "ロイヤルガード"
+        },
+        "monastic_seclusion": {
+            "name": "モナスティック・セクルージョン"
+        },
+        "blink_dagger": {
+            "name": "クアンタム・エンタングルメント"
+        },
+        "shuffling_the_deck": {
+            "name": "カードリコール"
+        },
+        "palindrome_power": {
+            "name": "パリンドローム・パワー（回文の力）"
+        },
+        "rally": {
+            "name": "ラリー"
+        },
+        "fortification": {
+            "name": "フォーティフィケーション（要塞化）"
+        },
+        "royal_decree": {
+            "name": "ロイヤル・デクリー（勅令）"
+        },
+        "shadow_broker": {
+            "name": "シャドウブローカー"
+        },
+        "unstable_concoction": {
+            "name": "アンステイブル・コンコクション"
+        },
+        "hoarder": {
+            "name": "ホーダー（溜め込む者）"
+        },
+        "nine_lives": {
+            "name": "ナイン・ライブス"
+        },
+        "fair_trade": {
+            "name": "ライフ・ボンド"
+        },
+        "chastity_belt": {
+            "name": "チャスティティ・ベルト"
+        },
+        "investment": {
+            "name": "インベストメント（投資）"
+        },
+        "the_six_win": {
+            "name": "ザ・シックス・タイス"
+        },
+        "diminisher_win": {
+            "name": "ディミニッシャーズ・ブーン"
+        },
+        "erosion_win": {
+            "name": "エッセンス・オブ・エロージョン"
+        },
+        "road_sign_win": {
+            "name": "パスファインダーズ・インサイト"
+        },
+        "eclipse_win": {
+            "name": "エクリプス・フェイバー"
+        },
+        "royal_pardon.name": "ロイヤル・パードン",
+        "royal_pardon.desc": "最も値の低い3枚のカードを削除し、すべてのカードのリスクを0%にリセットする。",
+        "countryside_robbery.name": "カントリーサイド・ロバリー",
+        "countryside_robbery.desc": "現在のスコアを即座にターン数で割る。（ボス戦では使用不可）",
+        "knighting_ceremony.name": "ナイティング・セレモニー",
+        "knighting_ceremony.desc": "ランダムなカード2枚をマークする。そのカードをタップすると、値が2乗される。",
+        "divine_favor.name": "アイ・プロミサー",
+        "divine_favor.desc": "最もリスクの高いカードの値を2倍にし、リスクを取り除く。",
+        "foul_hooters.name": "ファウル・フーターズ",
+        "foul_hooters.desc": "カードを1枚削除して、手持ちカード半分のリスクを10%減らす。",
+        "breastfeeding.name": "ブレストフィーディング",
+        "breastfeeding.desc": "ランダムな2枚のカードにそれぞれ +6 と +9 の値を加える。",
+        "vaccine.name": "ワクチン",
+        "vaccine.desc": "次の3回のタップでリスクが増加しない。",
+        "amulet_of_warding.name": "アミュレット・オブ・ウォーディング",
+        "amulet_of_warding.desc": "「彼女は誰にも渡さない」",
+        "its_a_boy.name": "イッツ・ア・ボーイ",
+        "its_a_boy.desc": "ランダムなカードのコピーを1枚生成する。",
+        "banner_of_unity.name": "バナー・オブ・ユニティ",
+        "banner_of_unity.desc": "最も値の高い5枚のカードが、1枚目のカードと同じ値になる。",
+        "unwavering_loyalty.name": "プリーズ・カムバック",
+        "unwavering_loyalty.desc": "最も値の低いカードを削除し、即座に現在のスコア（またはボスのHP）を50%減らす。",
+        "master_blacksmith.name": "リテラリー・ドラッグ",
+        "master_blacksmith.desc": "5ターンの間、タップ時の増加値が+1ではなく+3になる。",
+        "balls.name": "ユー・メイド・ミー",
+        "balls.desc": "すべての偶数値のカードに +2 の値を与える。",
+        "peenur.name": "ラブ・ユー",
+        "peenur.desc": "すべての奇数値のカードに +3 の値を与える。",
+        "veteran_warrior.name": "ザ・スリーナイツ",
+        "veteran_warrior.desc": "ランダムな3枚のカードが「ナイト」になる。「掛ける」を押した時に +3 のボーナス値を得る。",
+        "harnessing_fear.name": "ハーネシング・フィア",
+        "harnessing_fear.desc": "すべてのカードのリスクのパーセンテージをそのまま値に加算する。",
+        "war_bonds.name": "ウォーボンド",
+        "war_bonds.desc": "現在のスコア（またはボスのHP）を10%減らす。",
+        "leg_day.name": "レッグ・デイ",
+        "leg_day.desc": "10未満の値を持つすべてのカードが 10 になる。",
+        "shield_wall.name": "シールド・ウォール",
+        "shield_wall.desc": "ランダムなカード1枚を、リスクを増やさずに3回タップできるようになる。",
+        "pudding_king.name": "プリン・キング",
+        "pudding_king.desc": "自分が持っているカードの総数と同じ値を持つ新しいカードを獲得する。このカードはロックされている。",
+        "guardian_angel.name": "アイホープ・ディスワークス",
+        "guardian_angel.desc": "このターン中、カードが壊れても一度だけ復活する。",
+        "cookie_clicker.name": "クッキークリッカー",
+        "cookie_clicker.desc": "次のタップで +1 ではなく +10 の値を加算する。その後のタップごとにボーナスは1ずつ減っていく（最小 +1）。",
+        "four_of_a_kind.name": "イッツ・ファンタスティック！",
+        "four_of_a_kind.desc": "最初の4枚のカードの値を2乗する。",
+        "time_travel.name": "タイムトラベル",
+        "time_travel.desc": "5ターン前に戻る。マップがリセットされ、ボスマスの代わりにルート分岐になる。（ボス戦では使用不可）",
+        "asmongold.name": "アスモンゴールド",
+        "asmongold.desc": "値の最も低い2枚のカードを削除し、他のすべてのカードに +2 の値を与える。",
+        "three_fools.name": "スリー・イディオッツ",
+        "three_fools.desc": "値が 2 でリスクが 50% のカードを3枚獲得する。",
+        "gripping_tale.name": "グリッピング・テイル",
+        "gripping_tale.desc": "リスクが30%以上のカード1枚につき、スプリットを1つ獲得する。",
+        "for_those_who_come_after.name": "フォー・ゾーズ・フー・カム・アフター",
+        "for_those_who_come_after.desc": "残りライフがちょうど1のすべてのカードに、追加のライフを1与える。",
+        "this_ffffire.name": "ディス・ファッファファイア",
+        "this_ffffire.desc": "最も値の高いカードを犠牲にして、値 1、ライフ 1 の新しいカードを3枚獲得する。",
+        "reboot.name": "リブート",
+        "reboot.desc": "最も値が低い3枚のカードだけを残し、スコアを0にリセットする。",
+        "nrg_drink.name": "エナジードリンク",
+        "nrg_drink.desc": "次の3ターンの間、ゲームスピードが10倍になる。",
+        "card_assimilation.name": "カード・アッシミレーション",
+        "card_assimilation.desc": "重なっているすべてのカードを即座に破壊し、その値を一番上のカードに加算する。",
+        "jesters_folly.name": "ジェスターズ・フォリー",
+        "jesters_folly.desc": "最も値の高いカードと最も値の低いカードの値を即座に入れ替える。",
+        "equalizer.name": "イコライザー",
+        "equalizer.desc": "すべてのカードの値を即座に平均値にする。",
+        "siphon.name": "サイフォン",
+        "siphon.desc": "最も値の低いカードの値を「1」だけ残してすべて吸い上げ、最も値の高いカードに加える。",
+        "chain_reaction.name": "チェーンリアクション",
+        "chain_reaction.desc": "各カード（左から右へ）の値を、即座に右隣のカードに加算していく。",
+        "value_inversion.name": "バリュー・インバージョン",
+        "value_inversion.desc": "すべてのカードの値を即座に反転させる（値 = 100 - 値）。最小値は1。",
+        "odd_job.name": "オッドジョブ",
+        "odd_job.desc": "奇数値のすべてのカードに即座に +5 の値を与え、偶数値のすべてのカードの値を -1 する（最小1）。",
+        "fibonacci_sequence.name": "フィボナッチ・シーケンス",
+        "fibonacci_sequence.desc": "値がフィボナッチ数であるすべてのカードに即座に +2 の値を与える。",
+        "perfect_squares.name": "パーフェクト・スクエア",
+        "perfect_squares.desc": "値が完全平方数（4、9、16など）のカードの値を即座に2乗する。",
+        "the_underdog.name": "ジ・アンダードッグ",
+        "the_underdog.desc": "最も値の低い3枚のカードの値を即座に3倍にする。",
+        "life_for_power.name": "ライフ・フォー・パワー",
+        "life_for_power.desc": "ライフが複数あるすべてのカードからライフを1つずつ即座に生贄にする。生贄にしたライフ1つにつき、ランダムなカード1枚に +5 の値を与える。",
+        "gamblers_charm.name": "ギャンブラーズ・チャーム",
+        "gamblers_charm.desc": "ランダムなカード1枚に、現在のライフ数と同じだけのボーナス値とリスクを即座に与える。",
+        "divine_shield.name": "ディバインシールド",
+        "divine_shield.desc": "最も値の高いカードに即座に「シールド」状態を付与し、99回タップするまでリスクが増加しないようにする。",
+        "last_stand.name": "ラストスタンド",
+        "last_stand.desc": "すべてのカードのライフを即座に 0 にするが、現在の値を2倍にする。",
+        "risk_harmonization.name": "リスク・ハーモナイゼーション",
+        "risk_harmonization.desc": "すべてのカードのリスクを、自分が持っている最もリスクの低いカードと同じ値に即座に設定する。",
+        "tontine.name": "トンティーン",
+        "tontine.desc": "すべてのカードのライフを合計し、できるだけ均等に再分配する。",
+        "battle_hardened.name": "バトルハーデン",
+        "battle_hardened.desc": "最もリスクの高いカードに即座に +2 ライフを与える。",
+        "overcharge.name": "オーバーチャージ",
+        "overcharge.desc": "ランダムなカード1枚の値とリスクを即座に2倍にする（最大25クリック分）。",
+        "mitosis.name": "マイトーシス（細胞分裂）",
+        "mitosis.desc": "即座にスプリットを1回分付与し、最も値の高いカードを分割する。",
+        "royal_marriage.name": "ロイヤル・マリッジ",
+        "royal_marriage.desc": "最も値の低いカード2枚を即座に破壊し、その値とライフを合計した新しいカードを作成する。",
+        "cloning_vat.name": "ターゲテッド・クローン",
+        "cloning_vat.desc": "次にタップを成功させたカードがクローン（値、ライフ、クリック数、ステータス）される。",
+        "smelting.name": "スメルティング（製錬）",
+        "smelting.desc": "ランダムなカード1枚を即座に破壊し、その値と同じ枚数のコインを獲得する。",
+        "growth_spurt.name": "グロース・スパート",
+        "growth_spurt.desc": "値が「1」のすべてのカードの値を即座に 5 にする。",
+        "ancestral_knowledge.name": "アンセストラル・ナレッジ",
+        "ancestral_knowledge.desc": "現在のターン数と同じ値を持つ新しいカードを即座に作成する。",
+        "juggernaut.name": "ジャガーノート",
+        "juggernaut.desc": "最も値の高いカードに即座に +10 の値を与えるが、ライフを1つ失う（ライフが複数ある場合）。",
+        "re-roll.name": "最低/最高リロール",
+        "re-roll.desc": "すべてのカードの値を、現在の最も低い値と最も高い値の間でランダムに即座に振り直す。",
+        "payday.name": "ペイデイ（給料日）",
+        "payday.desc": "現在持っているカードの枚数と同じ枚数のコインを即座に獲得する。",
+        "tax_refund.name": "タックスリファンド（税金還付）",
+        "tax_refund.desc": "スコア1000ごとに1コインを即座に獲得する（最大50コインまで）。",
+        "scavenger.name": "スカベンジャー",
+        "scavenger.desc": "今まで通った「空の」マップタイル1つにつき1コインを即座に獲得する。",
+        "gilding.name": "ギルディング（金メッキ）",
+        "gilding.desc": "ランダムなカード1枚のリスクを即座に 0% にし、+10 の値を与える。",
+        "numerical_harmony.name": "ニューメリカル・ハーモニー",
+        "numerical_harmony.desc": "値の末尾が 0 のカードに即座に +10 の値を与え、末尾が 5 のカードに +5 の値を与える。",
+        "debt_forgiven.name": "デット・フォーギブン（借金免除）",
+        "debt_forgiven.desc": "現在のボスのHPを即座に30%減らす。ボスがいない場合は、代わりに自分のスコアを30%減らす。",
+        "echo_chamber.name": "エコーチェンバー",
+        "echo_chamber.desc": "「一番多く重なっているスタックの枚数 + 1」と同じ値を持つ新しいカードを即座に作成する。",
+        "glimpse_of_the_future.name": "グリンプス・オブ・ザ・フューチャー",
+        "glimpse_of_the_future.desc": "自分のスコアを即座に 0 にリセットする。（ボス戦では使用不可）",
+        "turn_the_tide.name": "ターン・ザ・タイド（形勢逆転）",
+        "turn_the_tide.desc": "自分のスコアがボスのHPより低い場合、即座に数値を入れ替える。",
+        "royal_guard.name": "ロイヤルガード",
+        "royal_guard.desc": "最も値の低いカード2枚に即座に「シールド」状態を付与し、3回タップするまでリスクが増加しないようにする。",
+        "monastic_seclusion.name": "モナスティック・セクルージョン",
+        "monastic_seclusion.desc": "最も高いカードの値を即座に2倍にするが、そのカードは「ロック」状態（タップ不可）になる。",
+        "blink_dagger.name": "クアンタム・エンタングルメント",
+        "blink_dagger.desc": "最も値の高いカードと低いカードを即座にリンクさせる。片方をタップすると両方のリスクが上がる。掛け算の際、リンクされた値は2回カウントされる。",
+        "shuffling_the_deck.name": "カードリコール",
+        "shuffling_the_deck.desc": "ライフが1以下のすべてのカードを即座に破壊し、その合計値をFortioriプレフィックス（有効な場合）またはスコアに永続的に加算する。",
+        "palindrome_power.name": "パリンドローム・パワー（回文の力）",
+        "palindrome_power.desc": "値が回文（例：22、131）になっているカード（9より大きい値）の値を即座に2倍にする。",
+        "rally.name": "ラリー",
+        "rally.desc": "持っているカードの総枚数と同じボーナス値をすべてのカードに即座に与える。",
+        "fortification.name": "フォーティフィケーション（要塞化）",
+        "fortification.desc": "すべてのカードに即座に +1 ライフを与えるが、各カードの値が1減る（最小1まで）。",
+        "royal_decree.name": "ロイヤル・デクリー（勅令）",
+        "royal_decree.desc": "値が50を超えるすべてのカードに即座に +25 の値を与えるが、それらのカードは「ロック」される。",
+        "shadow_broker.name": "シャドウブローカー",
+        "shadow_broker.desc": "マイナスのステータス効果を持つすべてのカードを即座に破壊し、破壊されたカード1枚につき2コインを獲得する。",
+        "unstable_concoction.name": "アンステイブル・コンコクション",
+        "unstable_concoction.desc": "ランダムなカード2枚に、ランダムなポジティブステータス効果（「ナイト」「ベテラン」または「シールド」）を即座に付与する。",
+        "hoarder.name": "ホーダー（溜め込む者）",
+        "hoarder.desc": "持っているコインを10で割った数に等しいボーナス値を、すべてのカードに即座に与える。",
+        "nine_lives.name": "ナイン・ライブス",
+        "nine_lives.desc": "ランダムなカードのライフを即座に 9 にする。",
+        "fair_trade.name": "ライフ・ボンド",
+        "fair_trade.desc": "最もライフが低いカードは、最も値が高いカードのライフ1つにつき +3 の値を獲得する。最も値が高いカードはリスクが半分になる。",
+        "chastity_belt.name": "チャスティティ・ベルト",
+        "chastity_belt.desc": "リスクが0%のすべてのカードの値を即座に50%増加させる。",
+        "investment.name": "インベストメント（投資）",
+        "investment.desc": "すべてのコインを即座に消費し、その価値をすべてのカードに均等にボーナスとして分配する。",
+        "the_six_win.name": "ザ・シックス・タイス",
+        "the_six_win.desc": "現在のスコアの10%を、次の積のボーナスとして永続的に獲得する。",
+        "diminisher_win.name": "ディミニッシャーズ・ブーン",
+        "diminisher_win.desc": "次の積をそれ自身で永続的に掛ける（積が2乗される）。",
+        "erosion_win.name": "エッセンス・オブ・エロージョン",
+        "erosion_win.desc": "スコアの計算方法を永続的に変更する。新しいスコアは「元のスコア + 積」になる。",
+        "road_sign_win.name": "パスファインダーズ・インサイト",
+        "road_sign_win.desc": "掛け算の際、各カードのリスクパーセンテージをその値に永続的に加算する。",
+        "eclipse_win.name": "エクリプス・フェイバー",
+        "eclipse_win.desc": "カードが到達できる最大値が10倍に増加する。"
+    },
+    "debuff": {
+        "half_life": {
+            "name": "ハーフライフ"
+        },
+        "one_half": {
+            "name": "1/2"
+        },
+        "bank_fraud": {
+            "name": "バンク・フロウド"
+        },
+        "penetration": {
+            "name": "ペネトレーション"
+        },
+        "castration": {
+            "name": "カストレーション"
+        },
+        "amnesia": {
+            "name": "アムネシア"
+        },
+        "troll": {
+            "name": "トロール"
+        },
+        "granny": {
+            "name": "グラニー"
+        },
+        "the_village_fool": {
+            "name": "ヴィレッジフール"
+        },
+        "dreaded": {
+            "name": "ドレッド"
+        },
+        "centipede": {
+            "name": "ムカデ"
+        },
+        "witchs_curse": {
+            "name": "ウィッチズ・カース（魔女の呪い）"
+        },
+        "the_black_spot": {
+            "name": "ブラックスポット"
+        },
+        "lords_greed": {
+            "name": "ローズ・グリード"
+        },
+        "curse_of_midas_shadow": {
+            "name": "ミダスの影の呪い"
+        },
+        "castle_upkeep": {
+            "name": "キャッスル・アップキープ"
+        },
+        "the_scapegoat": {
+            "name": "スケープゴート"
+        },
+        "rout": {
+            "name": "ラウト（敗走）"
+        },
+        "peasants_lot": {
+            "name": "ペザンツ・ロット"
+        },
+        "specters_drain": {
+            "name": "スペクターズ・ドレイン"
+        },
+        "jimbos_folly": {
+            "name": "ジンボズ・フォリー"
+        },
+        "sudden_dread": {
+            "name": "サドン・ドレッド"
+        },
+        "humbling_blow": {
+            "name": "ハンブリング・ブロウ"
+        },
+        "bureaucracy": {
+            "name": "官僚主義"
+        },
+        "the_plague": {
+            "name": "ザ・プレイグ（疫病）"
+        },
+        "rust": {
+            "name": "ラスト（錆）"
+        },
+        "economic_downturn": {
+            "name": "エコノミック・ダウターン"
+        },
+        "decay": {
+            "name": "ディケイ（腐敗）"
+        },
+        "re_education": {
+            "name": "再教育"
+        },
+        "obsolescence": {
+            "name": "オブソレッセンス"
+        },
+        "paranoia": {
+            "name": "パラノイア"
+        },
+        "heavy_chains": {
+            "name": "ヘビーチェーン"
+        },
+        "contagion": {
+            "name": "コンテイジョン（感染）"
+        },
+        "feedback_loop": {
+            "name": "フィードバックループ"
+        },
+        "fragility": {
+            "name": "フラジリティ"
+        },
+        "famine": {
+            "name": "ファミン（飢饉）"
+        },
+        "vampirism": {
+            "name": "ヴァンパイアリズム"
+        },
+        "glassification": {
+            "name": "グラシフィケーション"
+        },
+        "regression": {
+            "name": "リグレッション（退行）"
+        },
+        "collateral_damage": {
+            "name": "コラテラルダメージ"
+        },
+        "blizzard": {
+            "name": "ブリザード"
+        },
+        "short_term_memory": {
+            "name": "ショートターム・メモリー"
+        },
+        "unraveling": {
+            "name": "アンラベリング"
+        },
+        "tithe": {
+            "name": "十分の一税"
+        },
+        "tax_season": {
+            "name": "タックスシーズン"
+        },
+        "inflation": {
+            "name": "インフレーション"
+        },
+        "poverty": {
+            "name": "ポヴァティ（貧困）"
+        },
+        "stagnation": {
+            "name": "スタグネーション（停滞）"
+        },
+        "boss_favor": {
+            "name": "ボスの好意"
+        },
+        "miscalculation": {
+            "name": "ミスカルキュレーション（誤算）"
+        },
+        "doubt": {
+            "name": "ダウト（疑念）"
+        },
+        "chaos": {
+            "name": "カオス"
+        },
+        "disorder": {
+            "name": "ディスオーダー"
+        },
+        "magnetic_repulsion": {
+            "name": "磁気反発"
+        },
+        "ignorance": {
+            "name": "イグノランス（無知）"
+        },
+        "isolation": {
+            "name": "アイソレーション（孤立）"
+        },
+        "gravity_well": {
+            "name": "グラビティ・ウェル"
+        },
+        "leech": {
+            "name": "リーチ（ヒル）"
+        },
+        "weight_of_the_crown": {
+            "name": "王冠の重み"
+        },
+        "diminisher_loss": {
+            "name": "ディミニッシャーズ・バーデン"
+        },
+        "road_sign_loss": {
+            "name": "パスファインダーズ・カース"
+        },
+        "half_life.name": "ハーフライフ",
+        "half_life.desc": "ランダムな2枚のカードの値が半分になる（切り捨て）。",
+        "one_half.name": "1/2",
+        "one_half.desc": "ランダムなカードのリスクを50%に設定する。",
+        "bank_fraud.name": "バンク・フロウド",
+        "bank_fraud.desc": "ランダムなカードの値からリスクのパーセンテージを引く（最小1）。",
+        "penetration.name": "ペネトレーション",
+        "penetration.desc": "ランダムなカードが1ターンロックされ、タップできなくなる。",
+        "castration.name": "カストレーション",
+        "castration.desc": "偶数値のカードがすべて「1」になる。",
+        "amnesia.name": "アムネシア",
+        "amnesia.desc": "アクティブなバフをランダムに1つ失う。",
+        "troll.name": "トロール",
+        "troll.desc": "次回の合計スコアが15%減少する。この効果は重複する。",
+        "granny.name": "グラニー",
+        "granny.desc": "このターン中、ゲームスピードが0.25倍になる。",
+        "the_village_fool.name": "ヴィレッジフール",
+        "the_village_fool.desc": "ランダムなカード1枚が値0の「DUD（ハズレ）」になる。",
+        "dreaded.name": "ドレッド",
+        "dreaded.desc": "5ターンの間、リスクが通常の2倍の速さで増加する（1タップにつき4%）。",
+        "centipede.name": "ムカデ",
+        "centipede.desc": "最初の3枚のカードが1枚に合体する。",
+        "witchs_curse.name": "ウィッチズ・カース（魔女の呪い）",
+        "witchs_curse.desc": "次にタップしたカードの値を1にする。",
+        "the_black_spot.name": "ブラックスポット",
+        "the_black_spot.desc": "ランダムなカードに死のマークが付けられ、2ターン後に削除される。",
+        "lords_greed.name": "ローズ・グリード",
+        "lords_greed.desc": "勝利に必要なスコアが永続的に10%増加する。",
+        "curse_of_midas_shadow.name": "ミダスの影の呪い",
+        "curse_of_midas_shadow.desc": "ゲームの残りの期間、マップのUIを隠す。",
+        "castle_upkeep.name": "キャッスル・アップキープ",
+        "castle_upkeep.desc": "5ターンの間、カードの値が11を超えられなくなる。",
+        "the_scapegoat.name": "スケープゴート",
+        "the_scapegoat.desc": "1枚のカードが他のすべてのカードのリスクを肩代わりする。",
+        "rout.name": "ラウト（敗走）",
+        "rout.desc": "カードが壊れた時、他のすべてのカードのリスクが2%増加する。永続。",
+        "peasants_lot.name": "ペザンツ・ロット",
+        "peasants_lot.desc": "値が4未満のカードが「1」にリセットされる。",
+        "specters_drain.name": "スペクターズ・ドレイン",
+        "specters_drain.desc": "毎ターンすべてのカードから値を1ずつ奪う「スペクター」カードが永続的に追加される。",
+        "jimbos_folly.name": "ジンボズ・フォリー",
+        "jimbos_folly.desc": "25%の確率でカードを1枚獲得し、50%の確率でカードを2枚失う。",
+        "sudden_dread.name": "サドン・ドレッド",
+        "sudden_dread.desc": "リスクが4%未満のカードがすべて破壊される。",
+        "humbling_blow.name": "ハンブリング・ブロウ",
+        "humbling_blow.desc": "毎ターン、ランダムなカード1枚が掛け算（積）から除外される。",
+        "bureaucracy.name": "官僚主義",
+        "bureaucracy.desc": "値が5未満のすべてのカードは値が+1され、5より大きいカードは値が-1される。",
+        "the_plague.name": "ザ・プレイグ（疫病）",
+        "the_plague.desc": "あるカードが毎ターン値を1ずつ失う。値が1になると、隣のカードに感染する。",
+        "rust.name": "ラスト（錆）",
+        "rust.desc": "値が20を超えるすべてのカードの値が5減少する。",
+        "economic_downturn.name": "エコノミック・ダウターン",
+        "economic_downturn.desc": "現在持っているカードの枚数と同じ額のコインを失う。",
+        "decay.name": "ディケイ（腐敗）",
+        "decay.desc": "最も値の高いカードが値を6失う。",
+        "re_education.name": "再教育",
+        "re_education.desc": "現在の平均値より大きいカードはすべてその平均値に設定される。平均値より下のカードには影響なし。",
+        "obsolescence.name": "オブソレッセンス",
+        "obsolescence.desc": "手札にある最も古いカードの価値が半分になる。持っているカード5枚ごとに影響を受けるカードの数が増える（1～4枚：1枚半分、5～9枚：2枚半分など）。",
+        "paranoia.name": "パラノイア",
+        "paranoia.desc": "すべてのカードが即座に3クリック分（リスク6%）のペナルティを受ける。",
+        "heavy_chains.name": "ヘビーチェーン",
+        "heavy_chains.desc": "最も値の高いカードを2ターンの間ロックする。",
+        "contagion.name": "コンテイジョン（感染）",
+        "contagion.desc": "すべてのカードが、手札で最もリスクが高いカードと同じリスクレベルになる。",
+        "feedback_loop.name": "フィードバックループ",
+        "feedback_loop.desc": "各カードが、自分が持っているライフの数と同じ回数分のクリック判定を受ける。",
+        "fragility.name": "フラジリティ",
+        "fragility.desc": "すべてのカードのリスクが2倍になる（最大50%）。",
+        "famine.name": "ファミン（飢饉）",
+        "famine.desc": "ライフが1より多いすべてのカードはライフを1失う。",
+        "vampirism.name": "ヴァンパイアリズム",
+        "vampirism.desc": "ライフが最も多いカードの合計ライフが半分になる（切り捨て）。ボス戦中の場合、ボスが失われた分だけ回復する。",
+        "glassification.name": "グラシフィケーション",
+        "glassification.desc": "すべてのカードのライフが1になる。",
+        "regression.name": "リグレッション（退行）",
+        "regression.desc": "最も値の高いカードが破壊され、元の半分の値を持つ2枚の新しいカードに置き換わる。",
+        "collateral_damage.name": "コラテラルダメージ",
+        "collateral_damage.desc": "最もリスクの高いカードの隣にあるカードを破壊する。",
+        "blizzard.name": "ブリザード",
+        "blizzard.desc": "手札にあるすべてのカードの配置がランダムに入れ替わる。",
+        "short_term_memory.name": "ショートターム・メモリー",
+        "short_term_memory.desc": "最も値の高いカードが破壊される。前回の積と同じ値を持つ新しいカードが作成される。",
+        "unraveling.name": "アンラベリング",
+        "unraveling.desc": "すべてのスタックの一番上のカードが破壊される。",
+        "tithe.name": "十分の一税",
+        "tithe.desc": "現在持っているコインの25%を失う。",
+        "tax_season.name": "タックスシーズン",
+        "tax_season.desc": "現在持っているカード1枚につき1コインを失う。",
+        "inflation.name": "インフレーション",
+        "inflation.desc": "すべてのスプリットを失う。スプリットを1つ失うごとに、ランダムなカードの値が2減少する（最小1）。",
+        "poverty.name": "ポヴァティ（貧困）",
+        "poverty.desc": "コインを10枚以上持っている場合、コインの合計が10に減らされる。",
+        "stagnation.name": "スタグネーション（停滞）",
+        "stagnation.desc": "前回の積の値だけスコアが減少する。",
+        "boss_favor.name": "ボスの好意",
+        "boss_favor.desc": "ボスが最大HPの15%を回復する。",
+        "miscalculation.name": "ミスカルキュレーション（誤算）",
+        "miscalculation.desc": "スコアが半分（÷2）になる。",
+        "doubt.name": "ダウト（疑念）",
+        "doubt.desc": "スコアが20%増加する（要求スコアが増えるデバフ）。",
+        "chaos.name": "カオス",
+        "chaos.desc": "ランダムな3枚のカードの値が、その3枚の中でランダムに入れ替わる。",
+        "disorder.name": "ディスオーダー",
+        "disorder.desc": "最初のカードの値と、最後のカードのライフを入れ替える。",
+        "magnetic_repulsion.name": "磁気反発",
+        "magnetic_repulsion.desc": "一番低い値と一番高い値のカードが、平均値からさらに遠ざかる（低いものはより低く、高いものはより高くなる）。",
+        "ignorance.name": "イグノランス（無知）",
+        "ignorance.desc": "ランダムな5枚のカードのリスクが見えなくなる。",
+        "isolation.name": "アイソレーション（孤立）",
+        "isolation.desc": "最も値の低いカードが1ターンの間ロックされる。",
+        "gravity_well.name": "グラビティ・ウェル",
+        "gravity_well.desc": "値が5以下のすべてのカードが1になる。",
+        "leech.name": "リーチ（ヒル）",
+        "leech.desc": "最も値の高いカードを除くすべてのカードの値が2減少する。",
+        "weight_of_the_crown.name": "王冠の重み",
+        "weight_of_the_crown.desc": "最も値の高いカードのリスクが+20%される。",
+        "diminisher_loss.name": "ディミニッシャーズ・バーデン",
+        "diminisher_loss.desc": "各ターンでクリアに必要なスコアが永続的に2倍になる。",
+        "road_sign_loss.name": "パスファインダーズ・カース",
+        "road_sign_loss.desc": "カードのリスク増加率が永続的に2倍になる（1タップにつき2%から4%に）。"
+    },
+    "boss": {
+        "gambler": {
+            "name": "ザ・ギャンブラー"
+        },
+        "road_sign": {
+            "name": "ザ・ロードサイン"
+        },
+        "the_black": {
+            "name": "ザ・ブラック"
+        },
+        "the_tapper": {
+            "name": "ザ・タッパー"
+        },
+        "the_six": {
+            "name": "ザ・シックス"
+        },
+        "pulldown": {
+            "name": "ザ・プルダウン"
+        },
+        "the_diminisher": {
+            "name": "ザ・ディミニッシャー"
+        },
+        "dlss": {
+            "name": "DLSS"
+        },
+        "jumper": {
+            "name": "ジャンパー"
+        },
+        "architect": {
+            "name": "ジ・アーキテクト"
+        },
+        "jester": {
+            "name": "ザ・ジェスター"
+        },
+        "timekeeper": {
+            "name": "タイムキーパー"
+        },
+        "chemist": {
+            "name": "ザ・ケミスト"
+        },
+        "the_big_one": {
+            "name": "ザ・ビッグワン"
+        },
+        "eclipse": {
+            "name": "エクリプス"
+        },
+        "eruption": {
+            "name": "イラプション"
+        },
+        "erosion": {
+            "name": "エロージョン"
+        },
+        "endeavor": {
+            "name": "エンデバー"
+        },
+        "gambler.name": "ザ・ギャンブラー",
+        "gambler.desc": "すべてのカードの値の合計が素数であれば即座に勝利。\n勝利: 値が素数のカードの積が2回計算される。\n敗北: 素数を持つカードが永久にロックされる。",
+        "road_sign.name": "ザ・ロードサイン",
+        "road_sign.desc": "各カードの値の代わりにリスクパーセンテージが掛け算される。\n勝利: 最終的な積にカードの値を掛けた後、カードのリスクが加算されるようになる。\n敗北: タップごとのリスク増加が2%から4%になる。",
+        "the_black.name": "ザ・ブラック",
+        "the_black.desc": "毎ターン、ランダムなカードのスタックが無効化される。\n勝利: ランダムなスタック内のすべてのカードが追加ライフを3獲得する。\n敗北: 最も重なっているスタックの値が1にリセットされる。",
+        "the_tapper.name": "ザ・タッパー",
+        "the_tapper.desc": "カードをタップしても値が増えない。代わりに無料のスプリットを3回分もらえる！\n勝利: マップの先の方にスプリットのイベントが増える。\n敗北: カードをタップした時、50%の確率で値が増えなくなる。",
+        "the_six.name": "ザ・シックス",
+        "the_six.desc": "毎ターン、値が7以上のカードは値が1減少する。\n勝利: 毎ターン、現在のスコアの10%が積に加算される。\n敗北: ランダムな2枚のカードが永久に値を1失う。",
+        "pulldown.name": "ザ・プルダウン",
+        "pulldown.desc": "各スタックの一番上のカードだけがスコアに影響する。単独のカードは無視される。\n勝利: カードがバフされると、そのスタック内のすべてのカードが同じバフを受ける。\n敗北: カードがデバフされると、そのスタック内のすべてのカードが同じデバフを受ける。",
+        "the_diminisher.name": "ザ・ディミニッシャー",
+        "the_diminisher.desc": "ボスに攻撃する前に、全体の積のダメージが半分になる。\n勝利: 各ターンの最終的な積が永続的に2倍になる。\n敗北: 敗北を回避するために必要なスコアが永続的に2倍になる。",
+        "dlss.name": "DLSS",
+        "dlss.desc": "ゲームの解像度が 500x281 に縮小される。\n勝利: 1280x720 ウィンドウモードを解放（ゲームの再起動が必要）。\n敗北: 草、お前の負け。",
+        "jumper.name": "ジャンパー",
+        "jumper.desc": "毎ターン、3つの新しいデバフの中から1つを選ばなければならない。\n勝利: [SPACE]キーでカーソルにズームインできるようになる。\n敗北: ランダムなデバフを2つ受ける。",
+        "architect.name": "ジ・アーキテクト",
+        "architect.desc": "毎ターン、最も弱いカードのスタック同士を結合させる。\n勝利: スプリットでカードを3つに分割できるようになる。\n敗北: 5枚以上重なっているスタックが崩れ、カードが1枚破壊される可能性がある。",
+        "jester.name": "ザ・ジェスター",
+        "jester.desc": "カードの値とボスのHPが隠される。タップすると50/50の確率で増加・減少する。\n勝利: タップ時の値が15%の確率で5倍になる。\n敗北: カードの値が永久に隠される。",
+        "timekeeper.name": "タイムキーパー",
+        "timekeeper.desc": "ゲームのスピードが数秒ごとに0.25倍と2倍の間でランダムに切り替わる。\n勝利: ゲームのスピードが永続的に2倍になる。\n敗北: ゲームのスピードが永続的に0.25倍になる。",
+        "chemist.name": "ザ・ケミスト",
+        "chemist.desc": "リスクが16%を超えるカードだけが値に貢献する（それ以外は1になる）。\n勝利: リスクが16%を超えるカードをタップした時、50%の確率でリスクが増加しなくなる。\n敗北: すべてのカード（現在および今後）が20%のリスクから始まるようになる。",
+        "the_big_one.name": "ザ・ビッグワン",
+        "the_big_one.desc": "とにかく…デカい。\n勝利: 30コインを獲得。\n敗北: 何もなし。",
+        "eclipse.name": "エクリプス",
+        "eclipse.desc": "すべてのカードが50%のリスクから始まる。\n勝利: カードが到達できる最大値が10倍になる。\n敗北: ゲームオーバー。",
+        "eruption.name": "イラプション",
+        "eruption.desc": "すべてのカードが値1にリセットされる。スコアは掛け算ではなく、足し算になる。\n勝利: 即座にカードスロットを3つと、新しいカードを7枚獲得する。\n敗北: ゲームオーバー。",
+        "erosion.name": "エロージョン",
+        "erosion.desc": "各ターンの開始時、ランダムなカードスタックが1つ破壊される。\n勝利: スコアが累積型になる（新しいスコア = 古いスコア + 積）。\n敗北: ゲームオーバー。",
+        "endeavor.name": "エンデバー",
+        "endeavor.desc": "すべてのバフとデバフが無効になる。各ターン、新しいバフを1つとデバフを3つ選ぶ。\n勝利: デバフのマスに止まった時、3つの選択肢から選べるようになる。\n敗北: ゲームオーバー。"
+    },
+    "story": {
+        "start": {
+            "choices": [
+                "ああ。お前には関係ないだろ？",
+                "あ、えっと…うん、最近始めたばかりで",
+                "*無視する*"
+            ],
+            "text": "あの、ごめんね。カフェの向こうから見えたんだけど、もしかしてそのPCで流行りの『Fortiori』やってる？"
+        },
+        "pepper_spray": {
+            "text": "ちょっと何す-- 目がぁぁ！！何してんの？！ただ仲良くしようとしただけなのに！"
+        },
+        "start_confident": {
+            "choices": [
+                "マジか、このゲーム難しすぎるからちょうど助けを探してたんだよ。",
+                "続けて。",
+                "君みたいに可愛い子がどうして俺なんかに話しかけるの？",
+                "*催涙スプレーに手を伸ばす*"
+            ],
+            "text": "ああ、これかなりニッチなゲームだよね。でも私、このゲームについて色々考察しててさ。誰か語り合える人を探してたんだ！"
+        },
+        "start_humble": {
+            "choices": [
+                "お、おう…",
+                "あ、わかった…"
+            ],
+            "text": "初心者？かわいい！私が教えてあげるね。まずは古い場所からスタートしよっか！"
+        },
+        "start_suspicious": {
+            "choices": [
+                "どんなお願い？ちょっと忙しいから手短にして",
+                "どっか行ってくれない？"
+            ],
+            "text": "…おかしいな、ヘッドホンしてないから絶対聞こえてるはずなんだけど。ねえ、ちょっとお願いがあるの。Fortioriプレイヤーじゃないとダメなんだけど。"
+        },
+        "intro_suspicious_warmup": {
+            "text": "条件は、私と一緒にFortioriをプレイしてくれたら私がすごく喜ぶってこと！お願い！沈黙は「イエス」って受け取るからね。"
+        },
+        "intro_loner": {
+            "choices": [
+                "わかった、続けて。",
+                "嫌だと言っただろ。放っておいてくれ。",
+                "*催涙スプレーに手を伸ばす*"
+            ],
+            "text": "ちょっとした冒険に出かけないかなって思って。私と同じ趣味の人なんて滅多に出会えないからさ。"
+        },
+        "intro_loner_2": {
+            "text": "*彼女は5秒間黙ってあなたを見つめ、それから『モンスターハント：ユニバース デラックスエディション』を取り出した* 一緒に来てくれたらこれあげるから、お願い！"
+        },
+        "intro_selfburn": {
+            "text": "もしかして、私がー *顔を赤らめる* 遠くからでも良い人かどうかわかるから話しかけたの。今のテストはもう合格してるからね。"
+        },
+        "intro_chemistry": {
+            "choices": [
+                "古代の遺跡？最高じゃん！",
+                "ロイヤルな山に連れて行って！",
+                "シンセウェーブのアーケード？そこしかない！",
+                "マトリックス・シミュレーション…面白そうだな。"
+            ],
+            "text": "じゃあ、こうしよう。この辺にヤバいくらい最高な場所をいくつか知ってるの。古代の遺跡、ロイヤルな山、それから… 好きな場所を選んでよ。噂通りの腕前か見せてもらうからね。"
+        },
+        "ancient_date": {
+            "text": "わぁ…この遺跡、息を呑むほど綺麗！壁の彫刻を見て、何千年も前のものだよ！昔ここに人が住んでたなんて信じられないな。"
+        },
+        "ancient_date_2": {
+            "choices": [
+                "ネタバレ注意、男の方が勝つよ。",
+                "もし君が負けたら、ひとつお願いを聞いてもらうよ。",
+                "正直に言うと、この場所クソだな"
+            ],
+            "text": "ねえ、これ見て！古いカードの祭壇がある！彫刻には2人のプレイヤーが決闘してる様子が描かれてるね。まるで私たちがここに来るって知ってたみたい。歴史に名を刻む準備はいい？"
+        },
+        "ancient_curse": {
+            "text": "そうだね、これも君のアイデアだったし、俺は-"
+        },
+        "ancient_date_3": {
+            "text": "待って…聞こえる？遺跡を吹き抜ける風がまるで音楽みたい。 *彼女は目を閉じて微笑む。* わかった、私ちょっと夢中になりすぎてるね。さあ、プレイしよう！"
+        },
+        "ancient_win": {
+            "choices": [
+                "このデートがゲームのチュートリアルになるとは思わなかったよ。",
+                "君についてももっと色んなことが知りたいな。"
+            ],
+            "text": "やるじゃん。少なくともFortioriの基本はわかってるみたいだね。"
+        },
+        "ancient_win_2": {
+            "text": "*彼女は本当に嬉しそうだ。* あのさ？私が会う人ってみんな自分のことばかり話したがるの。あんたは…あー、次はもっとプレミアムな場所にしよう！"
+        },
+        "ancient_lose": {
+            "choices": [
+                "バッドエンドが見たくてわざと負けたんだよ(笑)",
+                "これで君に嫌われるんじゃないかって悲しいよ"
+            ],
+            "text": "あーあ、気にしないで、ミスクリックしたの見てたから。大丈夫？"
+        },
+        "ancient_lose_2": {
+            "text": "*彼女は笑う。* いやいや、そんなことで嫌いにならないって。私だって最初は負けまくったし。次はどこに行く？"
+        },
+        "royal_date": {
+            "text": "「ロイヤル」なんて名前がついてるけど、ただの山だね。変でしょ？"
+        },
+        "royal_date_2": {
+            "choices": [
+                "君がそばにいるから落ち着くんだと思ってたけど、それも一理あるね。",
+                "確かにちょっと退屈になってきたかも。遊びたいな:(",
+                "ここにお城を建てて「フォート・イオリ」にするつもりだったのかな？"
+            ],
+            "text": "本当はここにお城があるはずだったらしいんだけど、開発者が最初のゲームには静かな山の方がいいって思って、わざわざ名前を変えなかったんだって。"
+        },
+        "royal_date_joke": {
+            "text": "*彼女は吹き出す* ハハハ！自分の名前のお城とか欲しいかも！もしあんたが古いお城を相続したら、その名前つけてよねー。"
+        },
+        "royal_date_3": {
+            "text": "*小声で* 音楽のテンポが上がってきた、プレイ開始の時間だよ。全力でいって！"
+        },
+        "royal_win": {
+            "choices": [
+                "勝ったぞ！",
+                "*微笑む*"
+            ],
+            "text": "おっ、勝ったじゃん！"
+        },
+        "royal_win_2": {
+            "text": "*彼女は興奮してあなたの腕を掴む。* なんだか…すごくバランスが取れてた。まるで私たち、シンクロしてたみたい。フロスティハイツの山頂に、何もかもが静かで透き通って感じる場所があるって聞いたことあるの。次は「透明感」を求めてみる？"
+        },
+        "royal_lose": {
+            "choices": [
+                "まあ、あそこはWi-Fiもなかったしな。",
+                "これが労働階級の末路ってやつか。"
+            ],
+            "text": "あーっ、あとちょっとだったのに！"
+        },
+        "royal_lose_2": {
+            "text": "*彼女は息を吐く。* そうだね。次はもっとマシな場所にしよっか。"
+        },
+        "synth_date": {
+            "choices": [
+                "俺のセンスは最高だからね。証拠A：君を誘ったこと。",
+                "適当に選んだだけだよ、嘘はつかない。"
+            ],
+            "text": "うわっ！そこら中ネオンだらけ！ベースの音感じる？ここ、レトロな夢の中みたい！あんたにこんなセンスがあったなんて知らなかった。"
+        },
+        "synth_date_honest": {
+            "text": "私、正直な人好きだよ。"
+        },
+        "synth_date_2": {
+            "choices": [
+                "*変なジェスチャーを始める*",
+                "君が応援してくれるならね"
+            ],
+            "text": "オッケー、ビバップ。ゲームが始まるよ。そのイカしたノリ、キープしてね！"
+        },
+        "synth_date_3": {
+            "text": "あ、この曲知ってる！『I Lo-』みたいな馬鹿っぽい… *彼女はあなたを横目で見る。* …あー、ゲームプレイが始まるね！"
+        },
+        "synth_win": {
+            "choices": [
+                "君のリードのおかげだよ！",
+                "当然だろ"
+            ],
+            "text": "あんた、本当にゲームの理解が早いね。"
+        },
+        "synth_win_2": {
+            "text": "*彼女は目をそらすが、微笑んでいるのがわかる。* …あんたってそういうことばっか言うよね。最高に楽しんでるのをごまかすのが大変になってきたじゃん。"
+        },
+        "synth_lose": {
+            "text": "あとちょっとだったのにー！あ、ごめん、このセリフは「ロイヤル」用だった。次はどこで負けたい、ルーザー？"
+        },
+        "matrix_date": {
+            "choices": [
+                "美しくて不気味？君みたいだ。",
+                "ここ、なんかゾワゾワするな。"
+            ],
+            "text": "全部が…緑色でデジタル。綺麗だけど、ちょっと不気味だね。まるで夢の中にいるみたい。 *彼女が壁に触れると、コードが波紋のように広がる。* おおっ、今のかっこいい！"
+        },
+        "matrix_date_creepy": {
+            "text": "不気味？ *彼女は首をかしげる。* 私は魅力的だと思うけど。コードが水みたいに、詩みたいに流れてる…あんたにはそう見えない？まあいいや。とりあえずカードで遊ぼう。"
+        },
+        "matrix_date_2": {
+            "text": "今あんた… *彼女は本当に顔を赤らめる。* オッケー、スムーズだね。一本取られた。でも、カードでもそれ証明できるの？見せてもらおっか。"
+        },
+        "matrix_date_3": {
+            "text": "待って、コードがカードの形になってる！この場所、生きてるんだ。私たちをテストしたいみたい。 *彼女の目が丸くなる。* パターンが読めそう…"
+        },
+        "matrix_win": {
+            "choices": [
+                "何かを感じた…でもそれはただ君のせいだと思う。",
+                "ああ、この場所は俺たちと何らかの形で繋がっている。"
+            ],
+            "text": "コードを突破したね！信じられない… *彼女は自分の手を見つめている。* 何かを感じた。シミュレーションが『私たち』に反応してたみたい。あんたも感じた？"
+        },
+        "matrix_win_2": {
+            "text": "…面白いね。 *彼女は何とも読み取れない表情であなたを見つめる。* またここに戻ってきたいな。でもとりあえず…次はどこに行こっか？"
+        },
+        "matrix_lose": {
+            "text": "シミュレーションがリセットされた。なんか変な感じ…コードが私にささやいてるみたい。 *彼女は一瞬、遠くを見つめる。* ごめん。とりあえず…次に行こう。"
+        },
+        "frosty_date": {
+            "choices": [
+                "*自分のジャケット/パンツを貸す*",
+                "ここは夜になると寒いみたいだね"
+            ],
+            "text": "見た目はホットかもしれないけど、このミニスカートじゃ防寒なんて全然ダメ。 *彼女は大げさに震える。* でもオッケー…この山頂からの景色なら、低体温症になる価値はある。かも。"
+        },
+        "frosty_jacket": {
+            "text": "*彼女はあなたの服を試着し、返してくる。* …うん、すごく優しくて嬉しいけど、私の服の方が分厚いから！"
+        },
+        "frosty_tough": {
+            "text": "寒い夜…ああ、君にわかってもらえたらな…"
+        },
+        "frosty_date_2": {
+            "text": "あ、暖炉のそばにカードテーブルがあるコージーなキャビンがある！ホットココアとカード？こんなロマンチックなこと、私の人生で初めてかも。バカなこと言って台無しにしないでよねー。"
+        },
+        "frosty_win": {
+            "text": "暖かい火の光の中で勝ったね… *彼女は炎を見つめている。* 永遠にここにいたいかも。でも心のどこかで、次はもっとワイルドなものを求めてる。どこか生きている場所。ジャングルとか…？"
+        },
+        "frosty_lose": {
+            "text": "負けちゃったね…でもココアは温かいし、火も気持ちいい。 *彼女はあなたの肩にもたれかかる。* …動かないで。私寒くて、あんたが温かいから。これ、公式には認めてないからね。"
+        },
+        "jungle_date": {
+            "text": "あの鳥たちの声！それに木がすごく大きい！大自然ってヤバ-- あっ。えっ。あれサル？こっち見てる！"
+        },
+        "jungle_date_2": {
+            "choices": [
+                "俺が君を見つめるのと同じように、君を見つめてるんだと思うよ",
+                "あれはサルじゃないよ、気にしないで"
+            ],
+            "text": "開けた場所に古い石板がある…大自然のカードチャレンジだ！サルが見てる。私たちのプレイを審査したいみたいだね。"
+        },
+        "jungle_monkey": {
+            "text": "*男は拍手を始める* まあ、どう見てもサルにしか見えないけどね…"
+        },
+        "jungle_date_3": {
+            "text": "ジャングル全体が生きてるみたい。ちょっとした物音もミステリーだし、影一つ一つが冒険になる。 *彼女は深呼吸をする。* ここ、好きかも。さあ、プレイしよ！"
+        },
+        "jungle_win": {
+            "text": "ジャングルの精霊も認めてくれた！サルもちょっと踊ってるし！あんたのプレイ、本当に信じられないくらいすごかった。こんなカオスの後は…次は何か美しいものがいいな。どこか平和なところ。お花畑とか。"
+        },
+        "jungle_lose": {
+            "text": "プレイ中にサルにカード盗まれたんだけど！怒りたいのに笑いが止まらない！あんたの顔が… *息を詰まらせて笑う* ちょ、マジで、あんたの顔！！"
+        },
+        "stage_date": {
+            "choices": [
+                "少し空いてるみたいだし、やってみたら？",
+                "わかった"
+            ],
+            "text": "スポットライト！カーテン！ *彼女は息を呑む。* こんなステージでパフォーマンスするのがずっと夢だったの！"
+        },
+        "stage_gotcha": {
+            "text": "私、えっ、あんた演技-- わっ-- あのね、今夜のショーは私たちのものだよ！"
+        },
+        "stage_date_2": {
+            "text": "今夜のショーはカードのパフォーマンス！あんたがプレイして、私が歌うの。史上最高に奇妙なデュオになるね。でも正直？絶対みんな気に入ってくれると思う！"
+        },
+        "stage_win": {
+            "choices": [
+                "すごかったよ。君が本当に素晴らしかった。",
+                "人生最高のパフォーマンスだ！"
+            ],
+            "text": "スタンディングオベーション！あんたのカードと私の歌、無敵だったね！観客の歓声がすごい！ *彼女はあなたの両手を強く握る。* あんたも同じこと感じてたって言って！"
+        },
+        "stage_win_2": {
+            "text": "*彼女の目は輝いている。* 今まで誰も… *彼女は咳払いをする。* エヘン。いいショーだったね。すごくプロフェッショナル。私、全然泣きそうになんてなってないから。次行くよ！"
+        },
+        "stage_lose": {
+            "choices": [
+                "君が歌わないから俺もプレイできなかったんだ！",
+                "わかった"
+            ],
+            "text": "あんたのプレイがヒドすぎて歌うの忘れちゃったじゃん。"
+        },
+        "stage_lose_2": {
+            "text": "*彼女は優しく微笑む。* 本当にそう思ってるんでしょ？オッケー、大丈夫だよ。次はどこ行く？"
+        },
+        "matrix_deep": {
+            "choices": [
+                "ここでは君が違って見える。より…君らしく。",
+                "この場所が君を変えているよ、伊織。心配だ。"
+            ],
+            "text": "コードの中に戻ってきた… *ここでは彼女の様子が違う。より穏やかで、より集中している。* パターンが前よりはっきり聞こえる。数字でできた音楽みたいで、すごく綺麗。"
+        },
+        "matrix_deep_self": {
+            "text": "…気づいた？ *彼女は驚いた顔をして、そして表情を和らげる。* そんなこと言われたの、初めてかも。たぶんあんたの言う通り。ここが私の居場所なのかもしれない。"
+        },
+        "matrix_deep_worry": {
+            "text": "変わった？ *彼女は間を置く。* それとも、ようやく本当の自分になれつつあるのかも。コードは人を評価しない。ただ、そこにあるだけ。でも、心配してくれてありがとう。"
+        },
+        "matrix_deep_2": {
+            "text": "システムが高度なチャレンジを生成してる。私たちを引き込もうとしてるのがわかる。ここでもう1ゲーム。 *彼女はあなたの手を取る。* 一緒に？"
+        },
+        "matrix_deep_win": {
+            "text": "勝ったね…でも、私もうここから離れたくないかも。コードが…自分の家みたいに感じるの。 *彼女はあなたを見る。* あんたと、この場所。両方欲しいって思うのはワガママかな？"
+        },
+        "matrix_deep_lose": {
+            "text": "もっと深いところに閉じ込められちゃった。データが毛布みたいに私たちを包み込んでるのがわかる。 *彼女は怖がっていない。穏やかだ。* コードが私たちを安全な場所に守ろうとしてくれてるんだと思う。"
+        },
+        "between_dates_1": {
+            "choices": [
+                "君が今まで会った中で一番面白い人だからだよ。",
+                "正直に言うと？暇だったし、そこに君がいたから。",
+                "実は…君は本当は誰なんだ？カードについて詳しすぎる。"
+            ],
+            "text": "*歩きながら* ねえ、一つ聞いてもいい？…なんでこれに付き合ってくれたの？デートとか、冒険とか。大抵の人には「重すぎる」って思われるんだけどな。"
+        },
+        "between_sincere": {
+            "text": "*彼女は立ち止まる。* …オッケー、そういうこと急に言わないで。心臓がなんか変な動きしてるから。異常事態。医学的に心配なレベル。"
+        },
+        "between_honest": {
+            "choices": [
+                "君は絶対に退屈じゃない。言い方が悪かった。",
+                "つまり、少なくともカードゲームは楽しいってことさ。"
+            ],
+            "text": "暇だったから？！私… *彼女は深呼吸をする。* オッケー。少なくとも正直だね。でも、残ってくれたでしょ？なら、私はそこまで退屈な女じゃないってことだね。"
+        },
+        "between_recovery": {
+            "text": "*彼女はふざけてあなたに肘打ちをする。* ナイスフォロー。許してあげる。今回はね。さあ、もう1回冒険して、最高のものにしよう！"
+        },
+        "between_cold": {
+            "text": "*彼女はしばらく黙る。* …そっか。カードゲームね。うん。じゃあ…次の場所選ぼっか。"
+        },
+        "between_suspicious": {
+            "text": "*彼女はビクッとする。* え？私はただのカード好きな女の子だよ！何その尋問みたいなの？ *彼女は絶対に何かを隠している。* …お願い、ただ次の場所を選ぼう？"
+        },
+        "pick_third": {
+            "choices": [
+                "フラワーベッドの庭園！",
+                "ディープジャングル探検！",
+                "ザ・ステージでもう一回ショー！",
+                "マトリックスの最下層へ。"
+            ],
+            "text": "最後だよ！最高のにしてね？私、この日のこと一生覚えておきたいから。…ちょっと大げさすぎ？まあいいや。選んで！"
+        },
+        "flower_date": {
+            "text": "うわぁ… *彼女は5秒間完全に言葉を失った。* 一面の花畑。バラ、ユリ、ひまわり、それに桜まで…ここ…ここは楽園だね。"
+        },
+        "flower_date_2": {
+            "choices": [
+                "俺たちのためにこれを勝つよ。すべてのために。",
+                "勝とうが負けようが、今日は俺の人生で最高の日だよ。",
+                "俺に何を言いたいんだい？"
+            ],
+            "text": "*彼女は花を摘んで耳の後ろに挿す。* 桜の木の下に綺麗なガーデンテーブルがあるね。最後のゲーム…それから、あんたに言いたいことがあるの。"
+        },
+        "flower_tease": {
+            "text": "*彼女はあなたの唇に指を当てる。* あとで。まずはカード。告白はそのあと。そういうルールだから。…たぶん。私、こういうの初めてだし。"
+        },
+        "flower_date_3": {
+            "text": "カードに桜の花びらが散ってる。なんか映画のワンシーンみたいだね。 *彼女は温かい目であなたを見つめる。* 思い出に残るゲームにしよう。"
+        },
+        "flower_win": {
+            "text": "すごく綺麗だった…今日という日みたいに。あんたみたいに。 *彼女はあなたの手を取る。* これが終わってほしくない。終わらせる必要なんてないって言って。"
+        },
+        "flower_lose": {
+            "text": "負けちゃったね…でも花びらはまだ舞い落ちてるし、私はまだここにいるよ。 *彼女は微笑む。* 勝つことがすべてじゃない。あんたと一緒にここにいること…それがすべてだよ。"
+        },
+        "jungle_final": {
+            "text": "ディープジャングル！GPSすら機能しない場所！ *彼女はツルをかき分ける。* さっきのサルが戻ってきた。私たちをつけてきたんだ！"
+        },
+        "jungle_final_2": {
+            "choices": [
+                "冒険のために！俺たちのために！サルのために！",
+                "一生の思い出になるゲームにしよう。"
+            ],
+            "text": "古代のジャングルのど真ん中で、最後のワイルドなカードゲーム。サルが小さな裁判官みたいに岩の上に座ってる。 *彼女は笑う。* 全力でいって！"
+        },
+        "jungle_final_3": {
+            "text": "ジャングル全体が私たちを見守ってるみたい。ホタルが集まってきた。サルまで真剣な顔してる。 *彼女はささやく。* さあ、私たちの瞬間だよ。"
+        },
+        "jungle_final_win": {
+            "text": "ジャングルが私たちをチャンピオンだと認めてくれた！サルがちっちゃな葉っぱの冠をくれたよ！ *彼女は笑いすぎて涙を流している。* こんなハッピーな大惨事、人生で初めて！"
+        },
+        "jungle_final_lose": {
+            "text": "サルがまたカード盗んでいった！それに…私の花も。あの小泥棒！ *彼女は笑いをこらえようとしている。* 迷子になって、サルに盗まれて。二人一緒にね。"
+        },
+        "stage_final": {
+            "text": "グランドフィナーレ！今までで一番のお客さんの数！ *彼女の手は震えている。* 観客の中にタレントスカウトがいるの。これで私の人生、全部変わるかもしれない。"
+        },
+        "stage_final_2": {
+            "choices": [
+                "奴らに一生忘れられないショーを見せてやろう！",
+                "俺は君のためにプレイするよ。観客のためじゃない。"
+            ],
+            "text": "これが上手くいけば…レコード契約が取れるかも。でも、それが意味することが… *彼女はあなたを見る。* とにかくプレイしよう。最後にもう1回だけ。"
+        },
+        "stage_final_3": {
+            "text": "*彼女はあなたの手を強く握る。* …わかってる。だから余計に辛いの。オッケー。ライトアップ。カードを出して。伝説を作ろう。"
+        },
+        "stage_final_win": {
+            "text": "完璧なショーだった！スカウトが契約をオファーしてきた！ワールドツアーだって！でも… *彼女の声が震える。* それは、ここを離れるってこと。すべてを置いて。あんたを残して。"
+        },
+        "stage_final_lose": {
+            "text": "ショーは失敗。スカウトも帰っちゃった。 *彼女は長い間、黙り込む。* もしかしたら、運命じゃなかったのかもね。スターになること。私たちは、そうじゃなかった。…だよね？"
+        },
+        "matrix_final": {
+            "text": "最も深い層。シミュレーションのコア。 *オーロラのようにコードが彼女の周りを流れる。* 全部見える。すべての変数、すべての可能性。これ…すごい。"
+        },
+        "matrix_final_2": {
+            "choices": [
+                "コードに君を奪わせたりしない！",
+                "たぶんコードが一番よくわかってるんだ…"
+            ],
+            "text": "最後のチャレンジ。あんたが勝てば、私たちの運命は私たちが選ぶ。負けたら…コードが私を連れ去る。永遠に。 *彼女は穏やかな表情をしている。* 私はどっちの結果でもいいよ。"
+        },
+        "matrix_final_3": {
+            "text": "*彼女は最後にもう一度あなたと目を合わせる。* 何が起きても…ありがとう。私を見てくれて。ここにいることを選んでくれて。さあ…プレイして。"
+        },
+        "matrix_final_win": {
+            "text": "最後のバリアを壊したね！現実が戻ってくる。 *彼女は息を呑む。* まだコードが微かに聞こえる。あれはもう私の一部。そして、あんたもね。"
+        },
+        "matrix_final_lose": {
+            "text": "コードが答えを出した。 *彼女は文字通り光り輝き、データストリームが彼女を包み込む。* 綺麗。自分の道が見えたよ。0と1のすべて…そして、あんたが。"
+        },
+        "ending_forever": {
+            "text": "あのさ？世界なんてどうでもいい。これ以外のことは全部忘れちゃおう。一緒にFortioriをプレイしよ…この先ずっと、永遠に。あんたは私を守ってくれて、一緒に笑ってくれて、私を変えようとなんて一度もしなかった。…これで決まりだね？"
+        },
+        "ending_matrix": {
+            "text": "コードは牢獄じゃなくて、自由なんだよ。すべての可能性、すべてのタイムラインを感じられる。そのすべてで、あんたに出会えたことに感謝してる。さよなら…それとも、また違う形での「ハロー」かな。"
+        },
+        "ending_stardom": {
+            "text": "レコード会社から電話があったよ。ワールドツアー、満員のライブ、私が夢見てたものすべて。でもね、過去の私の夢の中には、あんたみたいな人はいなかったの。絶対に戻ってくる。約束する。待っててくれる？"
+        },
+        "ending_dumped": {
+            "text": "私、頑張ったよ。マジで頑張った。でもあんたは勝てないし、半分くらいは失礼な態度だったし、同じ場所に2回も連れて行くし！私にはもっとふさわしい人がいる。もう終わり。私の番号消しといてね。"
+        },
+        "ending_ancient": {
+            "text": "この古代の彫刻…見て！どんな試練があっても一緒にいることを選んだ2人の冒険者が描かれてる。この遺跡、ずっと私たちのストーリーを語ってたんだね。最初から、私たちだったんだ。"
+        },
+        "ending_secret": {
+            "text": "気づいたでしょ？私、ただのカード好きな女の子じゃないの。私のパパ、Fortioriの世界チャンピオンだったんだ。ずっと探してたの、一緒にFortiori 2を作ってくれるふさわしい人を…あんたみたいな人をね。私と一緒にプレイしてくれる？今度は、本当の意味で。"
+        },
+        "ending_chaotic": {
+            "text": "もう完全な大惨事だったけど、1秒残らず最高だった！サルに盗まれたり、観客からブーイングされたり、お城から追い出されたり。でもその間ずっと、あんたが隣で一緒にバカやってくれた。そのままでいてね。"
+        },
+        "hub_node": {
+            "text": "次はどこに行く？"
+        },
+        "ancient_revisit": {
+            "text": "遺跡に戻ってきたね！なんか…もう見慣れた感じ。歴史っていうより、私たちの場所って感じがする。石に囲まれてもう1ラウンド、いける？"
+        },
+        "royal_revisit": {
+            "text": "山に戻ってきたね。ここはまだ空気が澄んでる。「ロイヤル」な幸運が今回は味方してくれるか見てみよっか。"
+        },
+        "synth_revisit": {
+            "text": "またネオンの光だ！このバイブス、絶対飽きない。ビートに乗っていこ！"
+        },
+        "frosty_revisit": {
+            "text": "寒さに逆戻り…ブルブル！キャビンがまだここにあってよかった。暖炉のそばでカード、第2ラウンドどう？"
+        },
+        "flower_revisit": {
+            "text": "お庭…2回目に来るともっと綺麗に見える。一生ここにいてもいいな。"
+        },
+        "jungle_revisit": {
+            "text": "サルが戻ってきた！私たちのこと覚えてるみたい。逃げる？それともプレイする？…プレイしよ！"
+        },
+        "start.text": "あの、ごめんね。カフェの向こうから見えたんだけど、もしかしてそのPCで流行りの『Fortiori』やってる？",
+        "start.choices": [
+            "ああ。お前には関係ないだろ？",
+            "あ、えっと…うん、最近始めたばかりで",
+            "*無視する*"
+        ],
+        "pepper_spray.text": "ちょっと何す-- 目がぁぁ！！何してんの？！ただ仲良くしようとしただけなのに！",
+        "start_confident.text": "ああ、これかなりニッチなゲームだよね。でも私、このゲームについて色々考察しててさ。誰か語り合える人を探してたんだ！",
+        "start_confident.choices": [
+            "マジか、このゲーム難しすぎるからちょうど助けを探してたんだよ。",
+            "続けて。",
+            "君みたいに可愛い子がどうして俺なんかに話しかけるの？",
+            "*催涙スプレーに手を伸ばす*"
+        ],
+        "start_humble.text": "初心者？かわいい！私が教えてあげるね。まずは古い場所からスタートしよっか！",
+        "start_humble.choices": [
+            "お、おう…",
+            "あ、わかった…"
+        ],
+        "start_suspicious.text": "…おかしいな、ヘッドホンしてないから絶対聞こえてるはずなんだけど。ねえ、ちょっとお願いがあるの。Fortioriプレイヤーじゃないとダメなんだけど。",
+        "start_suspicious.choices": [
+            "どんなお願い？ちょっと忙しいから手短にして",
+            "どっか行ってくれない？"
+        ],
+        "intro_suspicious_warmup.text": "条件は、私と一緒にFortioriをプレイしてくれたら私がすごく喜ぶってこと！お願い！沈黙は「イエス」って受け取るからね。",
+        "intro_loner.text": "ちょっとした冒険に出かけないかなって思って。私と同じ趣味の人なんて滅多に出会えないからさ。",
+        "intro_loner.choices": [
+            "わかった、続けて。",
+            "嫌だと言っただろ。放っておいてくれ。",
+            "*催涙スプレーに手を伸ばす*"
+        ],
+        "intro_loner_2.text": "*彼女は5秒間黙ってあなたを見つめ、それから『モンスターハント：ユニバース デラックスエディション』を取り出した* 一緒に来てくれたらこれあげるから、お願い！",
+        "intro_selfburn.text": "もしかして、私がー *顔を赤らめる* 遠くからでも良い人かどうかわかるから話しかけたの。今のテストはもう合格してるからね。",
+        "intro_chemistry.text": "じゃあ、こうしよう。この辺にヤバいくらい最高な場所をいくつか知ってるの。古代の遺跡、ロイヤルな山、それから… 好きな場所を選んでよ。噂通りの腕前か見せてもらうからね。",
+        "intro_chemistry.choices": [
+            "古代の遺跡？最高じゃん！",
+            "ロイヤルな山に連れて行って！",
+            "シンセウェーブのアーケード？そこしかない！",
+            "マトリックス・シミュレーション…面白そうだな。"
+        ],
+        "ancient_date.text": "わぁ…この遺跡、息を呑むほど綺麗！壁の彫刻を見て、何千年も前のものだよ！昔ここに人が住んでたなんて信じられないな。",
+        "ancient_date_2.text": "ねえ、これ見て！古いカードの祭壇がある！彫刻には2人のプレイヤーが決闘してる様子が描かれてるね。まるで私たちがここに来るって知ってたみたい。歴史に名を刻む準備はいい？",
+        "ancient_date_2.choices": [
+            "ネタバレ注意、男の方が勝つよ。",
+            "もし君が負けたら、ひとつお願いを聞いてもらうよ。",
+            "正直に言うと、この場所クソだな"
+        ],
+        "ancient_curse.text": "そうだね、これも君のアイデアだったし、俺は-",
+        "ancient_date_3.text": "待って…聞こえる？遺跡を吹き抜ける風がまるで音楽みたい。 *彼女は目を閉じて微笑む。* わかった、私ちょっと夢中になりすぎてるね。さあ、プレイしよう！",
+        "ancient_win.text": "やるじゃん。少なくともFortioriの基本はわかってるみたいだね。",
+        "ancient_win.choices": [
+            "このデートがゲームのチュートリアルになるとは思わなかったよ。",
+            "君についてももっと色んなことが知りたいな。"
+        ],
+        "ancient_win_2.text": "*彼女は本当に嬉しそうだ。* あのさ？私が会う人ってみんな自分のことばかり話したがるの。あんたは…あー、次はもっとプレミアムな場所にしよう！",
+        "ancient_lose.text": "あーあ、気にしないで、ミスクリックしたの見てたから。大丈夫？",
+        "ancient_lose.choices": [
+            "バッドエンドが見たくてわざと負けたんだよ(笑)",
+            "これで君に嫌われるんじゃないかって悲しいよ"
+        ],
+        "ancient_lose_2.text": "*彼女は笑う。* いやいや、そんなことで嫌いにならないって。私だって最初は負けまくったし。次はどこに行く？",
+        "royal_date.text": "「ロイヤル」なんて名前がついてるけど、ただの山だね。変でしょ？",
+        "royal_date_2.text": "本当はここにお城があるはずだったらしいんだけど、開発者が最初のゲームには静かな山の方がいいって思って、わざわざ名前を変えなかったんだって。",
+        "royal_date_2.choices": [
+            "君がそばにいるから落ち着くんだと思ってたけど、それも一理あるね。",
+            "確かにちょっと退屈になってきたかも。遊びたいな:(",
+            "ここにお城を建てて「フォート・イオリ」にするつもりだったのかな？"
+        ],
+        "royal_date_joke.text": "*彼女は吹き出す* ハハハ！自分の名前のお城とか欲しいかも！もしあんたが古いお城を相続したら、その名前つけてよねー。",
+        "royal_date_3.text": "*小声で* 音楽のテンポが上がってきた、プレイ開始の時間だよ。全力でいって！",
+        "royal_win.text": "おっ、勝ったじゃん！",
+        "royal_win.choices": [
+            "勝ったぞ！",
+            "*微笑む*"
+        ],
+        "royal_win_2.text": "*彼女は興奮してあなたの腕を掴む。* なんだか…すごくバランスが取れてた。まるで私たち、シンクロしてたみたい。フロスティハイツの山頂に、何もかもが静かで透き通って感じる場所があるって聞いたことあるの。次は「透明感」を求めてみる？",
+        "royal_lose.text": "あーっ、あとちょっとだったのに！",
+        "royal_lose.choices": [
+            "まあ、あそこはWi-Fiもなかったしな。",
+            "これが労働階級の末路ってやつか。"
+        ],
+        "royal_lose_2.text": "*彼女は息を吐く。* そうだね。次はもっとマシな場所にしよっか。",
+        "synth_date.text": "うわっ！そこら中ネオンだらけ！ベースの音感じる？ここ、レトロな夢の中みたい！あんたにこんなセンスがあったなんて知らなかった。",
+        "synth_date.choices": [
+            "俺のセンスは最高だからね。証拠A：君を誘ったこと。",
+            "適当に選んだだけだよ、嘘はつかない。"
+        ],
+        "synth_date_honest.text": "私、正直な人好きだよ。",
+        "synth_date_2.text": "オッケー、ビバップ。ゲームが始まるよ。そのイカしたノリ、キープしてね！",
+        "synth_date_2.choices": [
+            "*変なジェスチャーを始める*",
+            "君が応援してくれるならね"
+        ],
+        "synth_date_3.text": "あ、この曲知ってる！『I Lo-』みたいな馬鹿っぽい… *彼女はあなたを横目で見る。* …あー、ゲームプレイが始まるね！",
+        "synth_win.text": "あんた、本当にゲームの理解が早いね。",
+        "synth_win.choices": [
+            "君のリードのおかげだよ！",
+            "当然だろ"
+        ],
+        "synth_win_2.text": "*彼女は目をそらすが、微笑んでいるのがわかる。* …あんたってそういうことばっか言うよね。最高に楽しんでるのをごまかすのが大変になってきたじゃん。",
+        "synth_lose.text": "あとちょっとだったのにー！あ、ごめん、このセリフは「ロイヤル」用だった。次はどこで負けたい、ルーザー？",
+        "matrix_date.text": "全部が…緑色でデジタル。綺麗だけど、ちょっと不気味だね。まるで夢の中にいるみたい。 *彼女が壁に触れると、コードが波紋のように広がる。* おおっ、今のかっこいい！",
+        "matrix_date.choices": [
+            "美しくて不気味？君みたいだ。",
+            "ここ、なんかゾワゾワするな。"
+        ],
+        "matrix_date_creepy.text": "不気味？ *彼女は首をかしげる。* 私は魅力的だと思うけど。コードが水みたいに、詩みたいに流れてる…あんたにはそう見えない？まあいいや。とりあえずカードで遊ぼう。",
+        "matrix_date_2.text": "今あんた… *彼女は本当に顔を赤らめる。* オッケー、スムーズだね。一本取られた。でも、カードでもそれ証明できるの？見せてもらおっか。",
+        "matrix_date_3.text": "待って、コードがカードの形になってる！この場所、生きてるんだ。私たちをテストしたいみたい。 *彼女の目が丸くなる。* パターンが読めそう…",
+        "matrix_win.text": "コードを突破したね！信じられない… *彼女は自分の手を見つめている。* 何かを感じた。シミュレーションが『私たち』に反応してたみたい。あんたも感じた？",
+        "matrix_win.choices": [
+            "何かを感じた…でもそれはただ君のせいだと思う。",
+            "ああ、この場所は俺たちと何らかの形で繋がっている。"
+        ],
+        "matrix_win_2.text": "…面白いね。 *彼女は何とも読み取れない表情であなたを見つめる。* またここに戻ってきたいな。でもとりあえず…次はどこに行こっか？",
+        "matrix_lose.text": "シミュレーションがリセットされた。なんか変な感じ…コードが私にささやいてるみたい。 *彼女は一瞬、遠くを見つめる。* ごめん。とりあえず…次に行こう。",
+        "frosty_date.text": "見た目はホットかもしれないけど、このミニスカートじゃ防寒なんて全然ダメ。 *彼女は大げさに震える。* でもオッケー…この山頂からの景色なら、低体温症になる価値はある。かも。",
+        "frosty_date.choices": [
+            "*自分のジャケット/パンツを貸す*",
+            "ここは夜になると寒いみたいだね"
+        ],
+        "frosty_jacket.text": "*彼女はあなたの服を試着し、返してくる。* …うん、すごく優しくて嬉しいけど、私の服の方が分厚いから！",
+        "frosty_tough.text": "寒い夜…ああ、君にわかってもらえたらな…",
+        "frosty_date_2.text": "あ、暖炉のそばにカードテーブルがあるコージーなキャビンがある！ホットココアとカード？こんなロマンチックなこと、私の人生で初めてかも。バカなこと言って台無しにしないでよねー。",
+        "frosty_win.text": "暖かい火の光の中で勝ったね… *彼女は炎を見つめている。* 永遠にここにいたいかも。でも心のどこかで、次はもっとワイルドなものを求めてる。どこか生きている場所。ジャングルとか…？",
+        "frosty_lose.text": "負けちゃったね…でもココアは温かいし、火も気持ちいい。 *彼女はあなたの肩にもたれかかる。* …動かないで。私寒くて、あんたが温かいから。これ、公式には認めてないからね。",
+        "jungle_date.text": "あの鳥たちの声！それに木がすごく大きい！大自然ってヤバ-- あっ。えっ。あれサル？こっち見てる！",
+        "jungle_date_2.text": "開けた場所に古い石板がある…大自然のカードチャレンジだ！サルが見てる。私たちのプレイを審査したいみたいだね。",
+        "jungle_date_2.choices": [
+            "俺が君を見つめるのと同じように、君を見つめてるんだと思うよ",
+            "あれはサルじゃないよ、気にしないで"
+        ],
+        "jungle_monkey.text": "*男は拍手を始める* まあ、どう見てもサルにしか見えないけどね…",
+        "jungle_date_3.text": "ジャングル全体が生きてるみたい。ちょっとした物音もミステリーだし、影一つ一つが冒険になる。 *彼女は深呼吸をする。* ここ、好きかも。さあ、プレイしよ！",
+        "jungle_win.text": "ジャングルの精霊も認めてくれた！サルもちょっと踊ってるし！あんたのプレイ、本当に信じられないくらいすごかった。こんなカオスの後は…次は何か美しいものがいいな。どこか平和なところ。お花畑とか。",
+        "jungle_lose.text": "プレイ中にサルにカード盗まれたんだけど！怒りたいのに笑いが止まらない！あんたの顔が… *息を詰まらせて笑う* ちょ、マジで、あんたの顔！！",
+        "stage_date.text": "スポットライト！カーテン！ *彼女は息を呑む。* こんなステージでパフォーマンスするのがずっと夢だったの！",
+        "stage_date.choices": [
+            "少し空いてるみたいだし、やってみたら？",
+            "わかった"
+        ],
+        "stage_gotcha.text": "私、えっ、あんた演技-- わっ-- あのね、今夜のショーは私たちのものだよ！",
+        "stage_date_2.text": "今夜のショーはカードのパフォーマンス！あんたがプレイして、私が歌うの。史上最高に奇妙なデュオになるね。でも正直？絶対みんな気に入ってくれると思う！",
+        "stage_win.text": "スタンディングオベーション！あんたのカードと私の歌、無敵だったね！観客の歓声がすごい！ *彼女はあなたの両手を強く握る。* あんたも同じこと感じてたって言って！",
+        "stage_win.choices": [
+            "すごかったよ。君が本当に素晴らしかった。",
+            "人生最高のパフォーマンスだ！"
+        ],
+        "stage_win_2.text": "*彼女の目は輝いている。* 今まで誰も… *彼女は咳払いをする。* エヘン。いいショーだったね。すごくプロフェッショナル。私、全然泣きそうになんてなってないから。次行くよ！",
+        "stage_lose.text": "あんたのプレイがヒドすぎて歌うの忘れちゃったじゃん。",
+        "stage_lose.choices": [
+            "君が歌わないから俺もプレイできなかったんだ！",
+            "わかった"
+        ],
+        "stage_lose_2.text": "*彼女は優しく微笑む。* 本当にそう思ってるんでしょ？オッケー、大丈夫だよ。次はどこ行く？",
+        "matrix_deep.text": "コードの中に戻ってきた… *ここでは彼女の様子が違う。より穏やかで、より集中している。* パターンが前よりはっきり聞こえる。数字でできた音楽みたいで、すごく綺麗。",
+        "matrix_deep.choices": [
+            "ここでは君が違って見える。より…君らしく。",
+            "この場所が君を変えているよ、伊織。心配だ。"
+        ],
+        "matrix_deep_self.text": "…気づいた？ *彼女は驚いた顔をして、そして表情を和らげる。* そんなこと言われたの、初めてかも。たぶんあんたの言う通り。ここが私の居場所なのかもしれない。",
+        "matrix_deep_worry.text": "変わった？ *彼女は間を置く。* それとも、ようやく本当の自分になれつつあるのかも。コードは人を評価しない。ただ、そこにあるだけ。でも、心配してくれてありがとう。",
+        "matrix_deep_2.text": "システムが高度なチャレンジを生成してる。私たちを引き込もうとしてるのがわかる。ここでもう1ゲーム。 *彼女はあなたの手を取る。* 一緒に？",
+        "matrix_deep_win.text": "勝ったね…でも、私もうここから離れたくないかも。コードが…自分の家みたいに感じるの。 *彼女はあなたを見る。* あんたと、この場所。両方欲しいって思うのはワガママかな？",
+        "matrix_deep_lose.text": "もっと深いところに閉じ込められちゃった。データが毛布みたいに私たちを包み込んでるのがわかる。 *彼女は怖がっていない。穏やかだ。* コードが私たちを安全な場所に守ろうとしてくれてるんだと思う。",
+        "between_dates_1.text": "*歩きながら* ねえ、一つ聞いてもいい？…なんでこれに付き合ってくれたの？デートとか、冒険とか。大抵の人には「重すぎる」って思われるんだけどな。",
+        "between_dates_1.choices": [
+            "君が今まで会った中で一番面白い人だからだよ。",
+            "正直に言うと？暇だったし、そこに君がいたから。",
+            "実は…君は本当は誰なんだ？カードについて詳しすぎる。"
+        ],
+        "between_sincere.text": "*彼女は立ち止まる。* …オッケー、そういうこと急に言わないで。心臓がなんか変な動きしてるから。異常事態。医学的に心配なレベル。",
+        "between_honest.text": "暇だったから？！私… *彼女は深呼吸をする。* オッケー。少なくとも正直だね。でも、残ってくれたでしょ？なら、私はそこまで退屈な女じゃないってことだね。",
+        "between_honest.choices": [
+            "君は絶対に退屈じゃない。言い方が悪かった。",
+            "つまり、少なくともカードゲームは楽しいってことさ。"
+        ],
+        "between_recovery.text": "*彼女はふざけてあなたに肘打ちをする。* ナイスフォロー。許してあげる。今回はね。さあ、もう1回冒険して、最高のものにしよう！",
+        "between_cold.text": "*彼女はしばらく黙る。* …そっか。カードゲームね。うん。じゃあ…次の場所選ぼっか。",
+        "between_suspicious.text": "*彼女はビクッとする。* え？私はただのカード好きな女の子だよ！何その尋問みたいなの？ *彼女は絶対に何かを隠している。* …お願い、ただ次の場所を選ぼう？",
+        "pick_third.text": "最後だよ！最高のにしてね？私、この日のこと一生覚えておきたいから。…ちょっと大げさすぎ？まあいいや。選んで！",
+        "pick_third.choices": [
+            "フラワーベッドの庭園！",
+            "ディープジャングル探検！",
+            "ザ・ステージでもう一回ショー！",
+            "マトリックスの最下層へ。"
+        ],
+        "flower_date.text": "うわぁ… *彼女は5秒間完全に言葉を失った。* 一面の花畑。バラ、ユリ、ひまわり、それに桜まで…ここ…ここは楽園だね。",
+        "flower_date_2.text": "*彼女は花を摘んで耳の後ろに挿す。* 桜の木の下に綺麗なガーデンテーブルがあるね。最後のゲーム…それから、あんたに言いたいことがあるの。",
+        "flower_date_2.choices": [
+            "俺たちのためにこれを勝つよ。すべてのために。",
+            "勝とうが負けようが、今日は俺の人生で最高の日だよ。",
+            "俺に何を言いたいんだい？"
+        ],
+        "flower_tease.text": "*彼女はあなたの唇に指を当てる。* あとで。まずはカード。告白はそのあと。そういうルールだから。…たぶん。私、こういうの初めてだし。",
+        "flower_date_3.text": "カードに桜の花びらが散ってる。なんか映画のワンシーンみたいだね。 *彼女は温かい目であなたを見つめる。* 思い出に残るゲームにしよう。",
+        "flower_win.text": "すごく綺麗だった…今日という日みたいに。あんたみたいに。 *彼女はあなたの手を取る。* これが終わってほしくない。終わらせる必要なんてないって言って。",
+        "flower_lose.text": "負けちゃったね…でも花びらはまだ舞い落ちてるし、私はまだここにいるよ。 *彼女は微笑む。* 勝つことがすべてじゃない。あんたと一緒にここにいること…それがすべてだよ。",
+        "jungle_final.text": "ディープジャングル！GPSすら機能しない場所！ *彼女はツルをかき分ける。* さっきのサルが戻ってきた。私たちをつけてきたんだ！",
+        "jungle_final_2.text": "古代のジャングルのど真ん中で、最後のワイルドなカードゲーム。サルが小さな裁判官みたいに岩の上に座ってる。 *彼女は笑う。* 全力でいって！",
+        "jungle_final_2.choices": [
+            "冒険のために！俺たちのために！サルのために！",
+            "一生の思い出になるゲームにしよう。"
+        ],
+        "jungle_final_3.text": "ジャングル全体が私たちを見守ってるみたい。ホタルが集まってきた。サルまで真剣な顔してる。 *彼女はささやく。* さあ、私たちの瞬間だよ。",
+        "jungle_final_win.text": "ジャングルが私たちをチャンピオンだと認めてくれた！サルがちっちゃな葉っぱの冠をくれたよ！ *彼女は笑いすぎて涙を流している。* こんなハッピーな大惨事、人生で初めて！",
+        "jungle_final_lose.text": "サルがまたカード盗んでいった！それに…私の花も。あの小泥棒！ *彼女は笑いをこらえようとしている。* 迷子になって、サルに盗まれて。二人一緒にね。",
+        "stage_final.text": "グランドフィナーレ！今までで一番のお客さんの数！ *彼女の手は震えている。* 観客の中にタレントスカウトがいるの。これで私の人生、全部変わるかもしれない。",
+        "stage_final_2.text": "これが上手くいけば…レコード契約が取れるかも。でも、それが意味することが… *彼女はあなたを見る。* とにかくプレイしよう。最後にもう1回だけ。",
+        "stage_final_2.choices": [
+            "奴らに一生忘れられないショーを見せてやろう！",
+            "俺は君のためにプレイするよ。観客のためじゃない。"
+        ],
+        "stage_final_3.text": "*彼女はあなたの手を強く握る。* …わかってる。だから余計に辛いの。オッケー。ライトアップ。カードを出して。伝説を作ろう。",
+        "stage_final_win.text": "完璧なショーだった！スカウトが契約をオファーしてきた！ワールドツアーだって！でも… *彼女の声が震える。* それは、ここを離れるってこと。すべてを置いて。あんたを残して。",
+        "stage_final_lose.text": "ショーは失敗。スカウトも帰っちゃった。 *彼女は長い間、黙り込む。* もしかしたら、運命じゃなかったのかもね。スターになること。私たちは、そうじゃなかった。…だよね？",
+        "matrix_final.text": "最も深い層。シミュレーションのコア。 *オーロラのようにコードが彼女の周りを流れる。* 全部見える。すべての変数、すべての可能性。これ…すごい。",
+        "matrix_final_2.text": "最後のチャレンジ。あんたが勝てば、私たちの運命は私たちが選ぶ。負けたら…コードが私を連れ去る。永遠に。 *彼女は穏やかな表情をしている。* 私はどっちの結果でもいいよ。",
+        "matrix_final_2.choices": [
+            "コードに君を奪わせたりしない！",
+            "たぶんコードが一番よくわかってるんだ…"
+        ],
+        "matrix_final_3.text": "*彼女は最後にもう一度あなたと目を合わせる。* 何が起きても…ありがとう。私を見てくれて。ここにいることを選んでくれて。さあ…プレイして。",
+        "matrix_final_win.text": "最後のバリアを壊したね！現実が戻ってくる。 *彼女は息を呑む。* まだコードが微かに聞こえる。あれはもう私の一部。そして、あんたもね。",
+        "matrix_final_lose.text": "コードが答えを出した。 *彼女は文字通り光り輝き、データストリームが彼女を包み込む。* 綺麗。自分の道が見えたよ。0と1のすべて…そして、あんたが。",
+        "ending_forever.text": "あのさ？世界なんてどうでもいい。これ以外のことは全部忘れちゃおう。一緒にFortioriをプレイしよ…この先ずっと、永遠に。あんたは私を守ってくれて、一緒に笑ってくれて、私を変えようとなんて一度もしなかった。…これで決まりだね？",
+        "ending_matrix.text": "コードは牢獄じゃなくて、自由なんだよ。すべての可能性、すべてのタイムラインを感じられる。そのすべてで、あんたに出会えたことに感謝してる。さよなら…それとも、また違う形での「ハロー」かな。",
+        "ending_stardom.text": "レコード会社から電話があったよ。ワールドツアー、満員のライブ、私が夢見てたものすべて。でもね、過去の私の夢の中には、あんたみたいな人はいなかったの。絶対に戻ってくる。約束する。待っててくれる？",
+        "ending_dumped.text": "私、頑張ったよ。マジで頑張った。でもあんたは勝てないし、半分くらいは失礼な態度だったし、同じ場所に2回も連れて行くし！私にはもっとふさわしい人がいる。もう終わり。私の番号消しといてね。",
+        "ending_ancient.text": "この古代の彫刻…見て！どんな試練があっても一緒にいることを選んだ2人の冒険者が描かれてる。この遺跡、ずっと私たちのストーリーを語ってたんだね。最初から、私たちだったんだ。",
+        "ending_secret.text": "気づいたでしょ？私、ただのカード好きな女の子じゃないの。私のパパ、Fortioriの世界チャンピオンだったんだ。ずっと探してたの、一緒にFortiori 2を作ってくれるふさわしい人を…あんたみたいな人をね。私と一緒にプレイしてくれる？今度は、本当の意味で。",
+        "ending_chaotic.text": "もう完全な大惨事だったけど、1秒残らず最高だった！サルに盗まれたり、観客からブーイングされたり、お城から追い出されたり。でもその間ずっと、あんたが隣で一緒にバカやってくれた。そのままでいてね。",
+        "hub_node.text": "次はどこに行く？",
+        "ancient_revisit.text": "遺跡に戻ってきたね！なんか…もう見慣れた感じ。歴史っていうより、私たちの場所って感じがする。石に囲まれてもう1ラウンド、いける？",
+        "royal_revisit.text": "山に戻ってきたね。ここはまだ空気が澄んでる。「ロイヤル」な幸運が今回は味方してくれるか見てみよっか。",
+        "synth_revisit.text": "またネオンの光だ！このバイブス、絶対飽きない。ビートに乗っていこ！",
+        "frosty_revisit.text": "寒さに逆戻り…ブルブル！キャビンがまだここにあってよかった。暖炉のそばでカード、第2ラウンドどう？",
+        "flower_revisit.text": "お庭…2回目に来るともっと綺麗に見える。一生ここにいてもいいな。",
+        "jungle_revisit.text": "サルが戻ってきた！私たちのこと覚えてるみたい。逃げる？それともプレイする？…プレイしよ！"
+    },
+    "epilogue": {
+        "ending_forever": [
+            "伊織とあなたは、毎晩隣り合ってFortioriをプレイし続けた。",
+            "デバフのせいであなたがすべてのカードを失うと彼女は笑い、彼女がゲームをクラッシュさせるとあなたが笑った。",
+            "そのカードたちは今、あなたの人生の最高の時間の思い出となっている。",
+            "そしてついに、あなたは運命の相手を見つけたのだ。"
+        ],
+        "ending_matrix": [
+            "伊織は肉体からデータのコピーへと溶けていった。",
+            "架空の、理想的な人間のイメージ。",
+            "あなたはいつか彼女を元に戻せる日を夢見て、そのコピーを保管している。",
+            "……あるいは、ただ話し相手が欲しかっただけかもしれない。"
+        ],
+        "ending_stardom": [
+            "伊織のデビューシングルは、わずか1週間で全チャートのトップを飾った。",
+            "彼女はそのアルバムを『改心したゲーマー Dolly Maximus』に捧げた。",
+            "彼女は名声で得たお金を使って、あなたに64GBのDDR6 5000MHzメモリをプレゼントしてくれた。",
+            "2人はいつまでも幸せに暮らした。"
+        ],
+        "ending_dumped": [
+            "おいおい",
+            "絶対わざとこのエンディング狙っただろ",
+            "そうじゃないならヤバいぞ...",
+            "草草草草草草草草草草"
+        ],
+        "ending_ancient": [
+            "古代遺跡の奥深くで、2人だけの隠し部屋が見つかった。",
+            "伊織が古い彫刻を解読すると、そこにはお互いを選んだ2人の冒険者の物語が記されていた。",
+            "あなたたちは石に囲まれたその場所で、松明の明かりでカードをプレイしながら暮らし始めた。",
+            "名も無きその砦に、あなたは愛する人の名前を付けた。『フォート・イオリ』と。"
+        ],
+        "ending_pepper_spray": [
+            "あなたは薬を盛って誘拐しようとしていた見知らぬ不審者から身を守った。",
+            "その後の捜査により、警察は地下の臓器密売組織を摘発することに成功した。",
+            "女に騙されなかったおかげで、あなたは何千人もの命を救ったのだ。",
+            "そしてあなたは『男性の護身術』の顔として有名になった。"
+        ],
+        "ending_secret": [
+            "伊織はついに真実を打ち明けた。彼女はただのカード好きな女の子ではなかったのだ。",
+            "彼女は、Fortioriを作った男の娘だった。",
+            "彼女はずっと、『Fortiori 2』を共同開発してくれるパートナーを探していたのだ。",
+            "あなたのゲームへの理解度とセンスが、彼女の心を動かした。",
+            "そしてニュースの見出しが踊る。『Fortiori 2: イノセント・ブレッシング』と。"
+        ],
+        "ending_chaotic": [
+            "私が描くには難しすぎるあの「サル窃盗事件」をきっかけに、あなたと彼女はすっかり仲良くなった。",
+            "2人はFortioriや『BRAZILIAN DRUG DEALER 5』のようなゲームを通じて絆を深めていった。（それに続くあの長くて変なタイトルのゲームも含めてね）",
+            "伊織は時々、カフェのウェイターにわざとひどい態度を取ることがあった。あなたの反応を見るために。",
+            "……いや、もしかしたら本当にただ性格が悪かっただけかもしれない。",
+            "でもあなたには関係なかった。だって、最高にホットな彼女ができたんだから。"
+        ],
+        "ending_forever.0": "伊織とあなたは、毎晩隣り合ってFortioriをプレイし続けた。",
+        "ending_forever.1": "デバフのせいであなたがすべてのカードを失うと彼女は笑い、彼女がゲームをクラッシュさせるとあなたが笑った。",
+        "ending_forever.2": "そのカードたちは今、あなたの人生の最高の時間の思い出となっている。",
+        "ending_forever.3": "そしてついに、あなたは運命の相手を見つけたのだ。",
+        "ending_matrix.0": "伊織は肉体からデータのコピーへと溶けていった。",
+        "ending_matrix.1": "架空の、理想的な人間のイメージ。",
+        "ending_matrix.2": "あなたはいつか彼女を元に戻せる日を夢見て、そのコピーを保管している。",
+        "ending_matrix.3": "……あるいは、ただ話し相手が欲しかっただけかもしれない。",
+        "ending_stardom.0": "伊織のデビューシングルは、わずか1週間で全チャートのトップを飾った。",
+        "ending_stardom.1": "彼女はそのアルバムを『改心したゲーマー Dolly Maximus』に捧げた。",
+        "ending_stardom.2": "彼女は名声で得たお金を使って、あなたに64GBのDDR6 5000MHzメモリをプレゼントしてくれた。",
+        "ending_stardom.3": "2人はいつまでも幸せに暮らした。",
+        "ending_dumped.0": "おいおい",
+        "ending_dumped.1": "絶対わざとこのエンディング狙っただろ",
+        "ending_dumped.2": "そうじゃないならヤバいぞ...",
+        "ending_dumped.3": "草草草草草草草草草草",
+        "ending_ancient.0": "古代遺跡の奥深くで、2人だけの隠し部屋が見つかった。",
+        "ending_ancient.1": "伊織が古い彫刻を解読すると、そこにはお互いを選んだ2人の冒険者の物語が記されていた。",
+        "ending_ancient.2": "あなたたちは石に囲まれたその場所で、松明の明かりでカードをプレイしながら暮らし始めた。",
+        "ending_ancient.3": "名も無きその砦に、あなたは愛する人の名前を付けた。『フォート・イオリ』と。",
+        "ending_pepper_spray.0": "あなたは薬を盛って誘拐しようとしていた見知らぬ不審者から身を守った。",
+        "ending_pepper_spray.1": "その後の捜査により、警察は地下の臓器密売組織を摘発することに成功した。",
+        "ending_pepper_spray.2": "女に騙されなかったおかげで、あなたは何千人もの命を救ったのだ。",
+        "ending_pepper_spray.3": "そしてあなたは『男性の護身術』の顔として有名になった。",
+        "ending_secret.0": "伊織はついに真実を打ち明けた。彼女はただのカード好きな女の子ではなかったのだ。",
+        "ending_secret.1": "彼女は、Fortioriを作った男の娘だった。",
+        "ending_secret.2": "彼女はずっと、『Fortiori 2』を共同開発してくれるパートナーを探していたのだ。",
+        "ending_secret.3": "あなたのゲームへの理解度とセンスが、彼女の心を動かした。",
+        "ending_secret.4": "そしてニュースの見出しが踊る。『Fortiori 2: イノセント・ブレッシング』と。",
+        "ending_chaotic.0": "私が描くには難しすぎるあの「サル窃盗事件」をきっかけに、あなたと彼女はすっかり仲良くなった。",
+        "ending_chaotic.1": "2人はFortioriや『BRAZILIAN DRUG DEALER 5』のようなゲームを通じて絆を深めていった。（それに続くあの長くて変なタイトルのゲームも含めてね）",
+        "ending_chaotic.2": "伊織は時々、カフェのウェイターにわざとひどい態度を取ることがあった。あなたの反応を見るために。",
+        "ending_chaotic.3": "……いや、もしかしたら本当にただ性格が悪かっただけかもしれない。",
+        "ending_chaotic.4": "でもあなたには関係なかった。だって、最高にホットな彼女ができたんだから。"
+    },
+    "splash": {
+        "from": "from",
+        "love": "愛をこめて <3"
+    }
+}

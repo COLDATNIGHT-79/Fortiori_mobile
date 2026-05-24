@@ -1,0 +1,1878 @@
+{
+    "ui": {
+        "multiply": "Multiplier",
+        "ok": "OK",
+        "back": "Retour",
+        "menu": "Menu",
+        "continue": "Continuer",
+        "hide_ui": "Masquer l'interface",
+        "run_history": "Historique",
+        "settings": "Paramètres",
+        "help": "Aide",
+        "main_menu": "Menu principal",
+        "resume": "Reprendre",
+        "basic_controls": "Contrôles de base",
+        "advanced": "Avancé",
+        "how_to_win": "Comment gagner",
+        "endless_mode": "Mode infini",
+        "play": "JOUER",
+        "new_game": "Nouvelle partie",
+        "challenges": "Défis",
+        "options": "Options",
+        "credits": "Crédits",
+        "exit": "Quitter",
+        "stats": "Statistiques",
+        "index": "Répertoire",
+        "wallpaper": "Fond d'écran",
+        "date": "Rencard",
+        "start_challenge": "Lancer le défi",
+        "start_new_game": "NOUVELLE PARTIE",
+        "normal": "Normal",
+        "bossless_run": "Sans boss",
+        "chill_mode": "Mode tranquille",
+        "apply_changes": "Appliquer",
+        "video": "Vidéo",
+        "audio": "Audio",
+        "graphics": "Graphismes",
+        "interface": "Interface",
+        "controller": "Manette",
+        "awesome": "Génial !",
+        "unlock_all_themes": "Débloquer tous les thèmes",
+        "sold": "VENDU",
+        "locked": "Verrouillé",
+        "buffs_label": "Buffs ({count})",
+        "show_buffs": "Afficher : Buffs",
+        "show_debuffs": "Afficher : Debuffs",
+        "score_text": "Score:",
+        "last_product": "Dernier produit :",
+        "select_play_style": "Sélectionnez le style de lecture",
+        "challenge": "Défi: {name}",
+        "normal_run": "Exécution normale",
+        "theme_label": "Thème: {theme}",
+        "operation_label": "Opération: {op}",
+        "how_to_play": "Comment jouer",
+        "the_goal": "Le but",
+        "ultimate_victory": "Victoire ultime",
+        "card_milestones": "Jalons de la carte",
+        "tapping_holding": "Appuyer, maintenir et faire défiler",
+        "help_1": "- En appuyant sur [LMB] : faites un clic gauche sur une carte pour augmenter sa valeur. Chaque robinet augmente également son risque de rupture.\n- Holding [LMB] : Si vous disposez de « Splits », maintenez une carte pendant 2 secondes pour diviser sa valeur en deux nouvelles cartes.\n- Détails [RMB] : cliquez avec le bouton droit sur une carte pour voir des statistiques détaillées telles que sa valeur, ses vies et ses effets actifs.\n- Défilement : utilisez la molette de la souris sur une pile de cartes pour les parcourir.",
+        "help_2": "Vous avez une chance d'obtenir une nouvelle carte à chaque fois que votre score atteint une nouvelle puissance de 10 (10, 100, 1000, etc.).\n- Pour les 13 premiers jalons, c'est garanti.\n- Après le 13ème jalon, vous avez 50 % de chances de recevoir une nouvelle carte pour chaque jalon franchi.\n- Après le 3ème jalon (score > 1 000), les nouvelles cartes que vous obtiendrez de cette façon n'auront aucune vie, ce qui les rendra beaucoup plus risquées !",
+        "help_3": "Pour progresser, le produit de vos cartes multipliées doit être SUPÉRIEUR à votre score actuel.\nSi le produit est inférieur ou égal à votre score, le jeu se termine.",
+        "help_4": "Pour gagner la partie, vous devez réussir à vaincre les 5 boss qui apparaissent sur la chronologie de la carte.",
+        "setup_new_game": "Configurer un nouveau jeu",
+        "from": "depuis",
+        "79games": "79JEUX",
+        "with_love": "Avec amour <3",
+        "select_game_mode": "Sélectionnez le mode de jeu",
+        "total_games_played": "Nombre total de parties jouées : {count}",
+        "total_games_won": "Nombre total de parties gagnées : {count}",
+        "status_completed": "Statut : TERMINÉ",
+        "status_incomplete": "Statut : Incomplet",
+        "run_history_title": "Historique d'exécution",
+        "no_history": "Aucun débuff ni résultat de boss enregistré pour le moment.",
+        "coins_tooltip": "Votre montant actuel de pièces.",
+        "splits_tooltip": "Les fractionnements vous permettent de dupliquer une carte en la tenant.",
+        "turn_tooltip": "Le numéro du tour actuel.",
+        "add": "Ajouter",
+        "hold_to_split": "Tenez une carte pour la diviser",
+        "rmb_to_learn_more": "Cliquez sur [RMB] pour en savoir plus",
+        "score_tooltip": "Ceci est votre score actuel. Ne laissez pas votre prochain produit être inférieur à cela !",
+        "last_product_tooltip": "C'était la valeur de votre dernière multiplication.",
+        "click_to_continue": "Cliquez pour continuer",
+        "click_to_continue_ellipsis": "Cliquez pour continuer...",
+        "click_to_exit": "Cliquez pour quitter",
+        "time_to_play": "Il est temps de jouer : {theme_text}",
+        "impress_iori": "Marquez au moins pour impressionner Iori ! {threshold}",
+        "click_to_start": "Cliquez ou appuyez sur n'importe quelle touche pour commencer !",
+        "return_to_menu_q": "Revenir au menu ?",
+        "yes": "Oui",
+        "no": "Non",
+        "date_iori": "Date Iori",
+        "ending_gallery_count": "Galerie de fin / {unlocked} {total}",
+        "click_ending_to_enlarge": "Cliquez sur la fin pour agrandir",
+        "hp_label": "HP :",
+        "turns_label": "Tours :",
+        "choose_debuff": "Choisissez un débuff",
+        "your_buffs": "Vos buffs",
+        "hold_lmb_to_activate": "Maintenez [LMB] pendant 1,5 seconde pour l'activer.",
+        "no_buffs_inventory": "Aucun buff dans l'inventaire.",
+        "paused": "En pause",
+        "fortiori_title": "FORTIORI",
+        "ending_unlocked": "\"\" débloqué !  / fins {count} {name} {total}",
+        "iori_name": "Iori",
+        "buff_name": "Buff",
+        "buffs_unlocked": "Buffs débloqués : {count}",
+        "compendium_buffs": "Recueil : buffs",
+        "compendium_debuffs": "Recueil : Affaiblissements",
+        "show_buffs_toggle": "Afficher : buffs",
+        "show_debuffs_toggle": "Afficher : Affaiblissements",
+        "dating_continue": "Continuer Date",
+        "dating_new": "Nouvelle date",
+        "dating_gallery": "Galerie",
+        "ending_together": "Ensemble",
+        "ending_image": "Image",
+        "ending_famous": "Célèbre",
+        "ending_lol": "LOLOLOL",
+        "ending_fort_iori": "Fort Iori",
+        "ending_equality": "Égalité",
+        "ending_iam": "Je suis",
+        "ending_chaos": "Chaos",
+        "card_stack_details": "Détails de la pile de cartes ({num_cards} carte{s_suffix})",
+        "card_value": "Valeur : {value}",
+        "card_lives": "Vies : {lives}",
+        "card_risk": "Risque de casse : {percentage}%",
+        "card_gift": "Nombre aléatoire activé",
+        "card_shattering_in": "SE BRISE dans : {turns} tour{s_suffix}",
+        "card_frozen_now": "Gelé (Se brise au prochain tour)",
+        "card_freezing_in": "Gèle dans : {turns} tour{s_suffix}",
+        "card_freezing_now": "Gèle (Au prochain tour)",
+        "card_active_effects": "Effets actifs :",
+        "card_no_effects": "Aucun effet actif"
+    },
+    "game": {
+        "score_label": "Score : {score}",
+        "turn_label": "Tour : {turn}",
+        "game_over": "PARTIE TERMINÉE",
+        "you_won": "VICTOIRE !",
+        "fortiori": "Fortiori",
+        "how_to_play": "Comment jouer",
+        "coins_tooltip": "Votre nombre actuel de pièces.",
+        "splits_tooltip": "Les divisions permettent de dupliquer une carte en la maintenant.",
+        "turn_tooltip": "Le numéro du tour actuel.",
+        "no_cards_life": "Aucune carte à qui donner une vie !",
+        "no_cards_lives": "Aucune carte à qui donner des vies !",
+        "plus_one_life": "+1 Vie !",
+        "plus_ten_lives": "+10 Vies distribuées !",
+        "boss_skip_token": "Jeton de passe-boss obtenu !",
+        "cannot_boss_fight": "Impossible à utiliser pendant un combat de boss !",
+        "no_effect_turn_zero": "Aucun effet au tour 0 !",
+        "royal_pardon_anim": "Grâce royale !",
+        "cards_assimilated": "Cartes assimilées !",
+        "no_deals": "Aucune affaire disponible.",
+        "pudding_king_gift": "Don du Roi Pudding !"
+    },
+    "stats": {
+        "title": "Statistiques",
+        "highest_score": "Meilleur score : {prefix}{score}",
+        "games_played": "Parties jouées : {count}",
+        "games_won": "Parties gagnées : {count}",
+        "bosses_defeated": "Boss vaincus : {count}",
+        "buffs_unlocked": "Buffs débloqués : {count}",
+        "challenges_completed": "Défis accomplis : {done}/{total}"
+    },
+    "credits": {
+        "title": "Crédits",
+        "designer": "Concepteur de jeu et plus :",
+        "tester": "Testeur :",
+        "font_used": "Police utilisée :",
+        "assets_used": "Assets utilisés pour la couverture 3D :",
+        "soundtrack": "Bande sonore par :"
+    },
+    "compendium": {
+        "title_buffs": "Compendium : Buffs",
+        "title_debuffs": "Compendium : Debuffs",
+        "page": "Page {current}/{total}"
+    },
+    "settings_labels": {
+        "title": "Paramètres",
+        "resolution": "Résolution : {res}",
+        "mode_fullscreen": "Mode : Plein écran",
+        "mode_windowed": "Mode : Fenêtré",
+        "music_volume": "Volume de la musique",
+        "sfx_volume": "Volume des effets",
+        "menu_music": "Musique du menu : {track}",
+        "menu_music_1": "1 (Par défaut)",
+        "menu_music_2": "2 (Alternative)",
+        "darkness": "Obscurité",
+        "crt_lines": "Lignes CRT",
+        "scroll_speed": "Vitesse de défilement",
+        "background_color": "Fond : Couleur",
+        "background_black": "Fond : Noir",
+        "silhouette_on": "Silhouette : Oui",
+        "silhouette_off": "Silhouette : Non",
+        "motion": "Mouvement : {mode}",
+        "text_size": "Taille du texte : {size}",
+        "readability_on": "Police lisible : Oui",
+        "readability_off": "Police lisible : Non",
+        "language": "Langue : {lang}",
+        "controller_mapping": "Configuration de la manette",
+        "ctrl_joystick": "Stick gauche pour naviguer",
+        "ctrl_lt": "Gâchette gauche pour cliquer (sélection)",
+        "ctrl_rt": "Gâchette droite pour clic droit",
+        "ctrl_shoulder": "Boutons d'épaule pour la molette",
+        "ctrl_b": "B / Rond pour revenir"
+    },
+    "tutorial": {
+        "welcome": "Bienvenue dans Fortiori :D Clique pour continuer.",
+        "multiply": "Clique sur Multiplier et vois ce qui se passe ,':)",
+        "waiting_for_score": "tic tac tic :o",
+        "score": "Le résultat devient ton nouveau Score ! Ton prochain produit doit être PLUS GRAND :O",
+        "tap_card": "Clique sur une carte [clic gauche] pour augmenter sa valeur :) ou [clic droit] pour en savoir plus.",
+        "split_gained": "Tu as obtenu une 'Division' ! Maintiens [clic gauche] sur une carte pour la diviser.",
+        "stack_created": "Les cartes se superposent ! Utilise la [MOLETTE] pour parcourir la pile.",
+        "buff_gained": "Tu as obtenu un buff ! Clique sur le bouton ou appuie sur TAB pour ouvrir l'inventaire.",
+        "use_buff": "Voici ton inventaire de buffs. Pour utiliser un buff, maintiens [clic gauche] :)",
+        "pre_boss_warning": "attention ! prochain tour : un boss >:D",
+        "boss_hover_tip": "Survole le nom du boss pour découvrir sa capacité. Réduis ses PV à zéro !",
+        "post_boss_info": "tu as appris toutes les bases de Fortiori ! Bats le 5e boss pour débloquer le mode infini :D",
+        "finished": "c'est Fortiori ! Je n'ai pas de grande philosophie, amuse-toi et dis-moi si tu veux des ajouts :)"
+    },
+    "help": {
+        "tapping_holding": "Cliquer, maintenir et défiler",
+        "basic_text": "- Cliquer [gauche] : Cliquez sur une carte pour augmenter sa valeur. Chaque clic augmente aussi le risque de casse.\n- Maintenir [gauche] : Si vous avez des 'Divisions', maintenez une carte 2 secondes pour diviser sa valeur.\n- Détails [droit] : Clic droit sur une carte pour voir valeur, vies et effets actifs.\n- Défiler : Utilisez la molette sur une pile pour parcourir les cartes.",
+        "card_milestones": "Jalons de cartes",
+        "advanced_text": "Vous pouvez obtenir une carte quand votre score atteint une puissance de 10 (10, 100, 1000, etc.).\n- Les 13 premiers jalons sont garantis.\n- Au-delà, 50% de chance par jalon.\n- Au-delà du 3e jalon (score > 1 000), les nouvelles cartes ont 0 vie — beaucoup plus risqué !",
+        "the_goal": "L'objectif",
+        "win_text_1": "Pour progresser, le produit de vos cartes doit être SUPÉRIEUR à votre Score actuel.\nSi le produit est inférieur ou égal, la partie est terminée.",
+        "ultimate_victory": "Victoire ultime",
+        "win_text_2": "Pour gagner, vous devez vaincre les 5 boss qui apparaissent sur la chronologie de la carte."
+    },
+    "challenges": {
+        "corn_road_name": "Route du maïs",
+        "corn_road_desc": "Survivez 20 tours. Chaque tour applique un debuff aléatoire.",
+        "day_stalker_name": "Rôdeur diurne",
+        "day_stalker_desc": "Combattez tous les boss normaux, puis un boss final aléatoire.",
+        "night_prowler_name": "Prédateur nocturne",
+        "night_prowler_desc": "Combattez chaque boss du jeu les uns après les autres.",
+        "weed_plants_name": "Mauvaises herbes",
+        "weed_plants_desc": "Toutes les cartes commencent avec +25% de risque.",
+        "you_are_done_name": "C'est fini",
+        "you_are_done_desc": "Vous n'obtiendrez AUCUNE nouvelle carte.",
+        "presents_mode_name": "Cadeaux 4 U",
+        "presents_mode_desc": "Chaque carte a 50% de chance d'être un 'Cadeau'. Les cadeaux donnent un bonus de valeur aléatoire (-3 à +3).",
+        "corn_road.name": "Route du maïs",
+        "corn_road.desc": "Survivez 20 tours. Chaque tour applique un débuff aléatoire.",
+        "day_stalker.name": "Traqueur de jour",
+        "day_stalker.desc": "Combattez tous les boss normaux suivis d'un boss de fin de partie aléatoire.",
+        "night_prowler.name": "Rôdeur nocturne",
+        "night_prowler.desc": "Combattez tous les boss du jeu consécutivement.",
+        "weed_plants.name": "Plantes de mauvaises herbes",
+        "weed_plants.desc": "Toutes les cartes commencent avec +25 % de risque.",
+        "you_are_done.name": "Vous avez terminé",
+        "you_are_done.desc": "Vous ne gagnerez PAS de nouvelles cartes.",
+        "presents_mode.name": "Cadeaux 4 U",
+        "presents_mode.desc": "Toutes les cartes ont 50 % de chances d'être un « cadeau ». Les cadeaux donnent un bonus de valeur aléatoire (-3 à +3)."
+    },
+    "play_styles": {
+        "royal_desc": "Fortiori classique",
+        "ancient_desc": "Commencez avec 3 cartes et un buff. Le risque n'augmente que de 1%.",
+        "synth_desc": "Toutes les cases vides de la carte sont remplacées par un événement aléatoire.",
+        "the_matrix_desc": "Commencez avec 10 cartes, vous n'en obtiendrez plus.",
+        "frosty_desc": "Les cartes gèlent après 10 tours, puis se brisent 5 tours plus tard. Perdre une vie réinitialise seulement le gel.",
+        "the_stage_desc": "Toucher une carte touche toutes les cartes en même temps.",
+        "jungle_desc": "Pas de boutique, pas de pièces. Une expérience plus pure.",
+        "flower_bed_desc": "Les cartes avec des vies s'additionnent au lieu de se multiplier.",
+        "mix_desc": "Combine le gameplay et les thèmes de deux styles aléatoires (sauf Royal).",
+        "royal": "Royal",
+        "ancient": "Ancien",
+        "synth": "Synthé",
+        "the_matrix": "La matrice",
+        "frosty_heights": "Glacial",
+        "the_stage": "La scène",
+        "jungle": "Jungle",
+        "flower_bed": "Parterre de fleurs",
+        "mix": "Mélanger",
+        "frosty_heights_desc": "Les cartes gèlent après 10 tours, puis se brisent après 5 tours supplémentaires. Perdre une vie réinitialise uniquement la minuterie de gel.",
+        "Royal_desc": "Fortiori classique",
+        "Ancient_desc": "Commencez avec 3 cartes et un buff. Le risque n’augmente que de 1 %",
+        "Synth_desc": "Tous les nœuds de carte vides sont remplacés par un événement aléatoire",
+        "The Matrix_desc": "Commencez avec 10 cartes, vous n’obtiendrez plus de cartes.",
+        "Frosty Heights_desc": "Les cartes gèlent après 10 tours, puis se brisent après 5 tours supplémentaires. Perdre une vie réinitialise uniquement la minuterie de gel.",
+        "The Stage_desc": "En appuyant sur une carte, vous appuyez sur toutes les cartes à la fois.",
+        "Jungle_desc": "Pas de magasins, pas de pièces de monnaie. Une expérience plus pure.",
+        "Flower Bed_desc": "Les cartes avec des vies s'additionnent au lieu de se multiplier.",
+        "Mix_desc": "Combine le gameplay et les thèmes de deux autres styles aléatoires (hors Royal)."
+    },
+    "unlock_hints": {
+        "royal": "Débloqué par défaut.",
+        "ancient": "Se débloque en jouant davantage.",
+        "jungle": "Battez 2 boss différents pour débloquer.",
+        "frosty_heights": "Atteignez un score de 8 848.",
+        "synth": "Atteignez un score de 384 400.",
+        "the_matrix": "Se débloque en jouant davantage.",
+        "the_stage": "Battez 2 boss et utilisez 11 buffs.",
+        "flower_bed": "Se débloque en jouant davantage.",
+        "mix": "Gagnez votre première partie."
+    },
+    "shop": {
+        "buy_one_life": "+1 Vie (3p)",
+        "buy_ten_lives": "+10 Vies (25p)",
+        "buy_split": "+1 Division (8p)",
+        "buy_card": "+1 Carte (12p)",
+        "skip_boss": "Passer le boss (50p)",
+        "reroll": "Relancer (1p)"
+    },
+    "buff": {
+        "royal_pardon": {
+            "name": "Grâce royale"
+        },
+        "countryside_robbery": {
+            "name": "Vol à la campagne"
+        },
+        "knighting_ceremony": {
+            "name": "Cérémonie d'adoubement"
+        },
+        "divine_favor": {
+            "name": "Je promets"
+        },
+        "foul_hooters": {
+            "name": "Fausses sirènes"
+        },
+        "breastfeeding": {
+            "name": "Allaitement maternel"
+        },
+        "vaccine": {
+            "name": "Vaccin"
+        },
+        "amulet_of_warding": {
+            "name": "Amulette de protection"
+        },
+        "its_a_boy": {
+            "name": "C'est un garçon"
+        },
+        "banner_of_unity": {
+            "name": "Bannière de l'unité"
+        },
+        "unwavering_loyalty": {
+            "name": "S'il vous plaît, revenez"
+        },
+        "master_blacksmith": {
+            "name": "Littéralement drogues"
+        },
+        "balls": {
+            "name": "Tu m'as fait"
+        },
+        "peenur": {
+            "name": "Je t'aime"
+        },
+        "veteran_warrior": {
+            "name": "Les trois chevaliers"
+        },
+        "harnessing_fear": {
+            "name": "Exploiter la peur"
+        },
+        "war_bonds": {
+            "name": "Obligations de guerre"
+        },
+        "leg_day": {
+            "name": "Jour de jambe"
+        },
+        "shield_wall": {
+            "name": "Mur de bouclier"
+        },
+        "pudding_king": {
+            "name": "Roi du pudding"
+        },
+        "guardian_angel": {
+            "name": "J'espère que ça marche"
+        },
+        "cookie_clicker": {
+            "name": "Cliqueur de cookies"
+        },
+        "four_of_a_kind": {
+            "name": "C'est fantastique !"
+        },
+        "time_travel": {
+            "name": "Voyage dans le temps"
+        },
+        "asmongold": {
+            "name": "Asmongold"
+        },
+        "three_fools": {
+            "name": "Trois idiots"
+        },
+        "gripping_tale": {
+            "name": "Conte captivant"
+        },
+        "for_those_who_come_after": {
+            "name": "Pour ceux qui viendront après"
+        },
+        "this_ffffire": {
+            "name": "Ce Fffffire"
+        },
+        "reboot": {
+            "name": "Redémarrer"
+        },
+        "nrg_drink": {
+            "name": "BOISSON NRG"
+        },
+        "card_assimilation": {
+            "name": "Assimilation de cartes"
+        },
+        "jesters_folly": {
+            "name": "La folie du bouffon"
+        },
+        "equalizer": {
+            "name": "Égaliseur"
+        },
+        "siphon": {
+            "name": "Siphon"
+        },
+        "chain_reaction": {
+            "name": "Réaction en chaîne"
+        },
+        "value_inversion": {
+            "name": "Inversion de valeur"
+        },
+        "odd_job": {
+            "name": "Petit boulot"
+        },
+        "fibonacci_sequence": {
+            "name": "Séquence de Fibonacci"
+        },
+        "perfect_squares": {
+            "name": "Carrés parfaits"
+        },
+        "the_underdog": {
+            "name": "L'opprimé"
+        },
+        "life_for_power": {
+            "name": "La vie pour le pouvoir"
+        },
+        "gamblers_charm": {
+            "name": "Charme du joueur"
+        },
+        "divine_shield": {
+            "name": "Bouclier divin"
+        },
+        "last_stand": {
+            "name": "Dernier combat"
+        },
+        "risk_harmonization": {
+            "name": "Harmonisation des risques"
+        },
+        "tontine": {
+            "name": "Tontine"
+        },
+        "battle_hardened": {
+            "name": "Endurci au combat"
+        },
+        "overcharge": {
+            "name": "Surcharge"
+        },
+        "mitosis": {
+            "name": "Mitose"
+        },
+        "royal_marriage": {
+            "name": "Mariage Royal"
+        },
+        "cloning_vat": {
+            "name": "Clone ciblé"
+        },
+        "smelting": {
+            "name": "Fonte"
+        },
+        "growth_spurt": {
+            "name": "Poussée de croissance"
+        },
+        "ancestral_knowledge": {
+            "name": "Connaissance ancestrale"
+        },
+        "juggernaut": {
+            "name": "Juggernaut"
+        },
+        "re-roll": {
+            "name": "Relance la plus basse/la plus élevée"
+        },
+        "payday": {
+            "name": "Jour de paie"
+        },
+        "tax_refund": {
+            "name": "Remboursement d'impôt"
+        },
+        "scavenger": {
+            "name": "Charognard"
+        },
+        "gilding": {
+            "name": "Dorure"
+        },
+        "numerical_harmony": {
+            "name": "Harmonie numérique"
+        },
+        "debt_forgiven": {
+            "name": "Dette remise"
+        },
+        "echo_chamber": {
+            "name": "Chambre d'écho"
+        },
+        "glimpse_of_the_future": {
+            "name": "Aperçu du futur"
+        },
+        "turn_the_tide": {
+            "name": "Renversez la tendance"
+        },
+        "royal_guard": {
+            "name": "Garde royale"
+        },
+        "monastic_seclusion": {
+            "name": "Isolement monastique"
+        },
+        "blink_dagger": {
+            "name": "Intrication quantique"
+        },
+        "shuffling_the_deck": {
+            "name": "Rappel de carte"
+        },
+        "palindrome_power": {
+            "name": "Pouvoir palindrome"
+        },
+        "rally": {
+            "name": "Rallier"
+        },
+        "fortification": {
+            "name": "Fortification"
+        },
+        "royal_decree": {
+            "name": "Arrêté Royal"
+        },
+        "shadow_broker": {
+            "name": "Courtier fantôme"
+        },
+        "unstable_concoction": {
+            "name": "Concoction instable"
+        },
+        "hoarder": {
+            "name": "Accusateur"
+        },
+        "nine_lives": {
+            "name": "Neuf vies"
+        },
+        "fair_trade": {
+            "name": "Lien à vie"
+        },
+        "chastity_belt": {
+            "name": "Ceinture de chasteté"
+        },
+        "investment": {
+            "name": "Investissement"
+        },
+        "the_six_win": {
+            "name": "La dîme des Six"
+        },
+        "diminisher_win": {
+            "name": "Bénédiction du Diminateur"
+        },
+        "erosion_win": {
+            "name": "Essence de l'érosion"
+        },
+        "road_sign_win": {
+            "name": "La perspicacité de Pathfinder"
+        },
+        "eclipse_win": {
+            "name": "Faveur d'Éclipse"
+        },
+        "royal_pardon.name": "Grâce royale",
+        "royal_pardon.desc": "Supprimez les 3 cartes de valeur la plus basse et réinitialisez le risque de toutes les cartes à 0 %.",
+        "countryside_robbery.name": "Vol à la campagne",
+        "countryside_robbery.desc": "Divisez instantanément votre score actuel par le nombre de tours. (Non utilisable dans les combats de boss)",
+        "knighting_ceremony.name": "Cérémonie d'adoubement",
+        "knighting_ceremony.desc": "Marque 2 cartes aléatoires. Lorsque cette carte est exploitée, sa valeur sera au carré.",
+        "divine_favor.name": "Je promets",
+        "divine_favor.desc": "Double la valeur de la carte la plus risquée et supprime son risque.",
+        "foul_hooters.name": "Fausses sirènes",
+        "foul_hooters.desc": "Supprimez une carte pour réduire le risque de perdre la moitié de vos cartes de 10 %",
+        "breastfeeding.name": "Allaitement maternel",
+        "breastfeeding.desc": "Ajoute une valeur +6 et +9 à deux cartes aléatoires.",
+        "vaccine.name": "Vaccin",
+        "vaccine.desc": "Vos 3 prochains clics n’augmentent pas le risque.",
+        "amulet_of_warding.name": "Amulette de protection",
+        "amulet_of_warding.desc": "Je ne te laisserai pas me la prendre",
+        "its_a_boy.name": "C'est un garçon",
+        "its_a_boy.desc": "Crée une copie d'une carte aléatoire.",
+        "banner_of_unity.name": "Bannière de l'unité",
+        "banner_of_unity.desc": "Vos 5 cartes de valeur la plus élevée gagnent la valeur de la première carte.",
+        "unwavering_loyalty.name": "S'il vous plaît, revenez",
+        "unwavering_loyalty.desc": "Supprimez votre carte la moins puissante pour réduire instantanément votre score actuel (ou les HP du boss) de 50 %.",
+        "master_blacksmith.name": "Littéralement drogues",
+        "master_blacksmith.desc": "Vos taps donnent +3 au lieu de +1 pendant 5 tours.",
+        "balls.name": "Tu m'as fait",
+        "balls.desc": "Toutes les cartes de valeur paire gagnent une valeur de +2.",
+        "peenur.name": "Je t'aime",
+        "peenur.desc": "Toutes les cartes de valeur impaire gagnent une valeur de +3.",
+        "veteran_warrior.name": "Les trois chevaliers",
+        "veteran_warrior.desc": "3 cartes aléatoires deviennent des chevaliers. Ils gagnent une valeur de +3 lorsque vous frappez plusieurs fois.",
+        "harnessing_fear.name": "Exploiter la peur",
+        "harnessing_fear.desc": "Ajoutez le pourcentage de risque de toutes les cartes à leur valeur.",
+        "war_bonds.name": "Obligations de guerre",
+        "war_bonds.desc": "Réduit votre score actuel (ou les HP du boss) de 10 %.",
+        "leg_day.name": "Jour de jambe",
+        "leg_day.desc": "TOUTES les cartes d'une valeur inférieure à 10 sont mises à 10.",
+        "shield_wall.name": "Mur de bouclier",
+        "shield_wall.desc": "Une carte aléatoire peut être exploitée 3 fois avant que son risque n'augmente.",
+        "pudding_king.name": "Roi du pudding",
+        "pudding_king.desc": "Gagnez une nouvelle carte dont la valeur est égale à votre nombre total de cartes. Cette nouvelle carte est verrouillée.",
+        "guardian_angel.name": "J'espère que ça marche",
+        "guardian_angel.desc": "Pour ce tour, si une carte se brise, elle est réanimée.",
+        "cookie_clicker.name": "Cliqueur de cookies",
+        "cookie_clicker.desc": "Le robinet suivant ajoute une valeur de +10 au lieu de +1. Chaque pression suivante diminue ce bonus de 1 (minimum +1).",
+        "four_of_a_kind.name": "C'est fantastique !",
+        "four_of_a_kind.desc": "Les quatre premières cartes sont mises au carré.",
+        "time_travel.name": "Voyage dans le temps",
+        "time_travel.desc": "Reculez de 5 tours. La carte est réinitialisée ; les rencontres de boss sont remplacées par des chemins séparés. (Non utilisable dans les combats de boss)",
+        "asmongold.name": "Asmongold",
+        "asmongold.desc": "Supprimez les 2 cartes de valeur la plus basse et donnez une valeur de +2 à toutes les autres cartes.",
+        "three_fools.name": "Trois idiots",
+        "three_fools.desc": "Gagnez 3 cartes de valeur 2 et 50% de risque chacune.",
+        "gripping_tale.name": "Conte captivant",
+        "gripping_tale.desc": "Pour chaque carte avec 30 % de risque ou plus, gagnez un Split.",
+        "for_those_who_come_after.name": "Pour ceux qui viendront après",
+        "for_those_who_come_after.desc": "Chaque carte avec exactement une vie restante gagne une vie supplémentaire.",
+        "this_ffffire.name": "Ce Fffffire",
+        "this_ffffire.desc": "Sacrifiez votre carte de valeur la plus élevée pour gagner 3 nouvelles cartes avec 1 valeur et 1 vie chacune.",
+        "reboot.name": "Redémarrer",
+        "reboot.desc": "Gardez les 3 cartes les plus basses et réinitialisez le score à zéro.",
+        "nrg_drink.name": "BOISSON NRG",
+        "nrg_drink.desc": "Pendant les 3 tours suivants, la vitesse de jeu est fixée à 10x.",
+        "card_assimilation.name": "Assimilation de cartes",
+        "card_assimilation.desc": "Détruit instantanément toutes les cartes empilées, ajoutant leur valeur à la carte du dessus de leur pile.",
+        "jesters_folly.name": "La folie du bouffon",
+        "jesters_folly.desc": "Échange instantanément les valeurs de vos cartes de valeur la plus élevée et la plus basse.",
+        "equalizer.name": "Égaliseur",
+        "equalizer.desc": "Définit instantanément la valeur de toutes vos cartes à leur valeur moyenne.",
+        "siphon.name": "Siphon",
+        "siphon.desc": "Draine instantanément toute la valeur sauf 1 de votre carte la plus basse et la donne à votre carte la plus élevée.",
+        "chain_reaction.name": "Réaction en chaîne",
+        "chain_reaction.desc": "Amene instantanément chaque carte (de gauche à droite) à ajouter sa valeur à la carte à sa droite.",
+        "value_inversion.name": "Inversion de valeur",
+        "value_inversion.desc": "Inverse instantanément la valeur de toutes les cartes (Valeur = 100 - Valeur). Min 1.",
+        "odd_job.name": "Petit boulot",
+        "odd_job.desc": "Donne instantanément une valeur de +5 à toutes les cartes de valeur impaire et une valeur de -1 à toutes les cartes de valeur paire (Min 1).",
+        "fibonacci_sequence.name": "Séquence de Fibonacci",
+        "fibonacci_sequence.desc": "Donne instantanément une valeur de +2 à toutes les cartes dont la valeur est un nombre de Fibonacci.",
+        "perfect_squares.name": "Carrés parfaits",
+        "perfect_squares.desc": "Met instantanément au carré la valeur de toute carte qui est un carré parfait (par exemple, 4, 9, 16).",
+        "the_underdog.name": "L'opprimé",
+        "the_underdog.desc": "Triple instantanément la valeur de vos 3 cartes de valeur la plus basse.",
+        "life_for_power.name": "La vie pour le pouvoir",
+        "life_for_power.desc": "Sacrifiez instantanément 1 vie parmi toutes les cartes qui en ont plus de 1. Pour chaque vie sacrifiée, une carte aléatoire gagne +5 en valeur.",
+        "gamblers_charm.name": "Charme du joueur",
+        "gamblers_charm.desc": "Accorde instantanément une valeur de bonus de carte aléatoire et un risque égal à ses vies actuelles.",
+        "divine_shield.name": "Bouclier divin",
+        "divine_shield.desc": "Accorde instantanément à votre carte de valeur la plus élevée un statut « Blindé », empêchant tout gain de risque pendant 99 clics.",
+        "last_stand.name": "Dernier combat",
+        "last_stand.desc": "Met instantanément toutes vos cartes à 0 vie, mais double leur valeur actuelle.",
+        "risk_harmonization.name": "Harmonisation des risques",
+        "risk_harmonization.desc": "Définit instantanément le risque de toutes les cartes égal à la carte à risque le plus faible que vous contrôlez.",
+        "tontine.name": "Tontine",
+        "tontine.desc": "Totalise instantanément toutes les vies de toutes les cartes et les redistribue aussi uniformément que possible.",
+        "battle_hardened.name": "Endurci au combat",
+        "battle_hardened.desc": "Accorde instantanément +2 vies à la carte présentant le risque le plus élevé.",
+        "overcharge.name": "Surcharge",
+        "overcharge.desc": "Double instantanément la valeur et le risque (jusqu'à 25 clics) d'une carte aléatoire.",
+        "mitosis.name": "Mitose",
+        "mitosis.desc": "Accorde instantanément une charge partagée et divise votre carte de valeur la plus élevée.",
+        "royal_marriage.name": "Mariage Royal",
+        "royal_marriage.desc": "Détruit instantanément vos 2 cartes de valeur la plus basse et crée une nouvelle carte avec leur valeur et leurs vies combinées.",
+        "cloning_vat.name": "Clone ciblé",
+        "cloning_vat.desc": "La prochaine carte que vous exploiterez avec succès sera clonée (valeur, vies, clics, statuts).",
+        "smelting.name": "Fonte",
+        "smelting.desc": "Détruit instantanément une carte aléatoire et vous accorde des pièces égales à sa valeur.",
+        "growth_spurt.name": "Poussée de croissance",
+        "growth_spurt.desc": "Définit instantanément la valeur de toutes les cartes « 1 valeur » à 5.",
+        "ancestral_knowledge.name": "Connaissance ancestrale",
+        "ancestral_knowledge.desc": "Crée instantanément une nouvelle carte avec une valeur égale au numéro du tour en cours.",
+        "juggernaut.name": "Juggernaut",
+        "juggernaut.desc": "Donne instantanément +10 à votre carte de valeur la plus élevée, mais elle perd 1 vie (si elle en a plus de 1).",
+        "re-roll.name": "Relance la plus basse/la plus élevée",
+        "re-roll.desc": "Relance instantanément la valeur de chaque carte à un nouveau nombre aléatoire entre les valeurs de carte actuelles les plus basses et les plus élevées.",
+        "payday.name": "Jour de paie",
+        "payday.desc": "Gagnez instantanément des pièces égales au nombre de cartes que vous contrôlez.",
+        "tax_refund.name": "Remboursement d'impôt",
+        "tax_refund.desc": "Gagnez instantanément 1 pièce pour chaque score de 1 000, jusqu'à un maximum de 50 pièces.",
+        "scavenger.name": "Charognard",
+        "scavenger.desc": "Gagnez instantanément 1 pièce pour chaque tuile de carte « vide » que vous avez visitée.",
+        "gilding.name": "Dorure",
+        "gilding.desc": "Fixe instantanément le risque d'une carte aléatoire à 0 % et lui donne une valeur de +10.",
+        "numerical_harmony.name": "Harmonie numérique",
+        "numerical_harmony.desc": "Accorde instantanément une valeur de +10 aux cartes dont la valeur se termine par 0 et une valeur de +5 aux cartes se terminant par 5.",
+        "debt_forgiven.name": "Dette remise",
+        "debt_forgiven.desc": "Réduit instantanément les HP du Boss actuel de 30 %. S'il n'y a pas de boss, réduit votre score de 30 %.",
+        "echo_chamber.name": "Chambre d'écho",
+        "echo_chamber.desc": "Crée instantanément une nouvelle carte d'une valeur égale à 1 + le nombre de cartes dans votre plus grande pile.",
+        "glimpse_of_the_future.name": "Aperçu du futur",
+        "glimpse_of_the_future.desc": "Réinitialise instantanément votre score à 0. (Non utilisable dans les combats de boss)",
+        "turn_the_tide.name": "Renversez la tendance",
+        "turn_the_tide.desc": "Si votre score est inférieur aux HP du Boss, échangez-les instantanément.",
+        "royal_guard.name": "Garde royale",
+        "royal_guard.desc": "Accorde instantanément à vos 2 cartes de valeur la plus faible un statut « Blindé », empêchant tout gain de risque pendant 3 clics.",
+        "monastic_seclusion.name": "Isolement monastique",
+        "monastic_seclusion.desc": "Double instantanément la valeur de votre carte la plus élevée, mais cette carte devient « verrouillée » (inexploitable).",
+        "blink_dagger.name": "Intrication quantique",
+        "blink_dagger.desc": "Relie instantanément vos cartes de valeur la plus élevée et la plus faible. En toucher un augmente le risque des deux. La multiplication compte la valeur liée deux fois.",
+        "shuffling_the_deck.name": "Rappel de carte",
+        "shuffling_the_deck.desc": "Détruisez instantanément toutes les cartes avec 1 point de vie ou moins, en ajoutant leur valeur totale à votre préfixe Fortiori permanent (si actif) ou à votre score.",
+        "palindrome_power.name": "Pouvoir palindrome",
+        "palindrome_power.desc": "Double instantanément la valeur de toute carte (plus de 9) dont la valeur est un palindrome (par exemple, 22, 131).",
+        "rally.name": "Rallier",
+        "rally.desc": "Donne instantanément à toutes les cartes une valeur bonus égale au nombre total de cartes que vous contrôlez.",
+        "fortification.name": "Fortification",
+        "fortification.desc": "Accorde instantanément +1 de vie à toutes les cartes, mais elles perdent chacune 1 valeur (jusqu'à un minimum de 1).",
+        "royal_decree.name": "Arrêté Royal",
+        "royal_decree.desc": "Donne instantanément une valeur de +25 à toutes les cartes d'une valeur supérieure à 50, mais ces cartes deviennent « verrouillées ».",
+        "shadow_broker.name": "Courtier fantôme",
+        "shadow_broker.desc": "Détruit instantanément toutes les cartes ayant un effet de statut négatif, vous accordant 2 pièces pour chaque carte détruite.",
+        "unstable_concoction.name": "Concoction instable",
+        "unstable_concoction.desc": "Applique instantanément un effet de statut positif aléatoire (« Chevalier », « Vétéran » ou « Bouclié ») à 2 cartes aléatoires.",
+        "hoarder.name": "Accusateur",
+        "hoarder.desc": "Donne instantanément à toutes les cartes une valeur bonus égale à vos pièces divisées par 10.",
+        "nine_lives.name": "Neuf vies",
+        "nine_lives.desc": "Fixe instantanément la vie d'une carte aléatoire à 9.",
+        "fair_trade.name": "Lien à vie",
+        "fair_trade.desc": "La carte avec le plus petit nombre de vies gagne une valeur de +3 pour chaque vie de la carte avec la valeur la plus élevée. La carte de la valeur la plus élevée perd la moitié de son risque.",
+        "chastity_belt.name": "Ceinture de chasteté",
+        "chastity_belt.desc": "Augmente instantanément la valeur de toutes les cartes avec un risque de 0 % de 50 %.",
+        "investment.name": "Investissement",
+        "investment.desc": "Dépense instantanément toutes vos pièces, répartissant leur valeur en bonus de manière égale entre toutes vos cartes.",
+        "the_six_win.name": "La dîme des Six",
+        "the_six_win.desc": "Gagnez de manière permanente 10 % de votre score actuel en bonus pour votre prochain produit.",
+        "diminisher_win.name": "Bénédiction du Diminateur",
+        "diminisher_win.desc": "Multipliez définitivement votre prochain produit par lui-même (votre produit est au carré).",
+        "erosion_win.name": "Essence de l'érosion",
+        "erosion_win.desc": "Modifie définitivement le score. Votre nouvelle partition devient Ancienne partition + Produit.",
+        "road_sign_win.name": "La perspicacité de Pathfinder",
+        "road_sign_win.desc": "Ajoute de manière permanente le pourcentage de risque de chaque carte à sa valeur lors de la multiplication.",
+        "eclipse_win.name": "Faveur d'Éclipse",
+        "eclipse_win.desc": "La valeur maximale qu’une carte peut atteindre est multipliée par 10."
+    },
+    "debuff": {
+        "half_life": {
+            "name": "Demi-vie"
+        },
+        "one_half": {
+            "name": "1/2"
+        },
+        "bank_fraud": {
+            "name": "Fraude bancaire"
+        },
+        "penetration": {
+            "name": "Pénétration"
+        },
+        "castration": {
+            "name": "Castration"
+        },
+        "amnesia": {
+            "name": "Amnésie"
+        },
+        "troll": {
+            "name": "Troll"
+        },
+        "granny": {
+            "name": "Mamie"
+        },
+        "the_village_fool": {
+            "name": "Le fou du village"
+        },
+        "dreaded": {
+            "name": "Redouté"
+        },
+        "centipede": {
+            "name": "mille-pattes"
+        },
+        "witchs_curse": {
+            "name": "La malédiction de la sorcière"
+        },
+        "the_black_spot": {
+            "name": "La tache noire"
+        },
+        "lords_greed": {
+            "name": "La cupidité du Seigneur"
+        },
+        "curse_of_midas_shadow": {
+            "name": "Malédiction de l'Ombre de Midas"
+        },
+        "castle_upkeep": {
+            "name": "Entretien du château"
+        },
+        "the_scapegoat": {
+            "name": "Le bouc émissaire"
+        },
+        "rout": {
+            "name": "Déroute"
+        },
+        "peasants_lot": {
+            "name": "Lot du paysan"
+        },
+        "specters_drain": {
+            "name": "Drain du Spectre"
+        },
+        "jimbos_folly": {
+            "name": "La folie de Jimbo"
+        },
+        "sudden_dread": {
+            "name": "Effroi soudain"
+        },
+        "humbling_blow": {
+            "name": "Coup humiliant"
+        },
+        "bureaucracy": {
+            "name": "Bureaucratie"
+        },
+        "the_plague": {
+            "name": "La peste"
+        },
+        "rust": {
+            "name": "Rouiller"
+        },
+        "economic_downturn": {
+            "name": "Ralentissement économique"
+        },
+        "decay": {
+            "name": "Pourriture"
+        },
+        "re_education": {
+            "name": "Rééducation"
+        },
+        "obsolescence": {
+            "name": "Obsolescence"
+        },
+        "paranoia": {
+            "name": "Paranoïa"
+        },
+        "heavy_chains": {
+            "name": "Chaînes lourdes"
+        },
+        "contagion": {
+            "name": "Contagion"
+        },
+        "feedback_loop": {
+            "name": "Boucle de rétroaction"
+        },
+        "fragility": {
+            "name": "Fragilité"
+        },
+        "famine": {
+            "name": "Famine"
+        },
+        "vampirism": {
+            "name": "Vampirisme"
+        },
+        "glassification": {
+            "name": "Glassification"
+        },
+        "regression": {
+            "name": "Régression"
+        },
+        "collateral_damage": {
+            "name": "Dommages collatéraux"
+        },
+        "blizzard": {
+            "name": "Blizzard"
+        },
+        "short_term_memory": {
+            "name": "Mémoire à court terme"
+        },
+        "unraveling": {
+            "name": "Démêler"
+        },
+        "tithe": {
+            "name": "Dîme"
+        },
+        "tax_season": {
+            "name": "Saison des impôts"
+        },
+        "inflation": {
+            "name": "Inflation"
+        },
+        "poverty": {
+            "name": "Pauvreté"
+        },
+        "stagnation": {
+            "name": "Stagnation"
+        },
+        "boss_favor": {
+            "name": "Faveur du patron"
+        },
+        "miscalculation": {
+            "name": "Erreur de calcul"
+        },
+        "doubt": {
+            "name": "Doute"
+        },
+        "chaos": {
+            "name": "Chaos"
+        },
+        "disorder": {
+            "name": "Trouble"
+        },
+        "magnetic_repulsion": {
+            "name": "Répulsion magnétique"
+        },
+        "ignorance": {
+            "name": "Ignorance"
+        },
+        "isolation": {
+            "name": "Isolement"
+        },
+        "gravity_well": {
+            "name": "Puits gravitationnel"
+        },
+        "leech": {
+            "name": "Sangsue"
+        },
+        "weight_of_the_crown": {
+            "name": "Poids de la couronne"
+        },
+        "diminisher_loss": {
+            "name": "Le fardeau du diminuteur"
+        },
+        "road_sign_loss": {
+            "name": "La malédiction de Pathfinder"
+        },
+        "half_life.name": "Demi-vie",
+        "half_life.desc": "Deux cartes aléatoires voient leur valeur divisée par deux (arrondie à l'inférieur).",
+        "one_half.name": "1/2",
+        "one_half.desc": "Fixe le risque d'une carte aléatoire à 50 %.",
+        "bank_fraud.name": "Fraude bancaire",
+        "bank_fraud.desc": "Soustrait le pourcentage de risque de la valeur d'une carte aléatoire (min 1).",
+        "penetration.name": "Pénétration",
+        "penetration.desc": "Une carte aléatoire est verrouillée pendant un tour et ne peut pas être exploitée.",
+        "castration.name": "Castration",
+        "castration.desc": "Vos cartes de valeur paire sont définies sur un.",
+        "amnesia.name": "Amnésie",
+        "amnesia.desc": "Perdez un buff actif aléatoire.",
+        "troll.name": "Troll",
+        "troll.desc": "Votre prochain score total est réduit de 15 %. Cet effet est cumulable.",
+        "granny.name": "Mamie",
+        "granny.desc": "Pour ce tour, votre vitesse de jeu est fixée à 0,25x.",
+        "the_village_fool.name": "Le fou du village",
+        "the_village_fool.desc": "Une carte aléatoire devient un « DUD » de valeur 0.",
+        "dreaded.name": "Redouté",
+        "dreaded.desc": "Pendant 5 tours, le risque augmente deux fois plus vite (4% par pression).",
+        "centipede.name": "mille-pattes",
+        "centipede.desc": "Vos 3 premières cartes se combinent en une seule.",
+        "witchs_curse.name": "La malédiction de la sorcière",
+        "witchs_curse.desc": "Votre prochain appui définit la valeur de cette carte sur 1.",
+        "the_black_spot.name": "La tache noire",
+        "the_black_spot.desc": "Une carte aléatoire est marquée pour la mort et sera retirée au bout de 2 tours.",
+        "lords_greed.name": "La cupidité du Seigneur",
+        "lords_greed.desc": "Augmentez de manière permanente le score requis pour gagner de 10 %.",
+        "curse_of_midas_shadow.name": "Malédiction de l'Ombre de Midas",
+        "curse_of_midas_shadow.desc": "Masque l'interface utilisateur de la carte pour le reste du jeu.",
+        "castle_upkeep.name": "Entretien du château",
+        "castle_upkeep.desc": "Pendant 5 tours, vos cartes ne peuvent pas dépasser la valeur 11.",
+        "the_scapegoat.name": "Le bouc émissaire",
+        "the_scapegoat.desc": "Une carte reçoit le risque combiné de toutes les autres cartes.",
+        "rout.name": "Déroute",
+        "rout.desc": "Si une carte se brise, toutes les autres cartes gagnent 2 % de risque. Permanent.",
+        "peasants_lot.name": "Lot du paysan",
+        "peasants_lot.desc": "Les cartes dont la valeur est inférieure à 4 sont réinitialisées à 1.",
+        "specters_drain.name": "Drain du Spectre",
+        "specters_drain.desc": "Une carte permanente « Spectre » est ajoutée et vole 1 valeur à toutes les cartes à chaque tour.",
+        "jimbos_folly.name": "La folie de Jimbo",
+        "jimbos_folly.desc": "25 % de chances de gagner une carte, 50 % de chances de perdre deux cartes.",
+        "sudden_dread.name": "Effroi soudain",
+        "sudden_dread.desc": "Toutes les cartes avec moins de 4% de risque sont détruites.",
+        "humbling_blow.name": "Coup humiliant",
+        "humbling_blow.desc": "À chaque tour, une carte aléatoire ne contribuera pas au produit.",
+        "bureaucracy.name": "Bureaucratie",
+        "bureaucracy.desc": "Toutes les cartes d’une valeur inférieure à 5 gagnent 1 valeur. Toutes les cartes d’une valeur supérieure à 5 perdent 1 valeur.",
+        "the_plague.name": "La peste",
+        "the_plague.desc": "Une carte perd 1 valeur à chaque tour. A la valeur 1, il se propage à ses voisins.",
+        "rust.name": "Rouiller",
+        "rust.desc": "Toutes les cartes d'une valeur supérieure à 20 perdent 5 de valeur.",
+        "economic_downturn.name": "Ralentissement économique",
+        "economic_downturn.desc": "Perdez des pièces égales au nombre de cartes que vous possédez.",
+        "decay.name": "Pourriture",
+        "decay.desc": "Votre carte de valeur la plus élevée perd 6 valeurs.",
+        "re_education.name": "Rééducation",
+        "re_education.desc": "Toutes les cartes dont la valeur est supérieure à la moyenne actuelle sont réglées sur cette moyenne. Les cartes inférieures à la moyenne ne sont pas affectées.",
+        "obsolescence.name": "Obsolescence",
+        "obsolescence.desc": "Les cartes les plus anciennes de votre main voient leur valeur réduite de moitié. Le nombre de cartes affectées augmente tous les 5 cartes que vous possédez (1 à 4 cartes : 1 divisée par deux, 5 à 9 : 2 divisées par deux, etc.).",
+        "paranoia.name": "Paranoïa",
+        "paranoia.desc": "Toutes les cartes gagnent instantanément 3 clics (risque 6%).",
+        "heavy_chains.name": "Chaînes lourdes",
+        "heavy_chains.desc": "Verrouille votre carte de valeur la plus élevée pendant 2 tours.",
+        "contagion.name": "Contagion",
+        "contagion.desc": "Toutes les cartes adoptent le niveau de risque de votre carte la plus risquée.",
+        "feedback_loop.name": "Boucle de rétroaction",
+        "feedback_loop.desc": "Chaque carte gagne des clics égaux à son nombre de vies.",
+        "fragility.name": "Fragilité",
+        "fragility.desc": "Le risque de toutes les cartes est doublé (plafonné à 50 %).",
+        "famine.name": "Famine",
+        "famine.desc": "Toutes les cartes avec plus d'une vie perdent 1 vie.",
+        "vampirism.name": "Vampirisme",
+        "vampirism.desc": "Votre carte avec le plus de vies voit son total de vies réduit de moitié (arrondi à l'inférieur). Le boss soigne pour le montant perdu, s'il est actif.",
+        "glassification.name": "Glassification",
+        "glassification.desc": "Toutes les cartes sont réglées sur 1 vie.",
+        "regression.name": "Régression",
+        "regression.desc": "Votre carte de valeur la plus élevée est détruite et remplacée par deux nouvelles cartes, chacune ayant la moitié de sa valeur d'origine.",
+        "collateral_damage.name": "Dommages collatéraux",
+        "collateral_damage.desc": "Détruisez les cartes adjacentes à votre carte à plus haut risque.",
+        "blizzard.name": "Blizzard",
+        "blizzard.desc": "Les positions de toutes les cartes dans votre main sont aléatoires.",
+        "short_term_memory.name": "Mémoire à court terme",
+        "short_term_memory.desc": "Votre carte de valeur la plus élevée est détruite. Une nouvelle carte est créée avec une valeur égale à votre dernier produit.",
+        "unraveling.name": "Démêler",
+        "unraveling.desc": "La carte du dessus de chaque pile est détruite.",
+        "tithe.name": "Dîme",
+        "tithe.desc": "Vous perdez 25% de vos pièces actuelles.",
+        "tax_season.name": "Saison des impôts",
+        "tax_season.desc": "Perdez 1 pièce pour chaque carte que vous possédez actuellement.",
+        "inflation.name": "Inflation",
+        "inflation.desc": "Vous perdez tous vos Splits. Pour chaque Split perdu, une carte aléatoire perd 2 valeurs (min 1).",
+        "poverty.name": "Pauvreté",
+        "poverty.desc": "Si vous possédez plus de 10 pièces, votre total de pièces est fixé à 10.",
+        "stagnation.name": "Stagnation",
+        "stagnation.desc": "Votre score est réduit de la valeur de votre Dernier Produit.",
+        "boss_favor.name": "Faveur du patron",
+        "boss_favor.desc": "Le boss soigne 15% de ses PV maximum.",
+        "miscalculation.name": "Erreur de calcul",
+        "miscalculation.desc": "Votre score est divisé par 2.",
+        "doubt.name": "Doute",
+        "doubt.desc": "Votre score est augmenté de 20%.",
+        "chaos.name": "Chaos",
+        "chaos.desc": "Les valeurs de trois cartes aléatoires sont réaffectées au hasard entre elles.",
+        "disorder.name": "Trouble",
+        "disorder.desc": "Échange la valeur de la première carte avec les vies de la dernière carte.",
+        "magnetic_repulsion.name": "Répulsion magnétique",
+        "magnetic_repulsion.desc": "Les valeurs de vos cartes les plus basses et les plus élevées sont éloignées de la moyenne (la plus basse devient plus basse, la plus élevée devient plus élevée).",
+        "ignorance.name": "Ignorance",
+        "ignorance.desc": "Le risque de 5 cartes aléatoires est caché.",
+        "isolation.name": "Isolement",
+        "isolation.desc": "La carte de valeur la plus basse est verrouillée pendant 1 tour.",
+        "gravity_well.name": "Puits gravitationnel",
+        "gravity_well.desc": "Toutes les cartes de valeur 5 ou moins sont mises à 1",
+        "leech.name": "Sangsue",
+        "leech.desc": "Toutes les cartes, à l'exception de votre carte de valeur la plus élevée, perdent 2 valeurs.",
+        "weight_of_the_crown.name": "Poids de la couronne",
+        "weight_of_the_crown.desc": "Votre carte de valeur la plus élevée gagne 20 % de risque.",
+        "diminisher_loss.name": "Le fardeau du diminuteur",
+        "diminisher_loss.desc": "Double de manière permanente le score que vous devez battre à chaque tour.",
+        "road_sign_loss.name": "La malédiction de Pathfinder",
+        "road_sign_loss.desc": "Double de manière permanente le taux d'augmentation du risque de carte (de 2 % à 4 % par pression)."
+    },
+    "boss": {
+        "gambler": {
+            "name": "Le joueur"
+        },
+        "road_sign": {
+            "name": "Le panneau routier"
+        },
+        "the_black": {
+            "name": "Le Noir"
+        },
+        "the_tapper": {
+            "name": "Le Tapeur"
+        },
+        "the_six": {
+            "name": "Les Six"
+        },
+        "pulldown": {
+            "name": "Le menu déroulant"
+        },
+        "the_diminisher": {
+            "name": "Le Diminuateur"
+        },
+        "dlss": {
+            "name": "DLSS"
+        },
+        "jumper": {
+            "name": "Cavalier"
+        },
+        "architect": {
+            "name": "L'architecte"
+        },
+        "jester": {
+            "name": "Le bouffon"
+        },
+        "timekeeper": {
+            "name": "Chronométreur"
+        },
+        "chemist": {
+            "name": "Le chimiste"
+        },
+        "the_big_one": {
+            "name": "Le grand"
+        },
+        "eclipse": {
+            "name": "Éclipse"
+        },
+        "eruption": {
+            "name": "Éruption"
+        },
+        "erosion": {
+            "name": "Érosion"
+        },
+        "endeavor": {
+            "name": "Effort"
+        },
+        "gambler.name": "Le joueur",
+        "gambler.desc": "Gagnez instantanément si la somme de toutes les valeurs des cartes est un nombre premier.\nVictoire : Les produits des cartes de première valeur sont calculés deux fois.\nDéfaite : Les cartes avec des valeurs premières sont définitivement verrouillées.",
+        "road_sign.name": "Le panneau routier",
+        "road_sign.desc": "Le pourcentage de risque de chaque carte est multiplié au lieu de sa valeur.\nVictoire : le produit final est multiplié par la valeur de la carte, puis le risque de la carte est ajouté.\nDéfaite : chaque pression augmente le risque de 4 % au lieu de 2 %.",
+        "the_black.name": "Le Noir",
+        "the_black.desc": "Une pile de cartes aléatoire est désactivée à chaque tour.\nVictoire : Toutes les cartes d'une pile aléatoire gagnent 3 vies supplémentaires.\nDéfaite : La valeur de votre pile la plus peuplée est réinitialisée à 1.",
+        "the_tapper.name": "Le Tapeur",
+        "the_tapper.desc": "Taper des cartes n’augmente pas leur valeur. Vous obtenez 3 partages gratuits !\nVictoire : davantage d'événements partagés sont ajoutés à la future carte.\nDéfaite : appuyer sur une carte a 50 % de chances de ne pas augmenter sa valeur.",
+        "the_six.name": "Les Six",
+        "the_six.desc": "À chaque tour, les cartes d'une valeur de 7 ou plus perdent 1 valeur.\nVictoire : 10 % de votre score actuel est ajouté à votre produit à chaque tour.\nDéfaite : Deux cartes aléatoires perdent définitivement 1 valeur.",
+        "pulldown.name": "Le menu déroulant",
+        "pulldown.desc": "Seule la carte recto de chaque pile contribue au score. Les cartes simples sont ignorées.\nVictoire : lorsqu'une carte est améliorée, toutes les cartes de sa pile reçoivent le même amélioration.\nDéfaite : lorsqu'une carte subit un affaiblissement, toutes les cartes de sa pile subissent le même affaiblissement.",
+        "the_diminisher.name": "Le Diminuateur",
+        "the_diminisher.desc": "Vos dégâts totaux multipliés sont réduits de moitié avant de toucher le boss.\nVictoire : Le produit final de chaque tour est définitivement doublé.\nDéfaite : Le score requis pour éviter de perdre est définitivement doublé.",
+        "dlss.name": "DLSS",
+        "dlss.desc": "La résolution du jeu est réduite à 500x281.\nVictoire : Débloque le mode fenêtré 1 280 x 720 (nécessite le redémarrage du jeu).\nDéfaite : MDR VOUS PERDEZ.",
+        "jumper.name": "Cavalier",
+        "jumper.desc": "À chaque tour, vous devez choisir l'un des trois nouveaux débuffs.\nVictoire : appuyez sur [ESPACE] pour zoomer sur le curseur.\nDéfaite : gagnez deux débuffs aléatoires.",
+        "architect.name": "L'architecte",
+        "architect.desc": "Fusionne vos piles de cartes les plus faibles à chaque tour.\nVictoire : Les divisions divisent désormais les cartes en 3 parties.\nDéfaite : des piles de plus de 5 cartes peuvent s'effondrer, détruisant une carte.",
+        "jester.name": "Le bouffon",
+        "jester.desc": "Les valeurs des cartes et les HP du boss sont masqués. Les robinets augmentent/diminuent 50/50.\nVictoire : 15 % de chances que les tapotements aient une valeur 5x.\nDéfaite : les valeurs des cartes sont définitivement masquées.",
+        "timekeeper.name": "Chronométreur",
+        "timekeeper.desc": "La vitesse du jeu bascule de manière aléatoire entre 0,25x et 2x toutes les quelques secondes.\nVictoire : la vitesse de jeu est en permanence 2x.\nDéfaite : la vitesse de jeu est en permanence de 0,25x.",
+        "chemist.name": "Le chimiste",
+        "chemist.desc": "Seules les cartes avec un risque > 16 % apportent leur valeur (autres = 1).\nVictoire : les tapotements sur des cartes avec un risque > 16 % ont 50 % de chances de ne pas ajouter de risque.\nDéfaite : toutes les cartes (maintenant et futures) commencent avec un risque de 20 %.",
+        "the_big_one.name": "Le grand",
+        "the_big_one.desc": "C'est juste... gros.\nVictoire : gagnez 30 pièces.\nDéfaite : Rien.",
+        "eclipse.name": "Éclipse",
+        "eclipse.desc": "Toutes les cartes commencent avec un risque de 50 %.\nVictoire : La valeur maximale qu’une carte peut avoir est décuplée.\nDéfaite : Game Over.",
+        "eruption.name": "Éruption",
+        "eruption.desc": "Toutes les cartes sont réinitialisées à la valeur 1. Votre score est ajouté et non multiplié.\nVictoire : gagnez instantanément 3 emplacements de cartes supplémentaires et 7 nouvelles cartes.\nDéfaite : Game Over.",
+        "erosion.name": "Érosion",
+        "erosion.desc": "Une pile de cartes aléatoire est détruite au début de chaque tour.\nVictoire : Votre score devient additif (new_score = old_score + produit).\nDéfaite : Game Over.",
+        "endeavor.name": "Effort",
+        "endeavor.desc": "Tous les buffs et debuffs désactivés. À chaque tour, choisissez 1 nouveau buff et 3 debuffs.\nVictoire : Lorsque vous atterrissez sur une tuile de débuff, vous pouvez choisir parmi 3 options.\nDéfaite : Game Over."
+    },
+    "story": {
+        "start": {
+            "choices": [
+                "Ouais. Qu'est-ce que ça te fait ?",
+                "Oh, euh h-m, ouais, je viens juste de commencer à y jouer",
+                "*ignorer*"
+            ],
+            "text": "Salut, désolé de te déranger, je t'ai vu de l'autre côté du café, est-ce que tu joues au jeu à succès a fortiori sur ton ordinateur portable ?"
+        },
+        "pepper_spray": {
+            "text": "AVEZ-VOUS JUSTE-- MES YEUX !! QU'EST-CE QUI NE VA PAS CHEZ VOUS ?! J'essayais d'être AMICAL !"
+        },
+        "start_confident": {
+            "choices": [
+                "Comme c'est fou, je cherchais aussi de l'aide parce que ce jeu est difficile.",
+                "Continue.",
+                "Et pourquoi une jolie fille comme toi me parlerait-elle ?",
+                "*Prenez du gaz poivré*"
+            ],
+            "text": "Oh, c'est juste que c'est un jeu vraiment spécialisé, mais j'ai tellement de théories à ce sujet que je cherchais quelqu'un avec qui je pourrais en discuter."
+        },
+        "start_humble": {
+            "choices": [
+                "ok",
+                "oo-ok"
+            ],
+            "text": "Nouveau? c'est adorable Laisse-moi t'aider, on devrait commencer par aller dans un endroit vieux !"
+        },
+        "start_suspicious": {
+            "choices": [
+                "quelle aide, je suis un peu occupé alors fais vite",
+                "peux-tu t'en aller"
+            ],
+            "text": "...bizarre, je ne vois pas d'écouteurs sur ta tête donc tu m'écoutes évidemment, écoute, j'ai besoin de ton aide pour quelque chose et seul un joueur a fortiori peut le faire."
+        },
+        "intro_suspicious_warmup": {
+            "text": "Le problème est que si vous jouez a fortiori avec moi, je serai très heureux, s'il vous plaît, je prendrai votre silence pour un oui."
+        },
+        "intro_loner": {
+            "choices": [
+                "Ok continue.",
+                "J'ai dit non. Laisse-moi tranquille.",
+                "*Prenez du gaz poivré*"
+            ],
+            "text": "Je pensais que nous aurions pu partir pour une petite aventure, ce n'est pas tous les jours que je rencontre quelqu'un qui partage les mêmes intérêts que moi."
+        },
+        "intro_loner_2": {
+            "text": "*Elle vous regarde silencieusement pendant cinq secondes, puis sort un exemplaire de Monster Hunt : Universe Deluxe Edition* Je vous donnerai ceci si vous m'accompagnez s'il vous plaît"
+        },
+        "intro_selfburn": {
+            "text": "Avant- tu penses que je- *rougit*, je veux te parler parce que je peux voir à distance à quel point les gens sont bons. Vous l’avez déjà transmis maintenant."
+        },
+        "intro_chemistry": {
+            "choices": [
+                "Des ruines antiques ? Cela semble incroyable !",
+                "Emmène-moi au Royal !",
+                "Arcade Synthwave ? N'en dites pas plus !",
+                "La simulation Matrix semble... intéressante."
+            ],
+            "text": "Alors voici le deal, je connais des endroits incroyables par ici. Ruines antiques, royales, quelques hautes montagnes... choisissez un endroit et nous verrons si vous êtes aussi bon qu'on le dit."
+        },
+        "ancient_date": {
+            "text": "Oh wow... ces ruines sont à couper le souffle ! Regardez ces sculptures sur les murs et elles sont vieilles de plusieurs milliers d'années ! Je n'arrive pas à croire que des gens vivaient ici."
+        },
+        "ancient_date_2": {
+            "choices": [
+                "Alerte spoiler, le gars a gagné.",
+                "Si tu perds, je te demanderai une faveur",
+                "je vais être honnête, cet endroit est nul"
+            ],
+            "text": "Hé, regarde ça, il y a un vieil autel de cartes ! Les gravures montrent deux joueurs en duel. C'est comme s'ils savaient que nous venions ici. Prêt à entrer dans l'histoire ?"
+        },
+        "ancient_curse": {
+            "text": "C'est vrai, c'était aussi ton idée, je suis-"
+        },
+        "ancient_date_3": {
+            "text": "Attends... tu entends ça ? Le vent qui traverse les ruines ressemble presque à de la musique. *Elle ferme les yeux et sourit.* D'accord, je suis aussi dans le coup. Jouons déjà !"
+        },
+        "ancient_win": {
+            "choices": [
+                "Je ne savais pas que cette date serait un tutoriel pour un jeu.",
+                "Il y a beaucoup de choses que j'aimerais savoir sur vous."
+            ],
+            "text": "Hé, au moins maintenant, je sais que tu connais les bases de Fortiori."
+        },
+        "ancient_win_2": {
+            "text": "*Elle est vraiment rayonnante.* Tu sais quoi ? La plupart des gens que je rencontre veulent juste parler d’eux-mêmes. Vous..ahh, choisissons ensuite un emplacement premium !"
+        },
+        "ancient_lose": {
+            "choices": [
+                "J'ai perdu exprès pour avoir une mauvaise fin mdr",
+                "C'est juste triste que ça puisse te faire me détester"
+            ],
+            "text": "Oh, ne t'inquiète pas, j'ai vu que tu as mal cliqué dessus, tu vas bien ?"
+        },
+        "ancient_lose_2": {
+            "text": "*Elle rit.* non, je ne te déteste pas pour ça. Même si j’ai perdu mes premiers matchs, quelle est la prochaine étape ?"
+        },
+        "royal_date": {
+            "text": "On l'appelle royal mais ce n'est qu'une montagne, étrange non ?"
+        },
+        "royal_date_2": {
+            "choices": [
+                "Je pensais que le calme que je ressentais était que tu étais près de moi, mais cela a aussi du sens",
+                "Apparemment, ça devient un peu ennuyeux, je veux jouer :(",
+                "Allait-il appeler le château Fort Iori ?"
+            ],
+            "text": "Apparemment, cet endroit était censé avoir un château, mais le développeur a trouvé une montagne plus calme pour le premier jeu des joueurs, mais n'a jamais pris la peine de changer le nom."
+        },
+        "royal_date_joke": {
+            "text": "*Elle renifle.* hahaha, j'aimerais un fort à mon nom, si jamais tu hérites d'un ancien château, peux-tu s'il te plaît le nommer ainsi-"
+        },
+        "royal_date_3": {
+            "text": "*Chuchotements* La musique s'accélère, il est temps de commencer à jouer, faites de votre mieux !"
+        },
+        "royal_win": {
+            "choices": [
+                "Nous avons gagné",
+                "*sourire*"
+            ],
+            "text": "W- VOUS AVEZ GAGNÉ !"
+        },
+        "royal_win_2": {
+            "text": "*Elle attrape ton bras avec enthousiasme.* Cela semblait… équilibré. Comme si nous étions synchronisés. J'ai entendu dire qu'il y avait un endroit en hauteur à Frosty Heights où tout semble calme et clair. Peut-être que la clarté devrait être la prochaine étape ?"
+        },
+        "royal_lose": {
+            "choices": [
+                "De toute façon, cet endroit n’avait pas de Wi-Fi.",
+                "C'est la faute du travail en classe."
+            ],
+            "text": "Nous étions là, mec."
+        },
+        "royal_lose_2": {
+            "text": "*Elle expire.* Tu as raison. Allons dans un endroit moins nul"
+        },
+        "synth_date": {
+            "choices": [
+                "J'ai un excellent goût. Pièce A : vous inviter.",
+                "J'ai juste choisi au hasard, je ne vais pas mentir."
+            ],
+            "text": "OUAH ! Des néons partout ! Vous sentez cette basse ? Cet endroit est comme un rêve rétro ! Je ne savais pas que tu avais du goût."
+        },
+        "synth_date_honest": {
+            "text": "J'aime les gens honnêtes."
+        },
+        "synth_date_2": {
+            "choices": [
+                "*commence à faire un geste bizarre*",
+                "Seulement si tu m'encourages"
+            ],
+            "text": "Ok bepop, le jeu commence, s'il te plaît, conserve ce butin !"
+        },
+        "synth_date_3": {
+            "text": "Hein je connais cette chanson ! Quelque chose de stupide comme I Lo *Elle te regarde de côté.* ...Ahh le gameplay commence !"
+        },
+        "synth_win": {
+            "choices": [
+                "Je suis simplement votre exemple !",
+                "bien sûr que je l'ai fait"
+            ],
+            "text": "Tu as vraiment compris le jeu très vite hein"
+        },
+        "synth_win_2": {
+            "text": "*Elle détourne le regard mais tu surprends un sourire.* ... tu n'arrêtes pas de dire des trucs comme ça. C'est vraiment difficile de prétendre que je ne passe pas les meilleurs moments de ma vie."
+        },
+        "synth_lose": {
+            "text": "NOUS AVONS EXACTEMENT LÀ - oups, c'était destiné au royal, où vous voulez perdre le prochain perdant."
+        },
+        "matrix_date": {
+            "choices": [
+                "Beau ET étrange ? Comme toi.",
+                "Cet endroit me donne la chair de poule."
+            ],
+            "text": "Tout est... vert et numérique. C'est beau mais étrange. Comme être dans un rêve. *Elle touche un code mural qui ondule vers l'extérieur.* D'accord, c'était COOL."
+        },
+        "matrix_date_creepy": {
+            "text": "Effrayant? *Elle penche la tête.* Je trouve ça fascinant. Le code coule comme l'eau, comme la poésie... vous ne le voyez pas, n'est-ce pas ? C'est bon. Jouez simplement aux cartes."
+        },
+        "matrix_date_2": {
+            "text": "Est-ce que tu viens de *Elle rougit réellement.* D'accord, LISSE. Je vais vous donner celui-là. Mais pouvez-vous le sauvegarder avec des cartes ? Découvrons."
+        },
+        "matrix_date_3": {
+            "text": "Attendez, le code se transforme en cartes ! Cet endroit est VIVANT. Il veut nous tester. *Ses yeux s'écarquillent.* Je peux presque lire les motifs..."
+        },
+        "matrix_win": {
+            "choices": [
+                "J'ai ressenti quelque chose... mais je pense que c'était juste toi.",
+                "Ouais, cet endroit est connecté à nous d'une manière ou d'une autre."
+            ],
+            "text": "Vous avez percé le code ! C'était incroyable... *Elle regarde ses mains.* J'ai ressenti quelque chose. Comme si la simulation réagissait aux États-Unis. Tu l'as ressenti aussi ?"
+        },
+        "matrix_win_2": {
+            "text": "...intéressant. *Elle te regarde avec une expression que tu n'arrives pas à déchiffrer.* Je veux revenir ici. Mais pour l'instant... où devrions-nous aller ensuite ?"
+        },
+        "matrix_lose": {
+            "text": "La simulation est réinitialisée. Je me sens étrange... comme si le code me murmurait. *Elle a l'air distante pendant un moment.* Désolé. Je viens de... passons à autre chose."
+        },
+        "frosty_date": {
+            "choices": [
+                "*Offrez votre pantalon*",
+                "Il semble qu'il fasse froid la nuit ici"
+            ],
+            "text": "Même si j'ai l'air sexy, cette jupe courte craint d'avoir chaud *Elle frissonne énormément.* Mais bon... la vue depuis ce sommet vaut l'hypothermie. Peut être."
+        },
+        "frosty_jacket": {
+            "text": "*Elle essaie ton pantalon et te le rend* ...d'accord, c'était vraiment gentil mais mes affaires sont plus épaisses !"
+        },
+        "frosty_tough": {
+            "text": "il fait froid la nuit, oh seulement je sais que tu le savais"
+        },
+        "frosty_date_2": {
+            "text": "Oh, regarde une cabane confortable avec une table à cartes près de la cheminée. Du chocolat chaud et des cartes ? C'est littéralement la chose la plus romantique qui me soit jamais arrivée. Ne le gâchez pas en disant quelque chose de stupide comme…."
+        },
+        "frosty_win": {
+            "text": "Tu as gagné à la lueur chaude du feu... *Elle regarde les flammes.* Je pourrais rester ici pour toujours. Mais une partie de moi veut ensuite quelque chose de sauvage. Quelque part vivant. La jungle peut-être… ?"
+        },
+        "frosty_lose": {
+            "text": "Vous avez perdu... mais le cacao est chaud et le feu est bon. *Elle s'appuie contre ton épaule.* ...ne bouge pas. J'ai froid et tu as chaud et je ne le reconnais pas."
+        },
+        "jungle_date": {
+            "text": "Écoutez ces oiseaux ! Et les arbres sont ÉNORMES ! La nature est avec... oh. OH. Est-ce un singe ? Ça nous regarde !"
+        },
+        "jungle_date_2": {
+            "choices": [
+                "Je pense qu'il te regarde comme moi",
+                "Ce n'est pas un singe, c'est un- tant pis"
+            ],
+            "text": "Il y a une clairière avec une ancienne tablette de pierre... c'est un défi de cartes sauvage ! Le singe regarde. Je pense qu'il veut juger notre performance."
+        },
+        "jungle_monkey": {
+            "text": "*L'homme commence à applaudir.* De toute façon, je trouve qu'il ressemble à un singe."
+        },
+        "jungle_date_3": {
+            "text": "La jungle semble vivante autour de nous. Chaque bruissement pourrait être un mystère, chaque ombre une aventure. *Elle prend une profonde inspiration.* J'adore ça. Jouons!"
+        },
+        "jungle_win": {
+            "text": "Les esprits de la jungle approuvent ! Même le singe fait une petite danse ! Tu étais INCROYABLE là-bas. Après un chaos comme celui-ci… J'ai en quelque sorte envie de quelque chose de beau ensuite. Quelque part paisible. Comme les jardins des parterres de fleurs."
+        },
+        "jungle_lose": {
+            "text": "UN SINGE A VOLÉ VOS CARTES EN MILIEU DE PARTIE ! J'ai envie d'être en colère mais je ne peux pas non plus m'arrêter de rire ! Ton visage *respirait* oh mon dieu, ton VISAGE !"
+        },
+        "stage_date": {
+            "choices": [
+                "C'est un peu vide, tu peux essayer ig",
+                "d'accord"
+            ],
+            "text": "Le projecteur ! Les rideaux ! *Elle halète.* J'ai toujours rêvé de me produire sur une scène comme celle-ci !"
+        },
+        "stage_gotcha": {
+            "text": "Je oh, tu joues- wa- tu sais quoi, le spectacle de ce soir est à nous !"
+        },
+        "stage_date_2": {
+            "text": "Le spectacle de ce soir est une performance de cartes ! Vous jouez, je chanterai. Nous serons le duo le plus étrange qu'ils aient jamais vu. Et honnêtement ? Je pense qu'ils vont adorer."
+        },
+        "stage_win": {
+            "choices": [
+                "C'était incroyable. VOUS étiez incroyable.",
+                "Meilleure performance de ma vie !"
+            ],
+            "text": "DEBOUT OVATION ! Vos cartes et ma voix, nous sommes imparables ! La foule crie ! *Elle attrape tes deux mains.* Dis-moi que tu as ressenti ça aussi !"
+        },
+        "stage_win_2": {
+            "text": "*Ses yeux brillent.* Personne n'a jamais... *Elle s'éclaircit la gorge.* Ahem. Bon spectacle. Très professionnel. Je ne suis absolument pas sur le point de pleurer. PROCHAIN ​​ENDROIT !"
+        },
+        "stage_lose": {
+            "choices": [
+                "et je ne pouvais pas jouer parce que tu ne chantais pas !",
+                "d'accord"
+            ],
+            "text": "tu as si mal joué que j'ai oublié de chanter."
+        },
+        "stage_lose_2": {
+            "text": "*Elle sourit doucement.* Tu le penses vraiment, n'est-ce pas ? D'accord, je vais bien. Où aller ensuite ?"
+        },
+        "matrix_deep": {
+            "choices": [
+                "Vous semblez différent ici. Plus... vous-même.",
+                "Cet endroit te change, Iori. Je suis inquiet."
+            ],
+            "text": "Retour dans le code... *Elle est différente ici. Plus calme. Plus concentré.* J’entends les schémas plus clairement maintenant. Ils sont beaux, comme une musique composée de chiffres."
+        },
+        "matrix_deep_self": {
+            "text": "...tu as remarqué ça ? *Elle a l'air surprise, puis s'adoucit.* Personne n'a jamais dit ça auparavant. Peut-être que tu as raison. C'est peut-être là que j'appartiens."
+        },
+        "matrix_deep_worry": {
+            "text": "Changement? *Elle fait une pause.* Ou peut-être que je suis enfin en train de devenir qui je suis censé être. Le code ne juge pas. C'est juste... c'est le cas. Mais j'apprécie votre attention."
+        },
+        "matrix_deep_2": {
+            "text": "Le système génère un défi avancé. Je peux le sentir nous tirer. Encore un jeu ici. *Elle te prend la main.* Ensemble ?"
+        },
+        "matrix_deep_win": {
+            "text": "Tu as gagné... mais je ne suis plus sûr de vouloir partir. Le code... on se sent comme à la maison. *Elle te regarde.* Est-ce égoïste de vouloir les deux ? Toi ET ça ?"
+        },
+        "matrix_deep_lose": {
+            "text": "Nous sommes piégés plus profondément. Je peux sentir les données nous envelopper comme une couverture. *Elle n'a pas peur. Elle est sereine.* Je pense que le code essaie de nous protéger."
+        },
+        "between_dates_1": {
+            "choices": [
+                "Parce que tu es la personne la plus intéressante que j'ai rencontrée.",
+                "Honnêtement? Je m'ennuyais et tu étais là.",
+                "En fait... qui ES-tu vraiment ? Vous semblez en savoir beaucoup sur les cartes."
+            ],
+            "text": "*Revenant en arrière.* Hé, je peux te demander quelque chose ? ... Pourquoi avez-vous accepté cela ? Les dates, les aventures. La plupart des gens pensent que je suis trop."
+        },
+        "between_sincere": {
+            "text": "*Elle s'arrête de marcher.* ...d'accord, tu ne peux pas simplement DIRE des choses comme ça. Mon cœur fait des choses. Des choses anormales. Médicalement concernant les choses."
+        },
+        "between_honest": {
+            "choices": [
+                "Vous n'êtes certainement pas ennuyeux. Cela s’est mal passé.",
+                "Je veux dire, les jeux de cartes sont au moins amusants."
+            ],
+            "text": "Vous vous ennuyiez ?! Je *Elle prend une inspiration.* D'accord. Au moins tu es honnête. Mais tu es resté, n'est-ce pas ? Alors peut-être que je ne suis pas SI ennuyeux."
+        },
+        "between_recovery": {
+            "text": "*Elle vous donne un coup de coude ludique.* Bel arrêt. Je vais le permettre. Cette fois. Allez, encore une aventure, ça sera une bonne aventure."
+        },
+        "between_cold": {
+            "text": "*Elle reste silencieuse un instant.* ...c'est vrai. Les jeux de cartes. Bien sûr. Allons juste... choisir le prochain endroit."
+        },
+        "between_suspicious": {
+            "text": "*Elle sursaute.* Quoi ? Je suis juste une fille qui aime les cartes ! C'est quoi cet interrogatoire ? *Elle cache définitivement quelque chose.* ... choisissons simplement le prochain endroit. S'il te plaît?"
+        },
+        "pick_third": {
+            "choices": [
+                "Les jardins du parterre de fleurs !",
+                "Expédition dans la jungle profonde !",
+                "Un spectacle de plus sur The Stage !",
+                "La couche la plus profonde de The Matrix."
+            ],
+            "text": "Dernier arrêt ! Faites en sorte que celui-ci compte, d'accord ? Je veux me souvenir de ce jour pour toujours. ...trop dramatique ? Je m'en fiche. Prendre!"
+        },
+        "flower_date": {
+            "text": "Oh mon Dieu... *Elle reste complètement silencieuse pendant cinq secondes.* Des champs de fleurs. Des roses, des lys, des tournesols, des fleurs de cerisier... c'est... c'est le paradis."
+        },
+        "flower_date_2": {
+            "choices": [
+                "Je vais gagner celui-ci pour nous. Pour tout.",
+                "Gagner ou perdre, cela a été le plus beau jour de ma vie.",
+                "Que veux-tu me dire ?"
+            ],
+            "text": "*Elle cueille une fleur et la met derrière son oreille.* Il y a une belle table de jardin sous le cerisier en fleurs. Un dernier jeu... et ensuite j'ai quelque chose à vous dire."
+        },
+        "flower_tease": {
+            "text": "*Elle met un doigt sur tes lèvres.* Après. Les cartes d’abord. Des aveux plus tard. C'est comme ça que ça marche. ...probablement. Je n'ai jamais fait ça auparavant."
+        },
+        "flower_date_3": {
+            "text": "Les fleurs de cerisier tombent sur les cartes. C'est comme quelque chose sorti d'un film. *Elle te regarde avec des yeux chaleureux.* Faisons en sorte que cela compte."
+        },
+        "flower_win": {
+            "text": "C'était magnifique... comme aujourd'hui. Tout comme toi. *Elle prend la main.* Je ne veux jamais que ça se termine. Dis-moi que ça ne doit pas finir."
+        },
+        "flower_lose": {
+            "text": "Tu as perdu... mais les pétales tombent toujours, et je suis toujours là. *Elle sourit.* Gagner n'est pas tout. Être ici avec toi... c'est tout."
+        },
+        "jungle_final": {
+            "text": "La jungle profonde ! Là où même le GPS craint de s’aventurer ! *Elle pousse à travers les vignes.* Le singe d'avant est de retour. Je pense qu'il nous a suivi !"
+        },
+        "jungle_final_2": {
+            "choices": [
+                "Pour l'aventure ! Pour nous ! Pour le singe !",
+                "Faisons de ce jeu le jeu de votre vie."
+            ],
+            "text": "Un dernier jeu de joker au cœur de la jungle antique. Le singe est assis sur un rocher comme un petit juge. *Elle rit.* Donnez tout !"
+        },
+        "jungle_final_3": {
+            "text": "La jungle entière semble regarder. Les lucioles se rassemblent. Même le singe a l'air sérieux. *Elle chuchote.* Ça y est. Notre moment."
+        },
+        "jungle_final_win": {
+            "text": "La jungle nous a sacrés champions ! Le singe vous a offert une petite couronne de feuilles ! *Elle a les larmes aux yeux de rire.* C'est le désastre le plus heureux que j'ai jamais connu."
+        },
+        "jungle_final_lose": {
+            "text": "Le singe a encore volé vos cartes ! Et... ma fleur. Ce petit voleur ! *Elle essaie de ne pas rire.* Nous nous sommes perdus et volés par un singe. Ensemble."
+        },
+        "stage_final": {
+            "text": "La grande finale ! La plus grande foule à ce jour ! *Ses mains tremblent.* Il y a un découvreur de talents dans le public. Cela pourrait tout changer pour moi."
+        },
+        "stage_final_2": {
+            "choices": [
+                "Offrez-leur un spectacle qu'ils n'oublieront jamais !",
+                "Je joue pour toi, pas pour la foule."
+            ],
+            "text": "Si on réussit, je pourrais décrocher un contrat d'enregistrement. Mais je ne suis pas sûr de le vouloir si cela signifie... *Elle te regarde.* Jouons. Une dernière fois."
+        },
+        "stage_final_3": {
+            "text": "*Elle te serre la main.* ...Je sais. C'est ce qui rend les choses si difficiles. D'accord. S'allume. Cartes sorties. Soyons légendaires."
+        },
+        "stage_final_win": {
+            "text": "UN SPECTACLE PARFAIT ! Le scout me propose un contrat ! Un tour du monde ! Mais... *Sa voix se brise.* Cela signifie partir. Tout quitter. Te quitter."
+        },
+        "stage_final_lose": {
+            "text": "Le spectacle a fait un échec. L'éclaireur est sorti. *Elle reste silencieuse pendant un long moment.* Peut-être que ce n'était pas censé l'être. La célébrité, je veux dire. Pas nous. ...droite?"
+        },
+        "matrix_final": {
+            "text": "La couche la plus profonde. Le cœur de la simulation. *Le code circule autour d'elle comme des aurores.* Je peux tout voir. Chaque variable, chaque possibilité. C'est... magnifique."
+        },
+        "matrix_final_2": {
+            "choices": [
+                "Je ne me laisserai pas prendre par le code !",
+                "Peut-être que le code sait mieux..."
+            ],
+            "text": "Un dernier défi. Si vous gagnez, nous choisissons notre propre destin. Si vous perdez... le code me prend. Pour toujours. *Elle a l'air paisible.* Je suis d'accord avec les deux résultats."
+        },
+        "matrix_final_3": {
+            "text": "*Elle croise ton regard une dernière fois.* Quoi qu'il arrive... merci. Pour m'avoir vu. Pour avoir choisi d'être ici. Maintenant... joue."
+        },
+        "matrix_final_win": {
+            "text": "Vous avez brisé la dernière barrière ! La réalité revient. *Elle halète.* J'entends encore faiblement le code. Cela fait partie de moi maintenant. Mais vous aussi."
+        },
+        "matrix_final_lose": {
+            "text": "Le code a parlé. *Elle brille, littéralement et des flux de données l'entourent.* C'est magnifique. Je vois mon chemin maintenant. Tous des zéros et des uns... et toi."
+        },
+        "ending_forever": {
+            "text": "Vous savez quoi? Oubliez le monde. Oubliez tout sauf ça. Jouons ensemble à Fortiori... pour toujours et à jamais. Vous m'avez hébergé, ri avec moi et n'avez jamais essayé de me changer. Accord?"
+        },
+        "ending_matrix": {
+            "text": "Le code n'est pas une prison, c'est la liberté. Je peux ressentir toutes les possibilités, chaque chronologie. Dans chacun d’eux, je suis reconnaissant que nous nous soyons rencontrés. Au revoir... ou peut-être juste un autre type de bonjour."
+        },
+        "ending_stardom": {
+            "text": "Le label a appelé. Tournée mondiale, concerts à guichets fermés, tout ce dont je rêvais. Mais aucun de mes rêves ne contenait quelqu'un comme toi auparavant. Je reviendrai. Je le promets. Attendez-moi?"
+        },
+        "ending_dumped": {
+            "text": "J'ai essayé. J'ai VRAIMENT essayé. Mais tu n'as pas pu gagner, tu as été impoli la moitié du temps et tu m'as emmené deux fois au MÊME ENDROIT. Je mérite mieux. Nous avons terminé. Perds mon numéro."
+        },
+        "ending_ancient": {
+            "text": "Ces sculptures anciennes... regardez ! Ils montrent deux aventuriers qui ont choisi de rester ensemble malgré chaque défi. Les ruines racontaient notre histoire pendant tout ce temps. C'était toujours nous."
+        },
+        "ending_secret": {
+            "text": "Vous l'avez compris, n'est-ce pas ? Je ne suis pas une fille au hasard. Mon père était le champion du monde Fortiori. Je cherchais quelqu'un de digne... quelqu'un comme toi. Veux-tu jouer avec moi ? Pour de vrai cette fois ?"
+        },
+        "ending_chaotic": {
+            "text": "Cela a été un désastre absolu et j’en ai adoré chaque seconde ! Vol de singes, huer les foules, se faire expulser du palais et à travers tout ça, tu étais là à être ridicule avec moi. Ne changez jamais."
+        },
+        "hub_node": {
+            "text": "Où aller ensuite ?"
+        },
+        "ancient_revisit": {
+            "text": "Retour aux ruines ! Cela semble... familier maintenant. Moins comme l’histoire, plus comme notre endroit. Prêt pour une nouvelle ronde parmi les pierres ?"
+        },
+        "royal_revisit": {
+            "text": "Retour à la montagne. L'air est encore clair ici. Voyons si la chance « royale » est de notre côté cette fois-ci."
+        },
+        "synth_revisit": {
+            "text": "Encore les néons ! Je ne me lasse jamais de cette ambiance. Faisons correspondre le rythme !"
+        },
+        "frosty_revisit": {
+            "text": "Retour au froid... brr ! Heureusement que la cabane est toujours là. Cartes au coin du feu, deuxième tour ?"
+        },
+        "flower_revisit": {
+            "text": "Le jardin... c'est encore plus beau la deuxième fois. Je pourrais rester ici pour toujours."
+        },
+        "jungle_revisit": {
+            "text": "Le singe est de retour ! Je pense qu'il nous reconnaît. Courir ou jouer ? ...Jouer!"
+        },
+        "start.text": "Salut, désolé de te déranger, je t'ai vu de l'autre côté du café, est-ce que tu joues au jeu à succès a fortiori sur ton ordinateur portable ?",
+        "start.choices": [
+            "Ouais. Qu'est-ce que ça te fait ?",
+            "Oh, euh h-m, ouais, je viens juste de commencer à y jouer",
+            "*ignorer*"
+        ],
+        "pepper_spray.text": "AVEZ-VOUS JUSTE-- MES YEUX !! QU'EST-CE QUI NE VA PAS CHEZ VOUS ?! J'essayais d'être AMICAL !",
+        "start_confident.text": "Oh, c'est juste que c'est un jeu vraiment spécialisé, mais j'ai tellement de théories à ce sujet que je cherchais quelqu'un avec qui je pourrais en discuter.",
+        "start_confident.choices": [
+            "Comme c'est fou, je cherchais aussi de l'aide parce que ce jeu est difficile.",
+            "Continue.",
+            "Et pourquoi une jolie fille comme toi me parlerait-elle ?",
+            "*Prenez du gaz poivré*"
+        ],
+        "start_humble.text": "Nouveau? c'est adorable Laisse-moi t'aider, on devrait commencer par aller dans un endroit vieux !",
+        "start_humble.choices": [
+            "ok",
+            "oo-ok"
+        ],
+        "start_suspicious.text": "...bizarre, je ne vois pas d'écouteurs sur ta tête donc tu m'écoutes évidemment, écoute, j'ai besoin de ton aide pour quelque chose et seul un joueur a fortiori peut le faire.",
+        "start_suspicious.choices": [
+            "quelle aide, je suis un peu occupé alors fais vite",
+            "peux-tu t'en aller"
+        ],
+        "intro_suspicious_warmup.text": "Le problème est que si vous jouez a fortiori avec moi, je serai très heureux, s'il vous plaît, je prendrai votre silence pour un oui.",
+        "intro_loner.text": "Je pensais que nous aurions pu partir pour une petite aventure, ce n'est pas tous les jours que je rencontre quelqu'un qui partage les mêmes intérêts que moi.",
+        "intro_loner.choices": [
+            "Ok continue.",
+            "J'ai dit non. Laisse-moi tranquille.",
+            "*Prenez du gaz poivré*"
+        ],
+        "intro_loner_2.text": "*Elle vous regarde silencieusement pendant cinq secondes, puis sort un exemplaire de Monster Hunt : Universe Deluxe Edition* Je vous donnerai ceci si vous m'accompagnez s'il vous plaît",
+        "intro_selfburn.text": "Avant- tu penses que je- *rougit*, je veux te parler parce que je peux voir à distance à quel point les gens sont bons. Vous l’avez déjà transmis maintenant.",
+        "intro_chemistry.text": "Alors voici le deal, je connais des endroits incroyables par ici. Ruines antiques, royales, quelques hautes montagnes... choisissez un endroit et nous verrons si vous êtes aussi bon qu'on le dit.",
+        "intro_chemistry.choices": [
+            "Des ruines antiques ? Cela semble incroyable !",
+            "Emmène-moi au Royal !",
+            "Arcade Synthwave ? N'en dites pas plus !",
+            "La simulation Matrix semble... intéressante."
+        ],
+        "ancient_date.text": "Oh wow... ces ruines sont à couper le souffle ! Regardez ces sculptures sur les murs et elles sont vieilles de plusieurs milliers d'années ! Je n'arrive pas à croire que des gens vivaient ici.",
+        "ancient_date_2.text": "Hé, regarde ça, il y a un vieil autel de cartes ! Les gravures montrent deux joueurs en duel. C'est comme s'ils savaient que nous venions ici. Prêt à entrer dans l'histoire ?",
+        "ancient_date_2.choices": [
+            "Alerte spoiler, le gars a gagné.",
+            "Si tu perds, je te demanderai une faveur",
+            "je vais être honnête, cet endroit est nul"
+        ],
+        "ancient_curse.text": "C'est vrai, c'était aussi ton idée, je suis-",
+        "ancient_date_3.text": "Attends... tu entends ça ? Le vent qui traverse les ruines ressemble presque à de la musique. *Elle ferme les yeux et sourit.* D'accord, je suis aussi dans le coup. Jouons déjà !",
+        "ancient_win.text": "Hé, au moins maintenant, je sais que tu connais les bases de Fortiori.",
+        "ancient_win.choices": [
+            "Je ne savais pas que cette date serait un tutoriel pour un jeu.",
+            "Il y a beaucoup de choses que j'aimerais savoir sur vous."
+        ],
+        "ancient_win_2.text": "*Elle est vraiment rayonnante.* Tu sais quoi ? La plupart des gens que je rencontre veulent juste parler d’eux-mêmes. Vous..ahh, choisissons ensuite un emplacement premium !",
+        "ancient_lose.text": "Oh, ne t'inquiète pas, j'ai vu que tu as mal cliqué dessus, tu vas bien ?",
+        "ancient_lose.choices": [
+            "J'ai perdu exprès pour avoir une mauvaise fin mdr",
+            "C'est juste triste que ça puisse te faire me détester"
+        ],
+        "ancient_lose_2.text": "*Elle rit.* non, je ne te déteste pas pour ça. Même si j’ai perdu mes premiers matchs, quelle est la prochaine étape ?",
+        "royal_date.text": "On l'appelle royal mais ce n'est qu'une montagne, étrange non ?",
+        "royal_date_2.text": "Apparemment, cet endroit était censé avoir un château, mais le développeur a trouvé une montagne plus calme pour le premier jeu des joueurs, mais n'a jamais pris la peine de changer le nom.",
+        "royal_date_2.choices": [
+            "Je pensais que le calme que je ressentais était que tu étais près de moi, mais cela a aussi du sens",
+            "Apparemment, ça devient un peu ennuyeux, je veux jouer :(",
+            "Allait-il appeler le château Fort Iori ?"
+        ],
+        "royal_date_joke.text": "*Elle renifle.* hahaha, j'aimerais un fort à mon nom, si jamais tu hérites d'un ancien château, peux-tu s'il te plaît le nommer ainsi-",
+        "royal_date_3.text": "*Chuchotements* La musique s'accélère, il est temps de commencer à jouer, faites de votre mieux !",
+        "royal_win.text": "W- VOUS AVEZ GAGNÉ !",
+        "royal_win.choices": [
+            "Nous avons gagné",
+            "*sourire*"
+        ],
+        "royal_win_2.text": "*Elle attrape ton bras avec enthousiasme.* Cela semblait… équilibré. Comme si nous étions synchronisés. J'ai entendu dire qu'il y avait un endroit en hauteur à Frosty Heights où tout semble calme et clair. Peut-être que la clarté devrait être la prochaine étape ?",
+        "royal_lose.text": "Nous étions là, mec.",
+        "royal_lose.choices": [
+            "De toute façon, cet endroit n’avait pas de Wi-Fi.",
+            "C'est la faute du travail en classe."
+        ],
+        "royal_lose_2.text": "*Elle expire.* Tu as raison. Allons dans un endroit moins nul",
+        "synth_date.text": "OUAH ! Des néons partout ! Vous sentez cette basse ? Cet endroit est comme un rêve rétro ! Je ne savais pas que tu avais du goût.",
+        "synth_date.choices": [
+            "J'ai un excellent goût. Pièce A : vous inviter.",
+            "J'ai juste choisi au hasard, je ne vais pas mentir."
+        ],
+        "synth_date_honest.text": "J'aime les gens honnêtes.",
+        "synth_date_2.text": "Ok bepop, le jeu commence, s'il te plaît, conserve ce butin !",
+        "synth_date_2.choices": [
+            "*commence à faire un geste bizarre*",
+            "Seulement si tu m'encourages"
+        ],
+        "synth_date_3.text": "Hein je connais cette chanson ! Quelque chose de stupide comme I Lo *Elle te regarde de côté.* ...Ahh le gameplay commence !",
+        "synth_win.text": "Tu as vraiment compris le jeu très vite hein",
+        "synth_win.choices": [
+            "Je suis simplement votre exemple !",
+            "bien sûr que je l'ai fait"
+        ],
+        "synth_win_2.text": "*Elle détourne le regard mais tu surprends un sourire.* ... tu n'arrêtes pas de dire des trucs comme ça. C'est vraiment difficile de prétendre que je ne passe pas les meilleurs moments de ma vie.",
+        "synth_lose.text": "NOUS AVONS EXACTEMENT LÀ - oups, c'était destiné au royal, où vous voulez perdre le prochain perdant.",
+        "matrix_date.text": "Tout est... vert et numérique. C'est beau mais étrange. Comme être dans un rêve. *Elle touche un code mural qui ondule vers l'extérieur.* D'accord, c'était COOL.",
+        "matrix_date.choices": [
+            "Beau ET étrange ? Comme toi.",
+            "Cet endroit me donne la chair de poule."
+        ],
+        "matrix_date_creepy.text": "Effrayant? *Elle penche la tête.* Je trouve ça fascinant. Le code coule comme l'eau, comme la poésie... vous ne le voyez pas, n'est-ce pas ? C'est bon. Jouez simplement aux cartes.",
+        "matrix_date_2.text": "Est-ce que tu viens de *Elle rougit réellement.* D'accord, LISSE. Je vais vous donner celui-là. Mais pouvez-vous le sauvegarder avec des cartes ? Découvrons.",
+        "matrix_date_3.text": "Attendez, le code se transforme en cartes ! Cet endroit est VIVANT. Il veut nous tester. *Ses yeux s'écarquillent.* Je peux presque lire les motifs...",
+        "matrix_win.text": "Vous avez percé le code ! C'était incroyable... *Elle regarde ses mains.* J'ai ressenti quelque chose. Comme si la simulation réagissait aux États-Unis. Tu l'as ressenti aussi ?",
+        "matrix_win.choices": [
+            "J'ai ressenti quelque chose... mais je pense que c'était juste toi.",
+            "Ouais, cet endroit est connecté à nous d'une manière ou d'une autre."
+        ],
+        "matrix_win_2.text": "...intéressant. *Elle te regarde avec une expression que tu n'arrives pas à déchiffrer.* Je veux revenir ici. Mais pour l'instant... où devrions-nous aller ensuite ?",
+        "matrix_lose.text": "La simulation est réinitialisée. Je me sens étrange... comme si le code me murmurait. *Elle a l'air distante pendant un moment.* Désolé. Je viens de... passons à autre chose.",
+        "frosty_date.text": "Même si j'ai l'air sexy, cette jupe courte craint d'avoir chaud *Elle frissonne énormément.* Mais bon... la vue depuis ce sommet vaut l'hypothermie. Peut être.",
+        "frosty_date.choices": [
+            "*Offrez votre pantalon*",
+            "Il semble qu'il fasse froid la nuit ici"
+        ],
+        "frosty_jacket.text": "*Elle essaie ton pantalon et te le rend* ...d'accord, c'était vraiment gentil mais mes affaires sont plus épaisses !",
+        "frosty_tough.text": "il fait froid la nuit, oh seulement je sais que tu le savais",
+        "frosty_date_2.text": "Oh, regarde une cabane confortable avec une table à cartes près de la cheminée. Du chocolat chaud et des cartes ? C'est littéralement la chose la plus romantique qui me soit jamais arrivée. Ne le gâchez pas en disant quelque chose de stupide comme….",
+        "frosty_win.text": "Tu as gagné à la lueur chaude du feu... *Elle regarde les flammes.* Je pourrais rester ici pour toujours. Mais une partie de moi veut ensuite quelque chose de sauvage. Quelque part vivant. La jungle peut-être… ?",
+        "frosty_lose.text": "Vous avez perdu... mais le cacao est chaud et le feu est bon. *Elle s'appuie contre ton épaule.* ...ne bouge pas. J'ai froid et tu as chaud et je ne le reconnais pas.",
+        "jungle_date.text": "Écoutez ces oiseaux ! Et les arbres sont ÉNORMES ! La nature est avec... oh. OH. Est-ce un singe ? Ça nous regarde !",
+        "jungle_date_2.text": "Il y a une clairière avec une ancienne tablette de pierre... c'est un défi de cartes sauvage ! Le singe regarde. Je pense qu'il veut juger notre performance.",
+        "jungle_date_2.choices": [
+            "Je pense qu'il te regarde comme moi",
+            "Ce n'est pas un singe, c'est un- tant pis"
+        ],
+        "jungle_monkey.text": "*L'homme commence à applaudir.* De toute façon, je trouve qu'il ressemble à un singe.",
+        "jungle_date_3.text": "La jungle semble vivante autour de nous. Chaque bruissement pourrait être un mystère, chaque ombre une aventure. *Elle prend une profonde inspiration.* J'adore ça. Jouons!",
+        "jungle_win.text": "Les esprits de la jungle approuvent ! Même le singe fait une petite danse ! Tu étais INCROYABLE là-bas. Après un chaos comme celui-ci… J'ai en quelque sorte envie de quelque chose de beau ensuite. Quelque part paisible. Comme les jardins des parterres de fleurs.",
+        "jungle_lose.text": "UN SINGE A VOLÉ VOS CARTES EN MILIEU DE PARTIE ! J'ai envie d'être en colère mais je ne peux pas non plus m'arrêter de rire ! Ton visage *respirait* oh mon dieu, ton VISAGE !",
+        "stage_date.text": "Le projecteur ! Les rideaux ! *Elle halète.* J'ai toujours rêvé de me produire sur une scène comme celle-ci !",
+        "stage_date.choices": [
+            "C'est un peu vide, tu peux essayer ig",
+            "d'accord"
+        ],
+        "stage_gotcha.text": "Je oh, tu joues- wa- tu sais quoi, le spectacle de ce soir est à nous !",
+        "stage_date_2.text": "Le spectacle de ce soir est une performance de cartes ! Vous jouez, je chanterai. Nous serons le duo le plus étrange qu'ils aient jamais vu. Et honnêtement ? Je pense qu'ils vont adorer.",
+        "stage_win.text": "DEBOUT OVATION ! Vos cartes et ma voix, nous sommes imparables ! La foule crie ! *Elle attrape tes deux mains.* Dis-moi que tu as ressenti ça aussi !",
+        "stage_win.choices": [
+            "C'était incroyable. VOUS étiez incroyable.",
+            "Meilleure performance de ma vie !"
+        ],
+        "stage_win_2.text": "*Ses yeux brillent.* Personne n'a jamais... *Elle s'éclaircit la gorge.* Ahem. Bon spectacle. Très professionnel. Je ne suis absolument pas sur le point de pleurer. PROCHAIN ​​ENDROIT !",
+        "stage_lose.text": "tu as si mal joué que j'ai oublié de chanter.",
+        "stage_lose.choices": [
+            "et je ne pouvais pas jouer parce que tu ne chantais pas !",
+            "d'accord"
+        ],
+        "stage_lose_2.text": "*Elle sourit doucement.* Tu le penses vraiment, n'est-ce pas ? D'accord, je vais bien. Où aller ensuite ?",
+        "matrix_deep.text": "Retour dans le code... *Elle est différente ici. Plus calme. Plus concentré.* J’entends les schémas plus clairement maintenant. Ils sont beaux, comme une musique composée de chiffres.",
+        "matrix_deep.choices": [
+            "Vous semblez différent ici. Plus... vous-même.",
+            "Cet endroit te change, Iori. Je suis inquiet."
+        ],
+        "matrix_deep_self.text": "...tu as remarqué ça ? *Elle a l'air surprise, puis s'adoucit.* Personne n'a jamais dit ça auparavant. Peut-être que tu as raison. C'est peut-être là que j'appartiens.",
+        "matrix_deep_worry.text": "Changement? *Elle fait une pause.* Ou peut-être que je suis enfin en train de devenir qui je suis censé être. Le code ne juge pas. C'est juste... c'est le cas. Mais j'apprécie votre attention.",
+        "matrix_deep_2.text": "Le système génère un défi avancé. Je peux le sentir nous tirer. Encore un jeu ici. *Elle te prend la main.* Ensemble ?",
+        "matrix_deep_win.text": "Tu as gagné... mais je ne suis plus sûr de vouloir partir. Le code... on se sent comme à la maison. *Elle te regarde.* Est-ce égoïste de vouloir les deux ? Toi ET ça ?",
+        "matrix_deep_lose.text": "Nous sommes piégés plus profondément. Je peux sentir les données nous envelopper comme une couverture. *Elle n'a pas peur. Elle est sereine.* Je pense que le code essaie de nous protéger.",
+        "between_dates_1.text": "*Revenant en arrière.* Hé, je peux te demander quelque chose ? ... Pourquoi avez-vous accepté cela ? Les dates, les aventures. La plupart des gens pensent que je suis trop.",
+        "between_dates_1.choices": [
+            "Parce que tu es la personne la plus intéressante que j'ai rencontrée.",
+            "Honnêtement? Je m'ennuyais et tu étais là.",
+            "En fait... qui ES-tu vraiment ? Vous semblez en savoir beaucoup sur les cartes."
+        ],
+        "between_sincere.text": "*Elle s'arrête de marcher.* ...d'accord, tu ne peux pas simplement DIRE des choses comme ça. Mon cœur fait des choses. Des choses anormales. Médicalement concernant les choses.",
+        "between_honest.text": "Vous vous ennuyiez ?! Je *Elle prend une inspiration.* D'accord. Au moins tu es honnête. Mais tu es resté, n'est-ce pas ? Alors peut-être que je ne suis pas SI ennuyeux.",
+        "between_honest.choices": [
+            "Vous n'êtes certainement pas ennuyeux. Cela s’est mal passé.",
+            "Je veux dire, les jeux de cartes sont au moins amusants."
+        ],
+        "between_recovery.text": "*Elle vous donne un coup de coude ludique.* Bel arrêt. Je vais le permettre. Cette fois. Allez, encore une aventure, ça sera une bonne aventure.",
+        "between_cold.text": "*Elle reste silencieuse un instant.* ...c'est vrai. Les jeux de cartes. Bien sûr. Allons juste... choisir le prochain endroit.",
+        "between_suspicious.text": "*Elle sursaute.* Quoi ? Je suis juste une fille qui aime les cartes ! C'est quoi cet interrogatoire ? *Elle cache définitivement quelque chose.* ... choisissons simplement le prochain endroit. S'il te plaît?",
+        "pick_third.text": "Dernier arrêt ! Faites en sorte que celui-ci compte, d'accord ? Je veux me souvenir de ce jour pour toujours. ...trop dramatique ? Je m'en fiche. Prendre!",
+        "pick_third.choices": [
+            "Les jardins du parterre de fleurs !",
+            "Expédition dans la jungle profonde !",
+            "Un spectacle de plus sur The Stage !",
+            "La couche la plus profonde de The Matrix."
+        ],
+        "flower_date.text": "Oh mon Dieu... *Elle reste complètement silencieuse pendant cinq secondes.* Des champs de fleurs. Des roses, des lys, des tournesols, des fleurs de cerisier... c'est... c'est le paradis.",
+        "flower_date_2.text": "*Elle cueille une fleur et la met derrière son oreille.* Il y a une belle table de jardin sous le cerisier en fleurs. Un dernier jeu... et ensuite j'ai quelque chose à vous dire.",
+        "flower_date_2.choices": [
+            "Je vais gagner celui-ci pour nous. Pour tout.",
+            "Gagner ou perdre, cela a été le plus beau jour de ma vie.",
+            "Que veux-tu me dire ?"
+        ],
+        "flower_tease.text": "*Elle met un doigt sur tes lèvres.* Après. Les cartes d’abord. Des aveux plus tard. C'est comme ça que ça marche. ...probablement. Je n'ai jamais fait ça auparavant.",
+        "flower_date_3.text": "Les fleurs de cerisier tombent sur les cartes. C'est comme quelque chose sorti d'un film. *Elle te regarde avec des yeux chaleureux.* Faisons en sorte que cela compte.",
+        "flower_win.text": "C'était magnifique... comme aujourd'hui. Tout comme toi. *Elle prend la main.* Je ne veux jamais que ça se termine. Dis-moi que ça ne doit pas finir.",
+        "flower_lose.text": "Tu as perdu... mais les pétales tombent toujours, et je suis toujours là. *Elle sourit.* Gagner n'est pas tout. Être ici avec toi... c'est tout.",
+        "jungle_final.text": "La jungle profonde ! Là où même le GPS craint de s’aventurer ! *Elle pousse à travers les vignes.* Le singe d'avant est de retour. Je pense qu'il nous a suivi !",
+        "jungle_final_2.text": "Un dernier jeu de joker au cœur de la jungle antique. Le singe est assis sur un rocher comme un petit juge. *Elle rit.* Donnez tout !",
+        "jungle_final_2.choices": [
+            "Pour l'aventure ! Pour nous ! Pour le singe !",
+            "Faisons de ce jeu le jeu de votre vie."
+        ],
+        "jungle_final_3.text": "La jungle entière semble regarder. Les lucioles se rassemblent. Même le singe a l'air sérieux. *Elle chuchote.* Ça y est. Notre moment.",
+        "jungle_final_win.text": "La jungle nous a sacrés champions ! Le singe vous a offert une petite couronne de feuilles ! *Elle a les larmes aux yeux de rire.* C'est le désastre le plus heureux que j'ai jamais connu.",
+        "jungle_final_lose.text": "Le singe a encore volé vos cartes ! Et... ma fleur. Ce petit voleur ! *Elle essaie de ne pas rire.* Nous nous sommes perdus et volés par un singe. Ensemble.",
+        "stage_final.text": "La grande finale ! La plus grande foule à ce jour ! *Ses mains tremblent.* Il y a un découvreur de talents dans le public. Cela pourrait tout changer pour moi.",
+        "stage_final_2.text": "Si on réussit, je pourrais décrocher un contrat d'enregistrement. Mais je ne suis pas sûr de le vouloir si cela signifie... *Elle te regarde.* Jouons. Une dernière fois.",
+        "stage_final_2.choices": [
+            "Offrez-leur un spectacle qu'ils n'oublieront jamais !",
+            "Je joue pour toi, pas pour la foule."
+        ],
+        "stage_final_3.text": "*Elle te serre la main.* ...Je sais. C'est ce qui rend les choses si difficiles. D'accord. S'allume. Cartes sorties. Soyons légendaires.",
+        "stage_final_win.text": "UN SPECTACLE PARFAIT ! Le scout me propose un contrat ! Un tour du monde ! Mais... *Sa voix se brise.* Cela signifie partir. Tout quitter. Te quitter.",
+        "stage_final_lose.text": "Le spectacle a fait un échec. L'éclaireur est sorti. *Elle reste silencieuse pendant un long moment.* Peut-être que ce n'était pas censé l'être. La célébrité, je veux dire. Pas nous. ...droite?",
+        "matrix_final.text": "La couche la plus profonde. Le cœur de la simulation. *Le code circule autour d'elle comme des aurores.* Je peux tout voir. Chaque variable, chaque possibilité. C'est... magnifique.",
+        "matrix_final_2.text": "Un dernier défi. Si vous gagnez, nous choisissons notre propre destin. Si vous perdez... le code me prend. Pour toujours. *Elle a l'air paisible.* Je suis d'accord avec les deux résultats.",
+        "matrix_final_2.choices": [
+            "Je ne me laisserai pas prendre par le code !",
+            "Peut-être que le code sait mieux..."
+        ],
+        "matrix_final_3.text": "*Elle croise ton regard une dernière fois.* Quoi qu'il arrive... merci. Pour m'avoir vu. Pour avoir choisi d'être ici. Maintenant... joue.",
+        "matrix_final_win.text": "Vous avez brisé la dernière barrière ! La réalité revient. *Elle halète.* J'entends encore faiblement le code. Cela fait partie de moi maintenant. Mais vous aussi.",
+        "matrix_final_lose.text": "Le code a parlé. *Elle brille, littéralement et des flux de données l'entourent.* C'est magnifique. Je vois mon chemin maintenant. Tous des zéros et des uns... et toi.",
+        "ending_forever.text": "Vous savez quoi? Oubliez le monde. Oubliez tout sauf ça. Jouons ensemble à Fortiori... pour toujours et à jamais. Vous m'avez hébergé, ri avec moi et n'avez jamais essayé de me changer. Accord?",
+        "ending_matrix.text": "Le code n'est pas une prison, c'est la liberté. Je peux ressentir toutes les possibilités, chaque chronologie. Dans chacun d’eux, je suis reconnaissant que nous nous soyons rencontrés. Au revoir... ou peut-être juste un autre type de bonjour.",
+        "ending_stardom.text": "Le label a appelé. Tournée mondiale, concerts à guichets fermés, tout ce dont je rêvais. Mais aucun de mes rêves ne contenait quelqu'un comme toi auparavant. Je reviendrai. Je le promets. Attendez-moi?",
+        "ending_dumped.text": "J'ai essayé. J'ai VRAIMENT essayé. Mais tu n'as pas pu gagner, tu as été impoli la moitié du temps et tu m'as emmené deux fois au MÊME ENDROIT. Je mérite mieux. Nous avons terminé. Perds mon numéro.",
+        "ending_ancient.text": "Ces sculptures anciennes... regardez ! Ils montrent deux aventuriers qui ont choisi de rester ensemble malgré chaque défi. Les ruines racontaient notre histoire pendant tout ce temps. C'était toujours nous.",
+        "ending_secret.text": "Vous l'avez compris, n'est-ce pas ? Je ne suis pas une fille au hasard. Mon père était le champion du monde Fortiori. Je cherchais quelqu'un de digne... quelqu'un comme toi. Veux-tu jouer avec moi ? Pour de vrai cette fois ?",
+        "ending_chaotic.text": "Cela a été un désastre absolu et j’en ai adoré chaque seconde ! Vol de singes, huer les foules, se faire expulser du palais et à travers tout ça, tu étais là à être ridicule avec moi. Ne changez jamais.",
+        "hub_node.text": "Où aller ensuite ?",
+        "ancient_revisit.text": "Retour aux ruines ! Cela semble... familier maintenant. Moins comme l’histoire, plus comme notre endroit. Prêt pour une nouvelle ronde parmi les pierres ?",
+        "royal_revisit.text": "Retour à la montagne. L'air est encore clair ici. Voyons si la chance « royale » est de notre côté cette fois-ci.",
+        "synth_revisit.text": "Encore les néons ! Je ne me lasse jamais de cette ambiance. Faisons correspondre le rythme !",
+        "frosty_revisit.text": "Retour au froid... brr ! Heureusement que la cabane est toujours là. Cartes au coin du feu, deuxième tour ?",
+        "flower_revisit.text": "Le jardin... c'est encore plus beau la deuxième fois. Je pourrais rester ici pour toujours.",
+        "jungle_revisit.text": "Le singe est de retour ! Je pense qu'il nous reconnaît. Courir ou jouer ? ...Jouer!"
+    },
+    "epilogue": {
+        "ending_forever": {},
+        "ending_matrix": {},
+        "ending_stardom": {},
+        "ending_dumped": {},
+        "ending_ancient": {},
+        "ending_pepper_spray": {},
+        "ending_secret": {},
+        "ending_chaotic": {},
+        "ending_forever.0": "Iori et vous avez continué à jouer à Fortiori tous les soirs, côte à côte.",
+        "ending_forever.1": "Elle rirait quand vous perdriez toutes vos cartes à cause d'un debuff, et vous ririez quand elle plantait le jeu.",
+        "ending_forever.2": "Les cartes rappellent désormais les meilleurs moments de votre vie.",
+        "ending_forever.3": "Et voilà, vous avez enfin trouvé quelqu'un.",
+        "ending_matrix.0": "Iori s'est dissous de la chair pour être copié.",
+        "ending_matrix.1": "Une image idéaliste d'une personne, fictive.",
+        "ending_matrix.2": "Vous gardez une copie d'elle en espérant trouver un jour un renversement,",
+        "ending_matrix.3": "ou peut-être juste quelque chose à qui parler.",
+        "ending_stardom.0": "Le premier single d'Iori est arrivé en tête de tous les charts en une semaine.",
+        "ending_stardom.1": "Elle a dédié l'album au joueur réformé Dolly Maximus.",
+        "ending_stardom.2": "Elle utilise l'argent de sa renommée pour vous offrir 64 Go de RAM DDR6 à 5 000 MHz.",
+        "ending_stardom.3": "Vous vivez heureux pour toujours.",
+        "ending_dumped.0": "bruh",
+        "ending_dumped.1": "tu dois essayer d'obtenir cette fin",
+        "ending_dumped.2": "parce que sinon....",
+        "ending_dumped.3": "XDXDXDXDXDXDXXDXDXDXDXD",
+        "ending_ancient.0": "Les ruines antiques ont révélé une chambre cachée, rien que pour vous deux.",
+        "ending_ancient.1": "Iori a déchiffré les vieilles gravures qui racontaient l'histoire de deux aventuriers qui se sont choisis.",
+        "ending_ancient.2": "Vous avez bâti votre vie parmi les pierres, en jouant aux cartes à la lueur des torches.",
+        "ending_ancient.3": "Le fort sans nom. vous les avez renommés d'après votre amour, Fort Iori.",
+        "ending_pepper_spray.0": "Vous vous êtes défendu contre un étranger hostile qui envisageait de vous droguer et de vous kidnapper.",
+        "ending_pepper_spray.1": "L'enquête a conduit les autorités à un réseau clandestin de trafic d'organes.",
+        "ending_pepper_spray.2": "En ne tombant pas amoureux d’une femme, vous avez sauvé des milliers de vies.",
+        "ending_pepper_spray.3": "Vous devenez le visage de l'autodéfense masculine.",
+        "ending_secret.0": "Iori t'a finalement dit la vérité, elle n'était pas qu'une fille au hasard qui aimait les cartes.",
+        "ending_secret.1": "Elle était la fille du gars qui a fait Fortiori.",
+        "ending_secret.2": "Elle cherchait quelqu'un avec qui co-développer fortiori 2.",
+        "ending_secret.3": "Votre compréhension du jeu l’a impressionnée.",
+        "ending_secret.4": "Les gros titres disaient : « Fortiori 2 : Bénédiction innocente ».",
+        "ending_chaotic.0": "L'incident du vol de singe, trop difficile à dessiner pour moi, a fait de vous un ami.",
+        "ending_chaotic.1": "vous commenceriez tous les deux à créer des liens autour de jeux vidéo comme fortiori et BRAZILIAN DRUG DEALER 5 : LES DÉMONS DE L'ENFER ONT MIS EN PLACE UNE BEURACRACIE AVEC LES NATIONS UNIES ET DÉMONTENT UN RECOURS COLLECTIF CONTRE MOI, DONC JE DEMANDE UN FILTRE À POUSSIÈRE POUR UN HOOVER MAX EXTRACT PRESSURE PRO MODEL 60.",
+        "ending_chaotic.2": "Iori se comportait parfois de manière raciste envers les serveurs des cafés où vous vous rencontriez, juste pour voir votre réaction.",
+        "ending_chaotic.3": "Ou peut-être qu’elle l’était réellement.",
+        "ending_chaotic.4": "Mais tu t'en fichais parce que tu avais une copine sexy maintenant."
+    },
+    "splash": {
+        "from": "depuis",
+        "love": "Avec amour <3"
+    }
+}

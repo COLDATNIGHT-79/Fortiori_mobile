@@ -1,0 +1,35 @@
+=== FORTIORI DEBUG LOG ===
+Python version: 3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]
+Platform: win32
+Starting game initialization...
+=== PlayerStats initializing ===
+📂 Loading stats from: stats.json
+📂 Stats file doesn't exist, using defaults
+✅ PlayerStats initialized - has_launched_before: False
+✅ Current stats: Games=0, Wins=0, Score=0
+SoundManager initialized successfully.
+🎯 grant_first_launch_achievement called
+  📊 has_launched_before: False
+🎉 FIRST LAUNCH DETECTED! Granting achievement...
+🏆 _unlock_achievement called for: ACH_LAUNCH_GAME
+  📊 achievement_manager available: True
+  📊 is_steam_running: True
+  🚀 Calling achievement_manager.unlock(ACH_LAUNCH_GAME)
+🏆 UNLOCK CALLED FOR: ACH_LAUNCH_GAME
+-> 📊 Requesting fresh stats for 'ACH_LAUNCH_GAME'...
+-> 📊 Stats ready status: True
+-> 🔍 Checking current status for 'ACH_LAUNCH_GAME'...
+-> 🔍 Current server status for 'ACH_LAUNCH_GAME': False
+-> 🚀 Unlocking achievement 'ACH_LAUNCH_GAME'...
+-> 🚀 SetAchievement result for 'ACH_LAUNCH_GAME': False
+-> 💾 StoreStats result: True
+-> ✅ Verification check for 'ACH_LAUNCH_GAME': False
+-> 🎉 Achievement 'ACH_LAUNCH_GAME' unlock process completed!
+  🚀 Achievement unlock result for ACH_LAUNCH_GAME: True
+✅ First launch achievement granted successfully
+💾 Saving stats...
+💾 Saving stats data: {'high_score': '0', 'games_played': 0, 'games_won': 0, 'highest_cards_held': 0, 'consecutive_losses': 0, 'has_launched_before': True, 'buffs_used': [], 'bosses_defeated': [], 'tutorial_completed_steps': []}
+✅ Stats saved successfully
+💾 First launch flag saved
+Pre-rendering clouds...
+Cloud rendering complete.

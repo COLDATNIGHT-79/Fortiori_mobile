@@ -1,0 +1,1631 @@
+{
+    "ui": {
+        "multiply": "Умножить",
+        "ok": "ОК",
+        "back": "Назад",
+        "menu": "Меню",
+        "continue": "Продолжить",
+        "hide_ui": "Скрыть UI",
+        "run_history": "История ранов",
+        "settings": "Настройки",
+        "help": "Справка",
+        "main_menu": "Главное меню",
+        "resume": "В игру",
+        "basic_controls": "Управление",
+        "advanced": "Продвинутым",
+        "how_to_win": "Как победить",
+        "endless_mode": "Бесконечный",
+        "play": "ИГРАТЬ",
+        "new_game": "Новая игра",
+        "challenges": "Челленджи",
+        "options": "Опции",
+        "credits": "Титры",
+        "exit": "Выход",
+        "stats": "Стата",
+        "index": "Индекс",
+        "wallpaper": "Обои",
+        "date": "Дейт",
+        "start_challenge": "Начать челлендж",
+        "start_new_game": "НАЧАТЬ ИГРУ",
+        "normal": "Нормал",
+        "bossless_run": "Ран без боссов",
+        "chill_mode": "Чилл-режим",
+        "apply_changes": "Применить",
+        "video": "Видео",
+        "audio": "Звук",
+        "graphics": "Графика",
+        "interface": "Интерфейс",
+        "controller": "Геймпад",
+        "awesome": "Круто!",
+        "unlock_all_themes": "Анлок всех тем",
+        "sold": "ПРОДАНО",
+        "locked": "БЛОК",
+        "buffs_label": "Баффы ({count})",
+        "show_buffs": "Фильтр: Баффы",
+        "show_debuffs": "Фильтр: Дебаффы",
+        "score_text": "Счет:",
+        "last_product": "Прошлый итог:",
+        "select_play_style": "Стиль игры",
+        "challenge": "Челлендж: {name}",
+        "normal_run": "Обычный ран",
+        "theme_label": "Тема: {theme}",
+        "operation_label": "Действие: {op}",
+        "how_to_play": "Как играть",
+        "the_goal": "Цель игры",
+        "ultimate_victory": "Победа",
+        "card_milestones": "Рубежи карт",
+        "tapping_holding": "Тап, Холд и Скролл",
+        "help_1": "- Тап [ЛКМ]: Растит ценность карты и шанс ее поломки.\n- Холд [ЛКМ]: Тратит 'Сплит', деля карту на две (удерж. 2 сек).\n- Инфо [ПКМ]: Показывает статы и эффекты карты.\n- Скролл [Колесико]: Выбор карты в стопке.",
+        "help_2": "Новая карта дается при счете х10 (10, 100, 1000...).\n- До 13-го рубежа: шанс 100%.\n- После 13-го: шанс 50%.\n- После 1000 очков: Новые карты имеют 0 ХП (очень опасно!).",
+        "help_3": "Чтобы выжить, произведение (умножение) карт должно быть больше текущего счета.\nЕсли итог меньше или равен счету — геймовер.",
+        "help_4": "Победи всех 5 боссов на таймлайне, чтобы пройти игру.",
+        "setup_new_game": "Настройка игры",
+        "from": "от",
+        "79games": "79GAMES",
+        "with_love": "с любовью <3",
+        "select_game_mode": "Выбор режима",
+        "total_games_played": "Сыграно игр: {count}",
+        "total_games_won": "Побед: {count}",
+        "status_completed": "Статус: Пройдено",
+        "status_incomplete": "Статус: Не пройдено",
+        "run_history_title": "История ранов",
+        "no_history": "Пока нет записей о боссах и дебаффах.",
+        "coins_tooltip": "Твои монеты.",
+        "splits_tooltip": "Сплиты позволяют клонировать карту удержанием ЛКМ.",
+        "turn_tooltip": "Текущий ход.",
+        "add": "Плюс",
+        "hold_to_split": "Холд для сплита",
+        "rmb_to_learn_more": "[ПКМ] для деталей",
+        "score_tooltip": "Твой счет. Следующий итог должен быть больше!",
+        "last_product_tooltip": "Итог прошлого умножения.",
+        "click_to_continue": "Клик — продолжить",
+        "click_to_continue_ellipsis": "Клик — продолжить...",
+        "click_to_exit": "Клик — выйти",
+        "time_to_play": "Время в игре: {theme_text}",
+        "impress_iori": "Набери {threshold}, чтобы впечатлить Иори!",
+        "click_to_start": "Кликай или жми кнопку для старта!",
+        "return_to_menu_q": "Выйти в меню?",
+        "yes": "Да",
+        "no": "Нет",
+        "date_iori": "Дейт с Иори",
+        "ending_gallery_count": "Концовки {unlocked}/{total}",
+        "click_ending_to_enlarge": "Клик для увеличения",
+        "hp_label": "ХП:",
+        "turns_label": "Ходы:",
+        "choose_debuff": "Выбери дебафф",
+        "your_buffs": "Твои баффы",
+        "hold_lmb_to_activate": "Холд [ЛКМ] 1.5 сек для активации.",
+        "no_buffs_inventory": "Инвентарь баффов пуст.",
+        "paused": "ПАУЗА",
+        "fortiori_title": "FORTIORI",
+        "ending_unlocked": "Анлок: \"{name}\"! {count}/{total} концовок",
+        "iori_name": "Иори",
+        "buff_name": "Бафф",
+        "buffs_unlocked": "Открыто баффов: {count}",
+        "compendium_buffs": "Индекс: Баффы",
+        "compendium_debuffs": "Индекс: Дебаффы",
+        "show_buffs_toggle": "Показ: Баффы",
+        "show_debuffs_toggle": "Показ: Дебаффы",
+        "dating_continue": "Продолжить дейт",
+        "dating_new": "Новый дейт",
+        "dating_gallery": "Галерея",
+        "ending_together": "Вместе",
+        "ending_image": "Имидж",
+        "ending_famous": "Звезда",
+        "ending_lol": "ЛМАО",
+        "ending_fort_iori": "Форт Иори",
+        "ending_equality": "Равенство",
+        "ending_iam": "Я есть",
+        "ending_chaos": "Каос",
+        "card_stack_details": "Детали стопки карт (карт: {num_cards})",
+        "card_value": "Ценность: {value}",
+        "card_lives": "Жизни: {lives}",
+        "card_risk": "Шанс поломки: {percentage}%",
+        "card_gift": "Активировано случайное число",
+        "card_shattering_in": "РАЗРУШЕНИЕ через: {turns} ход(ов)",
+        "card_frozen_now": "Заморожено (Разрушится в следующем ходу)",
+        "card_freezing_in": "Заморозится через: {turns} ход(ов)",
+        "card_freezing_now": "Заморозится (В следующем ходу)",
+        "card_active_effects": "Активные эффекты:",
+        "card_no_effects": "Нет активных эффектов"
+    },
+    "game": {
+        "score_label": "Счет: {score}",
+        "turn_label": "Ход: {turn}",
+        "game_over": "ГЕЙМОВЕР",
+        "you_won": "ПОБЕДА!",
+        "fortiori": "Fortiori",
+        "how_to_play": "Как играть",
+        "coins_tooltip": "Твои монеты.",
+        "splits_tooltip": "Сплиты позволяют клонировать карту удержанием ЛКМ.",
+        "turn_tooltip": "Текущий ход.",
+        "no_cards_life": "Нет карт для отхила!",
+        "no_cards_lives": "Нет карт для отхила!",
+        "plus_one_life": "+1 ХП!",
+        "plus_ten_lives": "+10 ХП роздано!",
+        "boss_skip_token": "Скип босса получен!",
+        "cannot_boss_fight": "Нельзя юзать в бою с боссом!",
+        "no_effect_turn_zero": "На нулевом ходу не работает!",
+        "royal_pardon_anim": "Помилование!",
+        "cards_assimilated": "Карты слиты воедино!",
+        "no_deals": "Пока нет сделок.",
+        "pudding_king_gift": "Дар Короля Пудингов!"
+    },
+    "stats": {
+        "title": "Стата",
+        "highest_score": "Рекорд: {prefix}{score}",
+        "games_played": "Сыграно: {count}",
+        "games_won": "Побед: {count}",
+        "bosses_defeated": "Убито боссов: {count}",
+        "buffs_unlocked": "Открыто баффов: {count}",
+        "challenges_completed": "Челленджей: {done}/{total}"
+    },
+    "credits": {
+        "title": "Титры",
+        "designer": "Геймдизайн и прочее:",
+        "tester": "Тестеры:",
+        "font_used": "Шрифт:",
+        "assets_used": "Ассеты обложки:",
+        "soundtrack": "Музыка:"
+    },
+    "compendium": {
+        "title_buffs": "Индекс: Баффы",
+        "title_debuffs": "Индекс: Дебаффы",
+        "page": "Стр. {current}/{total}"
+    },
+    "settings_labels": {
+        "title": "Настройки",
+        "resolution": "Разрешение: {res}",
+        "mode_fullscreen": "Режим: Полный экран",
+        "mode_windowed": "Режим: Окно",
+        "music_volume": "Громкость музыки",
+        "sfx_volume": "Громкость эффектов",
+        "menu_music": "Музыка в меню: {track}",
+        "menu_music_1": "1 (Дефолт)",
+        "menu_music_2": "2 (Альт)",
+        "darkness": "Затемнение",
+        "crt_lines": "CRT-фильтр (ЭЛТ)",
+        "scroll_speed": "Скорость скролла",
+        "background_color": "Фон: Цвет",
+        "background_black": "Фон: Черный",
+        "silhouette_on": "Силуэт: Вкл",
+        "silhouette_off": "Силуэт: Выкл",
+        "motion": "Движение: {mode}",
+        "text_size": "Размер текста: {size}",
+        "readability_on": "Читаемый шрифт: Вкл",
+        "readability_off": "Читаемый шрифт: Выкл",
+        "language": "Язык: {lang}",
+        "controller_mapping": "Управление (Геймпад)",
+        "ctrl_joystick": "Л. Стик: Навигация",
+        "ctrl_lt": "Л. Триггер: Клик",
+        "ctrl_rt": "П. Триггер: ПКМ",
+        "ctrl_shoulder": "Бамперы: Колесико мыши",
+        "ctrl_b": "B / Кружок: Назад/Отмена"
+    },
+    "tutorial": {
+        "welcome": "Добро пожаловать в Fortiori :D Кликай, чтобы продолжить.",
+        "multiply": "Жми «Умножить» и смотри, что будет ,':)",
+        "waiting_for_score": "Ждемс :o",
+        "score": "Твой результат стал новым счетом! Дальше итог должен быть больше него :O",
+        "tap_card": "Теперь тапни [ЛКМ] по карте, чтобы увеличить ее, или [ПКМ] для инфы :)",
+        "split_gained": "Ты получил «Сплит»! Зажми [ЛКМ] на карте, чтобы поделить ее пополам.",
+        "stack_created": "Карты стакаются! Наведи на стопку и крути [Колесико], чтобы листать их.",
+        "buff_gained": "Ты получил бафф! Жми кнопку или TAB, чтобы открыть инвентарь.",
+        "use_buff": "Это инвентарь баффов. Зажми [ЛКМ] на баффе, чтобы его заюзать :)",
+        "pre_boss_warning": "Внимание! На следующем ходу босс >:D",
+        "boss_hover_tip": "Наведи на имя босса, чтобы узнать его фишку. Опусти его ХП до нуля!",
+        "post_boss_info": "Базу ты понял! Убей 5-го босса, чтобы открыть Бесконечный режим :D",
+        "finished": "Вот и весь Fortiori! Глубокого лора тут нет, просто наслаждайся :)"
+    },
+    "help": {
+        "tapping_holding": "Тап, Холд и Скролл",
+        "basic_text": "- Тап [ЛКМ]: Растит ценность карты и шанс поломки.\n- Холд [ЛКМ]: Тратит 'Сплит', деля карту на две (удерж. 2 сек).\n- Инфо [ПКМ]: Показывает статы и эффекты.\n- Скролл: Выбор карты в стопке (Колесиком мыши).",
+        "card_milestones": "Рубежи карт",
+        "advanced_text": "Новая карта дается при счете х10 (10, 100, 1000...).\n- До 13-го рубежа: шанс 100%.\n- После 13-го: шанс 50%.\n- После 1000 очков: Новые карты имеют 0 ХП (очень опасно!).",
+        "the_goal": "Цель игры",
+        "win_text_1": "Произведение (умножение) твоих карт должно быть больше текущего счета.\nЕсли оно меньше или равно — геймовер.",
+        "ultimate_victory": "Победа",
+        "win_text_2": "Убей всех 5 боссов на таймлайне, чтобы пройти игру."
+    },
+    "challenges": {
+        "corn_road_name": "Кукурузный путь",
+        "corn_road_desc": "Выживи 20 ходов. Каждый ход — рандомный дебафф.",
+        "day_stalker_name": "Дневной сталкер",
+        "day_stalker_desc": "Победи всех обычных боссов, затем случайного финального.",
+        "night_prowler_name": "Ночной хищник",
+        "night_prowler_desc": "Сразись со всеми боссами игры подряд.",
+        "weed_plants_name": "Сорняки",
+        "weed_plants_desc": "Все карты стартуют с +25% риска.",
+        "you_are_done_name": "Тебе конец",
+        "you_are_done_desc": "Ты больше не получаешь новых карт.",
+        "presents_mode_name": "Подарки 4 U",
+        "presents_mode_desc": "Шанс 50%, что карта — «Подарок» (дает рандомный бонус от -3 до +3).",
+        "corn_road.name": "Кукурузный путь",
+        "corn_road.desc": "Выживи 20 ходов. Каждый ход — рандомный дебафф.",
+        "day_stalker.name": "Дневной сталкер",
+        "day_stalker.desc": "Победи всех обычных боссов, затем случайного финального.",
+        "night_prowler.name": "Ночной хищник",
+        "night_prowler.desc": "Сразись со всеми боссами игры подряд.",
+        "weed_plants.name": "Сорняки",
+        "weed_plants.desc": "Все карты стартуют с +25% риска.",
+        "you_are_done.name": "Тебе конец",
+        "you_are_done.desc": "Ты больше не получаешь новых карт.",
+        "presents_mode.name": "Подарки 4 U",
+        "presents_mode.desc": "Шанс 50%, что карта — «Подарок» (дает рандомный бонус от -3 до +3)."
+    },
+    "play_styles": {
+        "royal_desc": "Классический Fortiori.",
+        "ancient_desc": "Старт с 3 картами и 1 баффом. Риск растет лишь на 1%.",
+        "synth_desc": "Пустые клетки карты заменяются случайными ивентами.",
+        "the_matrix_desc": "Старт с 10 картами. Больше карт ты не получишь.",
+        "frosty_desc": "Карты замерзают через 10 ходов и ломаются еще через 5. Потеря ХП ресетит только таймер заморозки.",
+        "the_stage_desc": "Тап по одной карте тапает все карты разом.",
+        "jungle_desc": "Без магазина и монет. Чистый хардкор.",
+        "flower_bed_desc": "Карты с ХП не умножаются, а складываются.",
+        "mix_desc": "Миксует геймплей и темы двух рандомных стилей (кроме Роял).",
+        "royal": "Роял",
+        "ancient": "Древний",
+        "synth": "Синт",
+        "the_matrix": "Матрица",
+        "frosty_heights": "Фрости",
+        "the_stage": "Сцена",
+        "jungle": "Джунгли",
+        "flower_bed": "Клумба",
+        "mix": "Микс",
+        "frosty_heights_desc": "Карты замерзают через 10 ходов и ломаются еще через 5. Потеря ХП ресетит только таймер заморозки.",
+        "Royal_desc": "Классический Fortiori.",
+        "Ancient_desc": "Старт с 3 картами и 1 баффом. Риск растет лишь на 1%.",
+        "Synth_desc": "Пустые клетки карты заменяются случайными ивентами.",
+        "The Matrix_desc": "Старт с 10 картами. Больше карт ты не получишь.",
+        "Frosty Heights_desc": "Карты замерзают через 10 ходов и ломаются еще через 5. Потеря ХП ресетит только таймер заморозки.",
+        "The Stage_desc": "Тап по одной карте тапает все карты разом.",
+        "Jungle_desc": "Без магазина и монет. Чистый хардкор.",
+        "Flower Bed_desc": "Карты с ХП не умножаются, а складываются.",
+        "Mix_desc": "Миксует геймплей и темы двух рандомных стилей (кроме Роял)."
+    },
+    "unlock_hints": {
+        "royal": "Открыто по умолчанию.",
+        "ancient": "Открывается по мере игры.",
+        "jungle": "Убей 2 разных боссов.",
+        "frosty_heights": "Набери рекорд 8,848.",
+        "synth": "Набери рекорд 384,400.",
+        "the_matrix": "Открывается по мере игры.",
+        "the_stage": "Убей 2 боссов и юзни 11 баффов.",
+        "flower_bed": "Открывается по мере игры.",
+        "mix": "Пройди игру в первый раз."
+    },
+    "shop": {
+        "buy_one_life": "+1 ХП (3м)",
+        "buy_ten_lives": "+10 ХП (25м)",
+        "buy_split": "+1 Сплит (8м)",
+        "buy_card": "+1 Карта (12м)",
+        "skip_boss": "Скип босса (50м)",
+        "reroll": "Реролл (1м)"
+    },
+    "buff": {
+        "royal_pardon": {
+            "name": "Помилование"
+        },
+        "countryside_robbery": {
+            "name": "Ограбление"
+        },
+        "knighting_ceremony": {
+            "name": "Посвящение"
+        },
+        "divine_favor": {
+            "name": "Обещание"
+        },
+        "foul_hooters": {
+            "name": "Грязные гудки"
+        },
+        "breastfeeding": {
+            "name": "Вскармливание"
+        },
+        "vaccine": {
+            "name": "Вакцина"
+        },
+        "amulet_of_warding": {
+            "name": "Амулет защиты"
+        },
+        "its_a_boy": {
+            "name": "Это мальчик"
+        },
+        "banner_of_unity": {
+            "name": "Знамя единства"
+        },
+        "unwavering_loyalty": {
+            "name": "Вернись"
+        },
+        "master_blacksmith": {
+            "name": "Чистый допинг"
+        },
+        "balls": {
+            "name": "Ты создал меня"
+        },
+        "peenur": {
+            "name": "Люблю тебя"
+        },
+        "veteran_warrior": {
+            "name": "Три рыцаря"
+        },
+        "harnessing_fear": {
+            "name": "Обуздание страха"
+        },
+        "war_bonds": {
+            "name": "Облигации"
+        },
+        "leg_day": {
+            "name": "День ног"
+        },
+        "shield_wall": {
+            "name": "Стена щитов"
+        },
+        "pudding_king": {
+            "name": "Король Пудингов"
+        },
+        "guardian_angel": {
+            "name": "Надеюсь сработает"
+        },
+        "cookie_clicker": {
+            "name": "Куки Кликер"
+        },
+        "four_of_a_kind": {
+            "name": "Просто фантастика!"
+        },
+        "time_travel": {
+            "name": "Тайм-тревел"
+        },
+        "asmongold": {
+            "name": "Асмонголд"
+        },
+        "three_fools": {
+            "name": "Три идиота"
+        },
+        "gripping_tale": {
+            "name": "Захватывающая сказка"
+        },
+        "for_those_who_come_after": {
+            "name": "Для потомков"
+        },
+        "this_ffffire": {
+            "name": "Этот оооогонь"
+        },
+        "reboot": {
+            "name": "Ребут"
+        },
+        "nrg_drink": {
+            "name": "Энергетик"
+        },
+        "card_assimilation": {
+            "name": "Слияние карт"
+        },
+        "jesters_folly": {
+            "name": "Глупость шута"
+        },
+        "equalizer": {
+            "name": "Эквалайзер"
+        },
+        "siphon": {
+            "name": "Сифон"
+        },
+        "chain_reaction": {
+            "name": "Цепная реакция"
+        },
+        "value_inversion": {
+            "name": "Инверсия ценности"
+        },
+        "odd_job": {
+            "name": "Грязная работа"
+        },
+        "fibonacci_sequence": {
+            "name": "Ряд Фибоначчи"
+        },
+        "perfect_squares": {
+            "name": "Идеальные квадраты"
+        },
+        "the_underdog": {
+            "name": "Аутсайдер"
+        },
+        "life_for_power": {
+            "name": "Жизнь за силу"
+        },
+        "gamblers_charm": {
+            "name": "Удача игрока"
+        },
+        "divine_shield": {
+            "name": "Святой щит"
+        },
+        "last_stand": {
+            "name": "Последний рубеж"
+        },
+        "risk_harmonization": {
+            "name": "Гармония риска"
+        },
+        "tontine": {
+            "name": "Тонтин"
+        },
+        "battle_hardened": {
+            "name": "Закаленный в бою"
+        },
+        "overcharge": {
+            "name": "Перегрузка"
+        },
+        "mitosis": {
+            "name": "Митоз"
+        },
+        "royal_marriage": {
+            "name": "Королевский брак"
+        },
+        "cloning_vat": {
+            "name": "Умный клон"
+        },
+        "smelting": {
+            "name": "Переплавка"
+        },
+        "growth_spurt": {
+            "name": "Скачок роста"
+        },
+        "ancestral_knowledge": {
+            "name": "Знание предков"
+        },
+        "juggernaut": {
+            "name": "Джаггернаут"
+        },
+        "re-roll": {
+            "name": "Мин/Макс Реролл"
+        },
+        "payday": {
+            "name": "День ЗП"
+        },
+        "tax_refund": {
+            "name": "Возврат налогов"
+        },
+        "scavenger": {
+            "name": "Стервятник"
+        },
+        "gilding": {
+            "name": "Позолота"
+        },
+        "numerical_harmony": {
+            "name": "Цифровая гармония"
+        },
+        "debt_forgiven": {
+            "name": "Прощение долгов"
+        },
+        "echo_chamber": {
+            "name": "Эхо-камера"
+        },
+        "glimpse_of_the_future": {
+            "name": "Взгляд в будущее"
+        },
+        "turn_the_tide": {
+            "name": "Переломный момент"
+        },
+        "royal_guard": {
+            "name": "Королевская стража"
+        },
+        "monastic_seclusion": {
+            "name": "Уединение"
+        },
+        "blink_dagger": {
+            "name": "Квантовая запутанность"
+        },
+        "shuffling_the_deck": {
+            "name": "Отзыв карт"
+        },
+        "palindrome_power": {
+            "name": "Сила палиндрома"
+        },
+        "rally": {
+            "name": "Ралли"
+        },
+        "fortification": {
+            "name": "Фортификация"
+        },
+        "royal_decree": {
+            "name": "Королевский указ"
+        },
+        "shadow_broker": {
+            "name": "Теневой брокер"
+        },
+        "unstable_concoction": {
+            "name": "Нестабильное зелье"
+        },
+        "hoarder": {
+            "name": "Плюшкин"
+        },
+        "nine_lives": {
+            "name": "Девять жизней"
+        },
+        "fair_trade": {
+            "name": "Связь жизней"
+        },
+        "chastity_belt": {
+            "name": "Пояс верности"
+        },
+        "investment": {
+            "name": "Инвестиции"
+        },
+        "the_six_win": {
+            "name": "Шестая десятина"
+        },
+        "diminisher_win": {
+            "name": "Дар Подавителя"
+        },
+        "erosion_win": {
+            "name": "Эссенция эрозии"
+        },
+        "road_sign_win": {
+            "name": "Озарение следопыта"
+        },
+        "eclipse_win": {
+            "name": "Милость Затмения"
+        },
+        "royal_pardon.name": "Помилование",
+        "royal_pardon.desc": "Удаляет 3 слабейшие карты. Риск всех карт падает до 0%.",
+        "countryside_robbery.name": "Ограбление",
+        "countryside_robbery.desc": "Делит текущий счет на количество ходов. (В бою с боссом не работает)",
+        "knighting_ceremony.name": "Посвящение",
+        "knighting_ceremony.desc": "Метит 2 рандомные карты. Тап по ним возведет их ценность в квадрат.",
+        "divine_favor.name": "Обещание",
+        "divine_favor.desc": "Умножает ценность самой рисковой карты на 2 и убирает её риск.",
+        "foul_hooters.name": "Грязные гудки",
+        "foul_hooters.desc": "Удали карту, чтобы снизить риск у половины своих карт на 10%.",
+        "breastfeeding.name": "Вскармливание",
+        "breastfeeding.desc": "Дает +6 и +9 двум рандомным картам.",
+        "vaccine.name": "Вакцина",
+        "vaccine.desc": "Следующие 3 тапа не повышают риск.",
+        "amulet_of_warding.name": "Амулет защиты",
+        "amulet_of_warding.desc": "«Я не отдам ее никому.»",
+        "its_a_boy.name": "Это мальчик",
+        "its_a_boy.desc": "Создает точную копию случайной карты.",
+        "banner_of_unity.name": "Знамя единства",
+        "banner_of_unity.desc": "5 сильнейших карт получают ценность первой карты.",
+        "unwavering_loyalty.name": "Вернись",
+        "unwavering_loyalty.desc": "Удали слабейшую карту, чтобы срезать текущий счет (или ХП босса) на 50%.",
+        "master_blacksmith.name": "Чистый допинг",
+        "master_blacksmith.desc": "5 ходов тапы дают +3 вместо +1.",
+        "balls.name": "Ты создал меня",
+        "balls.desc": "Все карты с четной ценностью получают +2.",
+        "peenur.name": "Люблю тебя",
+        "peenur.desc": "Все карты с нечетной ценностью получают +3.",
+        "veteran_warrior.name": "Три рыцаря",
+        "veteran_warrior.desc": "3 рандомные карты становятся 'Рыцарями'. При умножении они получают +3.",
+        "harnessing_fear.name": "Обуздание страха",
+        "harnessing_fear.desc": "Прибавляет процент риска всех карт к их ценности.",
+        "war_bonds.name": "Облигации",
+        "war_bonds.desc": "Снижает текущий счет (или ХП босса) на 10%.",
+        "leg_day.name": "День ног",
+        "leg_day.desc": "Все карты со значением ниже 10 становятся равны 10.",
+        "shield_wall.name": "Стена щитов",
+        "shield_wall.desc": "Случайную карту можно тапнуть 3 раза без роста риска.",
+        "pudding_king.name": "Король Пудингов",
+        "pudding_king.desc": "Дает заблокированную карту с ценностью, равной числу твоих карт.",
+        "guardian_angel.name": "Надеюсь сработает",
+        "guardian_angel.desc": "Если карта сломается в этом ходу, она воскреснет.",
+        "cookie_clicker.name": "Куки Кликер",
+        "cookie_clicker.desc": "Следующий тап дает +10. С каждым новым тапом бонус падает на 1 (минимум +1).",
+        "four_of_a_kind.name": "Просто фантастика!",
+        "four_of_a_kind.desc": "Первые 4 карты возводятся в квадрат.",
+        "time_travel.name": "Тайм-тревел",
+        "time_travel.desc": "Откат на 5 ходов. Карта сбрасывается, боссы заменяются развилками. (Не в бою)",
+        "asmongold.name": "Асмонголд",
+        "asmongold.desc": "Удаляет 2 слабейшие карты, остальные получают +2.",
+        "three_fools.name": "Три идиота",
+        "three_fools.desc": "Дает 3 карты: ценность 2, риск 50%.",
+        "gripping_tale.name": "Захватывающая сказка",
+        "gripping_tale.desc": "Дает +1 Сплит за каждую карту с риском от 30% и выше.",
+        "for_those_who_come_after.name": "Для потомков",
+        "for_those_who_come_after.desc": "Каждая карта, у которой осталась ровно 1 жизнь, получает +1 ХП.",
+        "this_ffffire.name": "Этот оооогонь",
+        "this_ffffire.desc": "Жертвует сильнейшей картой ради трех карт с ценностью 1 и 1 ХП.",
+        "reboot.name": "Ребут",
+        "reboot.desc": "Оставляет только 3 слабейшие карты, счет ресетится до 0.",
+        "nrg_drink.name": "Энергетик",
+        "nrg_drink.desc": "Следующие 3 хода скорость игры х10.",
+        "card_assimilation.name": "Слияние карт",
+        "card_assimilation.desc": "Уничтожает все стопки карт, суммируя их ценность в верхнюю карту.",
+        "jesters_folly.name": "Глупость шута",
+        "jesters_folly.desc": "Меняет местами ценность твоей самой слабой и самой сильной карты.",
+        "equalizer.name": "Эквалайзер",
+        "equalizer.desc": "Приравнивает ценность всех карт к их среднему значению.",
+        "siphon.name": "Сифон",
+        "siphon.desc": "Выкачивает ценность из слабейшей карты (оставляя 1) и отдает сильнейшей.",
+        "chain_reaction.name": "Цепная реакция",
+        "chain_reaction.desc": "Каждая карта (слева направо) прибавляет свою ценность соседу справа.",
+        "value_inversion.name": "Инверсия ценности",
+        "value_inversion.desc": "Инвертирует ценность карт (значение = 100 - значение). Минимум 1.",
+        "odd_job.name": "Грязная работа",
+        "odd_job.desc": "Нечетным картам дает +5, у четных отнимает -1 (минимум 1).",
+        "fibonacci_sequence.name": "Ряд Фибоначчи",
+        "fibonacci_sequence.desc": "Дает +2 картам, если их ценность — число Фибоначчи.",
+        "perfect_squares.name": "Идеальные квадраты",
+        "perfect_squares.desc": "Возводит в квадрат ценность карт, которые уже являются идеальным квадратом (4, 9, 16...).",
+        "the_underdog.name": "Аутсайдер",
+        "the_underdog.desc": "Утраивает ценность 3 твоих слабейших карт.",
+        "life_for_power.name": "Жизнь за силу",
+        "life_for_power.desc": "Забирает 1 ХП у карт с >1 ХП. За каждое отнятое ХП рандомная карта получает +5.",
+        "gamblers_charm.name": "Удача игрока",
+        "gamblers_charm.desc": "Случайная карта получает бонус к ценности и риску, равный ее текущему ХП.",
+        "divine_shield.name": "Святой щит",
+        "divine_shield.desc": "Вешает 'Щит' на сильнейшую карту: её риск не растет следующие 99 тапов.",
+        "last_stand.name": "Последний рубеж",
+        "last_stand.desc": "Опускает ХП всех карт до 0, но удваивает их ценность.",
+        "risk_harmonization.name": "Гармония риска",
+        "risk_harmonization.desc": "Приравнивает риск всех карт к риску твоей самой безопасной карты.",
+        "tontine.name": "Тонтин",
+        "tontine.desc": "Суммирует всё ХП твоих карт и раздает его всем поровну.",
+        "battle_hardened.name": "Закаленный в бою",
+        "battle_hardened.desc": "Дает +2 ХП самой рискованной карте.",
+        "overcharge.name": "Перегрузка",
+        "overcharge.desc": "Удваивает ценность и риск рандомной карты (до 25 кликов).",
+        "mitosis.name": "Митоз",
+        "mitosis.desc": "Дает заряд Сплита и сразу сплитует твою сильнейшую карту.",
+        "royal_marriage.name": "Королевский брак",
+        "royal_marriage.desc": "Уничтожает 2 слабейшие карты, сливая их ценность и ХП в одну новую.",
+        "cloning_vat.name": "Умный клон",
+        "cloning_vat.desc": "Следующая тапнутая тобой карта будет полностью клонирована (ХП, риск, статы).",
+        "smelting.name": "Переплавка",
+        "smelting.desc": "Уничтожает рандомную карту, выдавая монеты равные её ценности.",
+        "growth_spurt.name": "Скачок роста",
+        "growth_spurt.desc": "Ценность всех карт-«единичек» становится равна 5.",
+        "ancestral_knowledge.name": "Знание предков",
+        "ancestral_knowledge.desc": "Создает новую карту с ценностью, равной номеру текущего хода.",
+        "juggernaut.name": "Джаггернаут",
+        "juggernaut.desc": "Дает сильнейшей карте +10, но отнимает у нее 1 ХП (если ХП > 1).",
+        "re-roll.name": "Мин/Макс Реролл",
+        "re-roll.desc": "Рандомно рероллит ценность всех карт в диапазоне от твоей самой слабой до самой сильной.",
+        "payday.name": "День ЗП",
+        "payday.desc": "Выдает монеты по числу твоих карт.",
+        "tax_refund.name": "Возврат налогов",
+        "tax_refund.desc": "Дает 1 монету за каждые 1000 очков счета (макс 50 монет).",
+        "scavenger.name": "Стервятник",
+        "scavenger.desc": "Дает 1 монету за каждую пройденную «пустую» клетку карты.",
+        "gilding.name": "Позолота",
+        "gilding.desc": "Скидывает риск рандомной карты до 0% и дает ей +10 ценности.",
+        "numerical_harmony.name": "Цифровая гармония",
+        "numerical_harmony.desc": "Картам с ценностью на 0 дает +10, картам на 5 дает +5.",
+        "debt_forgiven.name": "Прощение долгов",
+        "debt_forgiven.desc": "Режет ХП босса на 30%. Если босса нет — режет твой счет на 30%.",
+        "echo_chamber.name": "Эхо-камера",
+        "echo_chamber.desc": "Создает карту с ценностью = 'число карт в твоей самой большой стопке + 1'.",
+        "glimpse_of_the_future.name": "Взгляд в будущее",
+        "glimpse_of_the_future.desc": "Сбрасывает твой счет до 0. (В бою не работает)",
+        "turn_the_tide.name": "Переломный момент",
+        "turn_the_tide.desc": "Если твой счет меньше ХП босса, меняет их местами.",
+        "royal_guard.name": "Королевская стража",
+        "royal_guard.desc": "Вешает 'Щит' на 2 слабейшие карты: их риск не растет следующие 3 тапа.",
+        "monastic_seclusion.name": "Уединение",
+        "monastic_seclusion.desc": "Удваивает ценность сильнейшей карты, но наглухо её блокирует (нельзя тапать).",
+        "blink_dagger.name": "Квантовая запутанность",
+        "blink_dagger.desc": "Связывает самую слабую и сильную карты. Тап одной растит риск у обеих. При умножении считаются дважды.",
+        "shuffling_the_deck.name": "Отзыв карт",
+        "shuffling_the_deck.desc": "Уничтожает все карты с ХП <= 1, суммируя их ценность и перманентно добавляя её к счету (или префиксу Fortiori).",
+        "palindrome_power.name": "Сила палиндрома",
+        "palindrome_power.desc": "Удваивает ценность карт-палиндромов (>9), например 22, 131.",
+        "rally.name": "Ралли",
+        "rally.desc": "Дает всем картам бонус к ценности, равный общему числу твоих карт.",
+        "fortification.name": "Фортификация",
+        "fortification.desc": "Дает всем картам +1 ХП, но отнимает у всех -1 к ценности (мин 1).",
+        "royal_decree.name": "Королевский указ",
+        "royal_decree.desc": "Всем картам с ценностью >50 дает +25, но навсегда их блокирует.",
+        "shadow_broker.name": "Теневой брокер",
+        "shadow_broker.desc": "Уничтожает все карты с дебаффами, выдавая за каждую по 2 монеты.",
+        "unstable_concoction.name": "Нестабильное зелье",
+        "unstable_concoction.desc": "Вешает рандомный позитивный статус ('Рыцарь', 'Ветеран' или 'Щит') на 2 рандомные карты.",
+        "hoarder.name": "Плюшкин",
+        "hoarder.desc": "Дает всем картам бонус, равный (числу твоих монет / 10).",
+        "nine_lives.name": "Девять жизней",
+        "nine_lives.desc": "Устанавливает ХП случайной карты на 9.",
+        "fair_trade.name": "Связь жизней",
+        "fair_trade.desc": "Слабейшая по ХП карта получает +3 за каждое ХП самой сильной карты. Сильнейшая карта теряет 50% риска.",
+        "chastity_belt.name": "Пояс верности",
+        "chastity_belt.desc": "Увеличивает ценность всех карт с 0% риска на 50%.",
+        "investment.name": "Инвестиции",
+        "investment.desc": "Сжигает все твои монеты, распределяя их ценность поровну между всеми картами.",
+        "the_six_win.name": "Шестая десятина",
+        "the_six_win.desc": "Навсегда сохраняет 10% от твоего текущего счета как бонус к следующему умножению.",
+        "diminisher_win.name": "Дар Подавителя",
+        "diminisher_win.desc": "Итог следующего умножения перманентно умножается сам на себя (возводится в квадрат).",
+        "erosion_win.name": "Эссенция эрозии",
+        "erosion_win.desc": "Навсегда меняет систему: новый счет = старый счет + итог умножения.",
+        "road_sign_win.name": "Озарение следопыта",
+        "road_sign_win.desc": "При умножении навсегда прибавляет процент риска карты к её ценности.",
+        "eclipse_win.name": "Милость Затмения",
+        "eclipse_win.desc": "Максимальный кап ценности любой карты возрастает в 10 раз."
+    },
+    "debuff": {
+        "half_life": {
+            "name": "Халф-Лайф"
+        },
+        "one_half": {
+            "name": "1/2"
+        },
+        "bank_fraud": {
+            "name": "Махинация"
+        },
+        "penetration": {
+            "name": "Пробитие"
+        },
+        "castration": {
+            "name": "Кастрация"
+        },
+        "amnesia": {
+            "name": "Амнезия"
+        },
+        "troll": {
+            "name": "Тролль"
+        },
+        "granny": {
+            "name": "Бабуля"
+        },
+        "the_village_fool": {
+            "name": "Деревенский дурачок"
+        },
+        "dreaded": {
+            "name": "Жуть"
+        },
+        "centipede": {
+            "name": "Многоножка"
+        },
+        "witchs_curse": {
+            "name": "Проклятие ведьмы"
+        },
+        "the_black_spot": {
+            "name": "Черная метка"
+        },
+        "lords_greed": {
+            "name": "Жадность лорда"
+        },
+        "curse_of_midas_shadow": {
+            "name": "Проклятая тень"
+        },
+        "castle_upkeep": {
+            "name": "Ремонт замка"
+        },
+        "the_scapegoat": {
+            "name": "Козел отпущения"
+        },
+        "rout": {
+            "name": "Разгром"
+        },
+        "peasants_lot": {
+            "name": "Доля крестьянина"
+        },
+        "specters_drain": {
+            "name": "Истощение призрака"
+        },
+        "jimbos_folly": {
+            "name": "Ошибка Джимбо"
+        },
+        "sudden_dread": {
+            "name": "Внезапный страх"
+        },
+        "humbling_blow": {
+            "name": "Удар смирения"
+        },
+        "bureaucracy": {
+            "name": "Бюрократия"
+        },
+        "the_plague": {
+            "name": "Чума"
+        },
+        "rust": {
+            "name": "Ржавчина"
+        },
+        "economic_downturn": {
+            "name": "Кризис"
+        },
+        "decay": {
+            "name": "Распад"
+        },
+        "re_education": {
+            "name": "Перевоспитание"
+        },
+        "obsolescence": {
+            "name": "Устаревание"
+        },
+        "paranoia": {
+            "name": "Паранойя"
+        },
+        "heavy_chains": {
+            "name": "Тяжелые цепи"
+        },
+        "contagion": {
+            "name": "Заражение"
+        },
+        "feedback_loop": {
+            "name": "Петля отдачи"
+        },
+        "fragility": {
+            "name": "Хрупкость"
+        },
+        "famine": {
+            "name": "Голод"
+        },
+        "vampirism": {
+            "name": "Вампиризм"
+        },
+        "glassification": {
+            "name": "Остекленение"
+        },
+        "regression": {
+            "name": "Регрессия"
+        },
+        "collateral_damage": {
+            "name": "Побочный ущерб"
+        },
+        "blizzard": {
+            "name": "Метель"
+        },
+        "short_term_memory": {
+            "name": "Короткая память"
+        },
+        "unraveling": {
+            "name": "Расслоение"
+        },
+        "tithe": {
+            "name": "Десятина"
+        },
+        "tax_season": {
+            "name": "Сезон налогов"
+        },
+        "inflation": {
+            "name": "Инфляция"
+        },
+        "poverty": {
+            "name": "Бедность"
+        },
+        "stagnation": {
+            "name": "Стагнация"
+        },
+        "boss_favor": {
+            "name": "Помощь боссу"
+        },
+        "miscalculation": {
+            "name": "Просчет"
+        },
+        "doubt": {
+            "name": "Сомнение"
+        },
+        "chaos": {
+            "name": "Хаос"
+        },
+        "disorder": {
+            "name": "Беспорядок"
+        },
+        "magnetic_repulsion": {
+            "name": "Отталкивание"
+        },
+        "ignorance": {
+            "name": "Невежество"
+        },
+        "isolation": {
+            "name": "Изоляция"
+        },
+        "gravity_well": {
+            "name": "Гравитация"
+        },
+        "leech": {
+            "name": "Пиявка"
+        },
+        "weight_of_the_crown": {
+            "name": "Бремя короны"
+        },
+        "diminisher_loss": {
+            "name": "Бремя Подавителя"
+        },
+        "road_sign_loss": {
+            "name": "Проклятие следопыта"
+        },
+        "half_life.name": "Халф-Лайф",
+        "half_life.desc": "Ценность двух рандомных карт падает в 2 раза (округление вниз).",
+        "one_half.name": "1/2",
+        "one_half.desc": "Устанавливает риск одной случайной карты на 50%.",
+        "bank_fraud.name": "Махинация",
+        "bank_fraud.desc": "Вычитает процент риска из ценности рандомной карты (мин 1).",
+        "penetration.name": "Пробитие",
+        "penetration.desc": "Блокирует случайную карту на 1 ход (нельзя тапать).",
+        "castration.name": "Кастрация",
+        "castration.desc": "Все карты с четной ценностью становятся равны 1.",
+        "amnesia.name": "Амнезия",
+        "amnesia.desc": "Ты теряешь один случайный активный бафф.",
+        "troll.name": "Тролль",
+        "troll.desc": "Твой следующий счет режется на 15%. Эффект стакается.",
+        "granny.name": "Бабуля",
+        "granny.desc": "На этот ход скорость игры падает до х0.25.",
+        "the_village_fool.name": "Деревенский дурачок",
+        "the_village_fool.desc": "Случайная карта становится «пустышкой» (ценность 0).",
+        "dreaded.name": "Жуть",
+        "dreaded.desc": "На 5 ходов риск растет вдвое быстрее (+4% за тап).",
+        "centipede.name": "Многоножка",
+        "centipede.desc": "Твои первые три карты слипаются в одну.",
+        "witchs_curse.name": "Проклятие ведьмы",
+        "witchs_curse.desc": "Твой следующий тап сбрасывает ценность карты до 1.",
+        "the_black_spot.name": "Черная метка",
+        "the_black_spot.desc": "Вешает метку смерти на рандомную карту: она умрет через 2 хода.",
+        "lords_greed.name": "Жадность лорда",
+        "lords_greed.desc": "Навсегда увеличивает счет, нужный для победы, на 10%.",
+        "curse_of_midas_shadow.name": "Проклятая тень",
+        "curse_of_midas_shadow.desc": "Скрывает карту уровней (UI) до конца игры.",
+        "castle_upkeep.name": "Ремонт замка",
+        "castle_upkeep.desc": "На 5 ходов ценность карт не может превысить 11.",
+        "the_scapegoat.name": "Козел отпущения",
+        "the_scapegoat.desc": "Одна карта впитывает в себя весь риск остальных карт.",
+        "rout.name": "Разгром",
+        "rout.desc": "Поломка любой карты дает +2% риска всем остальным. Навсегда.",
+        "peasants_lot.name": "Доля крестьянина",
+        "peasants_lot.desc": "Все карты со значением <4 сбрасываются до 1.",
+        "specters_drain.name": "Истощение призрака",
+        "specters_drain.desc": "На поле появляется 'Призрак', ворующий -1 ценности у всех карт каждый ход.",
+        "jimbos_folly.name": "Ошибка Джимбо",
+        "jimbos_folly.desc": "25% шанс получить карту. 50% шанс потерять 2 карты.",
+        "sudden_dread.name": "Внезапный страх",
+        "sudden_dread.desc": "Уничтожает все карты с риском ниже 4%.",
+        "humbling_blow.name": "Удар смирения",
+        "humbling_blow.desc": "Каждый ход 1 рандомная карта выпадает из умножения (не считается).",
+        "bureaucracy.name": "Бюрократия",
+        "bureaucracy.desc": "Карты <5 получают +1. Карты >5 получают -1.",
+        "the_plague.name": "Чума",
+        "the_plague.desc": "Карта теряет -1 каждый ход. Дойдя до 1, заражает соседние карты.",
+        "rust.name": "Ржавчина",
+        "rust.desc": "Все карты >20 ценности теряют -5.",
+        "economic_downturn.name": "Кризис",
+        "economic_downturn.desc": "Теряешь монеты в количестве, равном числу твоих карт.",
+        "decay.name": "Распад",
+        "decay.desc": "Твоя сильнейшая карта теряет -6 ценности.",
+        "re_education.name": "Перевоспитание",
+        "re_education.desc": "Карты выше среднего падают до среднего значения. На слабые не влияет.",
+        "obsolescence.name": "Устаревание",
+        "obsolescence.desc": "Режет ценность самых старых карт вдвое. Чем больше у тебя карт, тем больше карт режется.",
+        "paranoia.name": "Паранойя",
+        "paranoia.desc": "Сходу накидывает всем картам 3 клика (6% риска).",
+        "heavy_chains.name": "Тяжелые цепи",
+        "heavy_chains.desc": "Блокирует твою сильнейшую карту на 2 хода.",
+        "contagion.name": "Заражение",
+        "contagion.desc": "Все карты перенимают риск твоей самой опасной карты.",
+        "feedback_loop.name": "Петля отдачи",
+        "feedback_loop.desc": "Каждая карта получает столько кликов риска, сколько у нее ХП.",
+        "fragility.name": "Хрупкость",
+        "fragility.desc": "Удваивает риск всех карт (макс 50%).",
+        "famine.name": "Голод",
+        "famine.desc": "Все карты с >1 ХП теряют 1 ХП.",
+        "vampirism.name": "Вампиризм",
+        "vampirism.desc": "Режет пополам ХП самой живучей карты. В бою с боссом — лечит его на это значение.",
+        "glassification.name": "Остекленение",
+        "glassification.desc": "ХП всех карт падает до 1.",
+        "regression.name": "Регрессия",
+        "regression.desc": "Сильнейшая карта ломается, распадаясь на две новые с половиной ценности.",
+        "collateral_damage.name": "Побочный ущерб",
+        "collateral_damage.desc": "Уничтожает соседей твоей самой рискованной карты.",
+        "blizzard.name": "Метель",
+        "blizzard.desc": "Рандомно перемешивает карты у тебя в руке.",
+        "short_term_memory.name": "Короткая память",
+        "short_term_memory.desc": "Уничтожает сильнейшую карту. Создает новую карту с ценностью прошлого итога.",
+        "unraveling.name": "Расслоение",
+        "unraveling.desc": "Уничтожает верхнюю карту в каждой стопке.",
+        "tithe.name": "Десятина",
+        "tithe.desc": "Сжигает 25% твоих монет.",
+        "tax_season.name": "Сезон налогов",
+        "tax_season.desc": "Снимает с тебя 1 монету за каждую карту в руке.",
+        "inflation.name": "Инфляция",
+        "inflation.desc": "Сжигает все твои Сплиты. За каждый сгоревший Сплит рандомная карта теряет -2.",
+        "poverty.name": "Бедность",
+        "poverty.desc": "Если у тебя больше 10 монет — их становится ровно 10.",
+        "stagnation.name": "Стагнация",
+        "stagnation.desc": "Режет твой счет на величину прошлого умножения.",
+        "boss_favor.name": "Помощь боссу",
+        "boss_favor.desc": "Босс отхиливает 15% своего макс ХП.",
+        "miscalculation.name": "Просчет",
+        "miscalculation.desc": "Твой счет режется ровно в 2 раза.",
+        "doubt.name": "Сомнение",
+        "doubt.desc": "Твой счет (требования для победы) взлетает на 20%.",
+        "chaos.name": "Хаос",
+        "chaos.desc": "Значения 3 рандомных карт перемешиваются между собой.",
+        "disorder.name": "Беспорядок",
+        "disorder.desc": "Меняет местами ценность первой карты и ХП последней.",
+        "magnetic_repulsion.name": "Отталкивание",
+        "magnetic_repulsion.desc": "Сильнейшая и слабейшая карты отдаляются от среднего (слабая слабеет, сильная сильнеет).",
+        "ignorance.name": "Невежество",
+        "ignorance.desc": "Риск 5 рандомных карт скрывается.",
+        "isolation.name": "Изоляция",
+        "isolation.desc": "Слабейшая карта блокируется на 1 ход.",
+        "gravity_well.name": "Гравитация",
+        "gravity_well.desc": "Все карты со значением <=5 падают до 1.",
+        "leech.name": "Пиявка",
+        "leech.desc": "Все карты (кроме сильнейшей) теряют -2 ценности.",
+        "weight_of_the_crown.name": "Бремя короны",
+        "weight_of_the_crown.desc": "Накидывает +20% риска на твою сильнейшую карту.",
+        "diminisher_loss.name": "Бремя Подавителя",
+        "diminisher_loss.desc": "Счет, нужный для прохождения хода, удваивается навсегда.",
+        "road_sign_loss.name": "Проклятие следопыта",
+        "road_sign_loss.desc": "Скорость роста риска удваивается навсегда (с 2% до 4% за тап)."
+    },
+    "boss": {
+        "gambler": {
+            "name": "Лудоман"
+        },
+        "road_sign": {
+            "name": "Указатель"
+        },
+        "the_black": {
+            "name": "Блэк"
+        },
+        "the_tapper": {
+            "name": "Таппер"
+        },
+        "the_six": {
+            "name": "Шестерка"
+        },
+        "pulldown": {
+            "name": "Пуллдаун"
+        },
+        "the_diminisher": {
+            "name": "Подавитель"
+        },
+        "dlss": {
+            "name": "DLSS"
+        },
+        "jumper": {
+            "name": "Джампер"
+        },
+        "architect": {
+            "name": "Архитектор"
+        },
+        "jester": {
+            "name": "Шут"
+        },
+        "timekeeper": {
+            "name": "Хранитель"
+        },
+        "chemist": {
+            "name": "Химик"
+        },
+        "the_big_one": {
+            "name": "Здоровяк"
+        },
+        "eclipse": {
+            "name": "Затмение"
+        },
+        "eruption": {
+            "name": "Извержение"
+        },
+        "erosion": {
+            "name": "Эрозия"
+        },
+        "endeavor": {
+            "name": "Эндевор"
+        },
+        "gambler.name": "Лудоман",
+        "gambler.desc": "Если сумма всех карт — простое число = автопобеда.\nПобеда: Простые числа умножаются х2.\nПоражение: Карты с простыми числами блокируются.",
+        "road_sign.name": "Указатель",
+        "road_sign.desc": "Вместо ценности карт умножается их риск.\nПобеда: Итог умножается на ценность карты + добавляется риск.\nПоражение: Тап растит риск на 4% вместо 2%.",
+        "the_black.name": "Блэк",
+        "the_black.desc": "Каждый ход случайная стопка карт отключается.\nПобеда: Все карты в случайной стопке получают +3 ХП.\nПоражение: Ценность твоей самой большой стопки падает до 1.",
+        "the_tapper.name": "Таппер",
+        "the_tapper.desc": "Тапы не дают статов. Зато у тебя 3 бесплатных Сплита!\nПобеда: На карте спавнится больше Сплитов.\nПоражение: При тапе шанс 50%, что ценность не вырастет.",
+        "the_six.name": "Шестерка",
+        "the_six.desc": "Каждый ход карты со значением >=7 теряют 1.\nПобеда: +10% от текущего счета к твоему умножению.\nПоражение: 2 случайные карты теряют -1 навсегда.",
+        "pulldown.name": "Пуллдаун",
+        "pulldown.desc": "В счет идет только ВЕРХНЯЯ карта из каждой стопки. Одиночки игнорятся.\nПобеда: Баффы одной карты применяются ко всей её стопке.\nПоражение: Дебаффы одной карты заражают всю её стопку.",
+        "the_diminisher.name": "Подавитель",
+        "the_diminisher.desc": "Режет твой итоговый множитель в 2 раза перед ударом.\nПобеда: Твой итоговый множитель всегда х2.\nПоражение: Счет для победы удваивается навсегда.",
+        "dlss.name": "DLSS",
+        "dlss.desc": "Разрешение игры падает до 500x281.\nПобеда: Анлок окна 1280x720 (нужен рестарт игры).\nПоражение: ЛОЛ, ты слил.",
+        "jumper.name": "Джампер",
+        "jumper.desc": "Каждый ход выбирай 1 из 3 новых дебаффов.\nПобеда: Нажми [SPACE], чтобы зумить курсор.\nПоражение: Ловишь 2 рандомных дебаффа.",
+        "architect.name": "Архитектор",
+        "architect.desc": "Каждый ход сливает вместе твои слабейшие стопки карт.\nПобеда: Сплит теперь делит карты на 3 части.\nПоражение: Стопка из 5+ карт может упасть, сломав одну карту.",
+        "jester.name": "Шут",
+        "jester.desc": "Ценность карт и ХП босса скрыты. Тапы: 50/50 плюс или минус.\nПобеда: 15% шанс, что тап даст х5 ценности.\nПоражение: Ценность карт скрыта навсегда.",
+        "timekeeper.name": "Хранитель",
+        "timekeeper.desc": "Скорость игры рандомно прыгает от х0.25 до х2 каждые пару секунд.\nПобеда: Скорость игры х2 навсегда.\nПоражение: Скорость игры х0.25 навсегда.",
+        "chemist.name": "Химик",
+        "chemist.desc": "Умножаются только карты с риском >16% (остальные = 1).\nПобеда: У карт с риском >16% есть 50% шанс игнора риска при тапе.\nПоражение: Все твои карты начинают с 20% риска.",
+        "the_big_one.name": "Здоровяк",
+        "the_big_one.desc": "Он просто... большой.\nПобеда: +30 монет.\nПоражение: Ничего.",
+        "eclipse.name": "Затмение",
+        "eclipse.desc": "Все карты начинают с 50% риска.\nПобеда: Макс. кап карты взлетает в 10 раз.\nПоражение: Геймовер.",
+        "eruption.name": "Извержение",
+        "eruption.desc": "Все карты падают до 1. Очки плюсуются, а не умножаются.\nПобеда: Сходу +3 слота карт и 7 новых карт.\nПоражение: Геймовер.",
+        "erosion.name": "Эрозия",
+        "erosion.desc": "В начале хода ломается рандомная стопка карт.\nПобеда: Счет суммируется (новый = старый + итог).\nПоражение: Геймовер.",
+        "endeavor.name": "Эндевор",
+        "endeavor.desc": "Все баффы/дебаффы офф. Каждый ход бери 1 бафф и 3 дебаффа.\nПобеда: Попав на клетку дебаффа, можешь выбрать 1 из 3.\nПоражение: Геймовер."
+    },
+    "story": {
+        "start": {
+            "choices": [
+                "Ага. А тебе какое дело?",
+                "О, эм.. да, только начал",
+                "*Игнор*"
+            ],
+            "text": "Привет! Сорян что отвлекаю. Заметила через кафешку: ты рубишься в Fortiori?"
+        },
+        "pepper_spray": {
+            "text": "Мои глаза!! Ты больной?! Я просто хотела познакомиться!"
+        },
+        "start_confident": {
+            "choices": [
+                "Жесть! А то игра хардкор, как раз нужна помощь.",
+                "Валяй.",
+                "И с чего бы такой милашке говорить со мной?",
+                "*Достать перцовку*"
+            ],
+            "text": "Ого, редкая игра! У меня куча теорий по ней. Искала, с кем бы обсудить."
+        },
+        "start_humble": {
+            "choices": [
+                "О-окей",
+                "Л-ладно"
+            ],
+            "text": "Новичок? Мило! Давай помогу, начнем с классики!"
+        },
+        "start_suspicious": {
+            "choices": [
+                "Что за помощь? Я занят, так что короче",
+                "Слушай, можешь уйти?"
+            ],
+            "text": "...Странно. Ты без наушников, значит точно меня слышишь. Короче, мне нужна помощь, и справится только игрок в Fortiori."
+        },
+        "intro_suspicious_warmup": {
+            "text": "Сыграй со мной в Fortiori, плиз! Я буду очень рада. Молчание — знак согласия."
+        },
+        "intro_loner": {
+            "choices": [
+                "Ладно, продолжай.",
+                "Я же сказал, отвали.",
+                "*Достать перцовку*"
+            ],
+            "text": "Я думала сгонять в мини-приключение. Не каждый день встретишь кого-то с такими же интересами."
+        },
+        "intro_loner_2": {
+            "text": "*Сверлит тебя взглядом секунд 5, потом достает диск Monster Hunt: Universe Deluxe Edition* Пойдешь со мной — отдам тебе, плиз."
+        },
+        "intro_selfburn": {
+            "text": "Наверное, ты думаешь, что я... *краснеет*, я просто издалека вижу хороших людей. Так что тест ты уже прошел."
+        },
+        "intro_chemistry": {
+            "choices": [
+                "Древние руины? Звучит топово!",
+                "Тащи меня на 'Роял' гору!",
+                "Синтвейв аркада? Ни слова больше!",
+                "Симуляция Матрицы... интригует."
+            ],
+            "text": "Смотри, я тут знаю парочку крутых мест. Руины, горы и всё такое... Выбирай локу, посмотрим, так ли ты хорош."
+        },
+        "ancient_date": {
+            "text": "Вау... Эти руины просто нечто! Смотри на узоры, им тысячи лет! Аж не верится, что тут жили люди."
+        },
+        "ancient_date_2": {
+            "choices": [
+                "Спойлер: тот парень победил.",
+                "Если проиграешь, будешь мне должна.",
+                "Скукота какая-то."
+            ],
+            "text": "О, смотри! Старый алтарь карт! На нем высечены два игрока. Как будто они знали, что мы придем. Готов делать историю?"
+        },
+        "ancient_curse": {
+            "text": "Точно. И вообще это была твоя идея, я-"
+        },
+        "ancient_date_3": {
+            "text": "Стой... Слышишь? Ветер гудит в руинах, прямо как музыка. *Закрывает глаза и улыбается.* Ладно, что-то я увлеклась. Го старт!"
+        },
+        "ancient_win": {
+            "choices": [
+                "Не думал, что этот дейт обернется туториалом.",
+                "Я бы тоже хотел узнать о тебе побольше."
+            ],
+            "text": "Круто! Ну, хотя бы базу Fortiori ты знаешь."
+        },
+        "ancient_win_2": {
+            "text": "*Искренне улыбается.* Знаешь, все, кого я встречаю, говорят только о себе. А ты... эх, го выберем место попремиумнее!"
+        },
+        "ancient_lose": {
+            "choices": [
+                "Я специально слил, чтобы увидеть плохую концовку лол",
+                "Боюсь, теперь ты будешь меня ненавидеть."
+            ],
+            "text": "Да забей, я видела, что ты мискликнул. Ты в норме?"
+        },
+        "ancient_lose_2": {
+            "text": "*Смеется.* Не, за такое я не хейчу. Сама сливала первые катки. Куда дальше?"
+        },
+        "royal_date": {
+            "text": "Называется 'Роял', но это просто гора. Странно, да?"
+        },
+        "royal_date_2": {
+            "choices": [
+                "А я думал, мне спокойно, потому что ты рядом. Но так тоже логично.",
+                "Тут реально скучно, хочу играть :(",
+                "Он хотел назвать замок 'Форт Иори'?"
+            ],
+            "text": "Тут должен был быть замок, но разраб решил, что для первой игры гора будет спокойнее. А название сменить забыл."
+        },
+        "royal_date_joke": {
+            "text": "*Громко смеется.* Хаха, замок в мою честь! Если вдруг унаследуешь старый замок, назови его так, ок?"
+        },
+        "royal_date_3": {
+            "text": "*Шепотом* Музыка ускоряется, время игры. Выложись на полную!"
+        },
+        "royal_win": {
+            "choices": [
+                "Мы выиграли!",
+                "*Улыбнуться*"
+            ],
+            "text": "Вау... ты затащил!"
+        },
+        "royal_win_2": {
+            "text": "*Хватает тебя за руку.* Такой баланс... Мы как будто были на одной волне. Говорят, на вершине Фрости Хайтс есть место, где всё кристально чисто. Может, туда за прозрачностью?"
+        },
+        "royal_lose": {
+            "choices": [
+                "Там всё равно не было Wi-Fi.",
+                "Вот к чему приводит работа на дядю."
+            ],
+            "text": "Блин, мы были так близко!"
+        },
+        "royal_lose_2": {
+            "text": "*Вздыхает.* Ты прав. Погнали куда-нибудь, где не так отстойно."
+        },
+        "synth_date": {
+            "choices": [
+                "У меня топовый вкус. Доказательство: я позвал тебя.",
+                "Честно? Просто ткнул наугад."
+            ],
+            "text": "Ого! Везде неон! Чувствуешь басы? Место как ретро-сон! Не знала, что у тебя такой крутой вкус."
+        },
+        "synth_date_honest": {
+            "text": "Обожаю честность."
+        },
+        "synth_date_2": {
+            "choices": [
+                "*Сделать глупый жест*",
+                "Только если будешь болеть за меня"
+            ],
+            "text": "Окей, бибоп, игра начинается. Держи ритм!"
+        },
+        "synth_date_3": {
+            "text": "О, я знаю этот трек! Какая-то попса в стиле 'Я лю-'... *Косится на тебя.* ...Ой, игра началась!"
+        },
+        "synth_win": {
+            "choices": [
+                "Просто следовал за тобой!",
+                "Еще бы."
+            ],
+            "text": "Ты реально быстро схватываешь игру."
+        },
+        "synth_win_2": {
+            "text": "*Отводит взгляд, но ты видишь ее улыбку.* ...Ты постоянно так говоришь. Мне всё сложнее делать вид, что мне не кайфово."
+        },
+        "synth_lose": {
+            "text": "Мы были так близко— ой, это фраза для 'Роял'. Где еще хочешь слить, лузер?"
+        },
+        "matrix_date": {
+            "choices": [
+                "Красиво и жутко? Прямо как ты.",
+                "От этого места мурашки."
+            ],
+            "text": "Тут всё... зеленое и цифровое. Красиво, но крипово. Как во сне. *Трогает стену, код расходится волнами.* Воу, это было круто."
+        },
+        "matrix_date_creepy": {
+            "text": "Крипово? *Наклоняет голову.* По-моему, завораживает. Код течет как вода, как стихи... Не согласен? Ну ладно. Го играть."
+        },
+        "matrix_date_2": {
+            "text": "Ты только что... *Она реально краснеет.* Ладно, это было плавно. Засчитано. Но сможешь так же в игре? Давай проверим."
+        },
+        "matrix_date_3": {
+            "text": "Погодь, код формирует карты! Это место живое. Оно тестирует нас. *Округляет глаза.* Я почти читаю его паттерны..."
+        },
+        "matrix_win": {
+            "choices": [
+                "Я что-то почувствовал... Но, кажется, это была просто ты.",
+                "Ага, это место как-то связано с нами."
+            ],
+            "text": "Ты взломал код! Это было... *Смотрит на свои руки.* Я что-то почувствовала. Симуляция будто отреагировала на нас. Заметил?"
+        },
+        "matrix_win_2": {
+            "text": "...Интересно. *Смотрит на тебя нечитаемым взглядом.* Я бы сюда вернулась. Но пока... куда дальше?"
+        },
+        "matrix_lose": {
+            "text": "Симуляция ребутнулась. Странное чувство... Код будто шепчет мне. *На секунду зависает.* Сорян. Погнали дальше."
+        },
+        "frosty_date": {
+            "choices": [
+                "*Предложить куртку*",
+                "Похоже, тут прохладно."
+            ],
+            "text": "Выгляжу я может и хот, но эта юбка от холода не спасает *Драматично дрожит.* Но ладно... вид стоит обморожения. Наверное."
+        },
+        "frosty_jacket": {
+            "text": "*Примеряет твою куртку и отдает.* ...Окей, это было мило, но моя одежда плотнее!"
+        },
+        "frosty_tough": {
+            "text": "Холодная ночь... Эх, если бы ты только знала."
+        },
+        "frosty_date_2": {
+            "text": "О, смотри, уютный домик с камином и карточным столом. Горячее какао и карты? Самое романтичное, что со мной было. Не испорти всё, ляпнув глупость."
+        },
+        "frosty_win": {
+            "text": "Победа под треск камина... *Смотрит на огонь.* Я могла бы остаться тут навсегда. Но часть меня хочет чего-то дикого. Живого. Джунгли?"
+        },
+        "frosty_lose": {
+            "text": "Ты слил... но какао вкусное, а огонь греет. *Кладет голову тебе на плечо.* ...Не двигайся. Мне холодно, а ты теплый. Официально я это не признаю."
+        },
+        "jungle_date": {
+            "text": "Слышишь птиц? И деревья огромные! Природа такая ди— Ой. Там обезьяна? Она пялится на нас!"
+        },
+        "jungle_date_2": {
+            "choices": [
+                "Думаю, она смотрит на тебя так же, как и я.",
+                "Забей, это не обезьяна."
+            ],
+            "text": "Там старая каменная табличка... Это челлендж джунглей! Обезьяна смотрит. Кажется, она хочет заценить нашу игру."
+        },
+        "jungle_monkey": {
+            "text": "*Парень начинает хлопать.* По-моему, всё-таки обезьяна. Короче..."
+        },
+        "jungle_date_3": {
+            "text": "Джунгли вокруг словно живые. В каждом звуке — тайна. *Делает глубокий вдох.* Мне нравится. Го играть!"
+        },
+        "jungle_win": {
+            "text": "Духи джунглей нас приняли! Обезьяна даже сплясала! Ты был невероятен. После всего этого хаоса... хочу чего-то красивого. Мирного. Как цветочный сад."
+        },
+        "jungle_lose": {
+            "text": "Обезьяна сперла карты посреди игры! Хочу злиться, но мне слишком смешно! Твое лицо... *Смеется до слез* боже, твое лицо!"
+        },
+        "stage_date": {
+            "choices": [
+                "Здесь пустовато, можешь попробовать.",
+                "Окей"
+            ],
+            "text": "Эти софиты! Занавес! *Вздыхает.* Всегда мечтала выступить на такой сцене!"
+        },
+        "stage_gotcha": {
+            "text": "Я— ой, ты актер— вау... Знаешь что? Сегодняшнее шоу — наше!"
+        },
+        "stage_date_2": {
+            "text": "Сегодня в программе — карточный перфоманс! Ты играешь, я пою. Мы будем самым странным дуэтом в истории. И честно? Думаю, им зайдет."
+        },
+        "stage_win": {
+            "choices": [
+                "Это было круто. ТЫ была крутой.",
+                "Лучшее шоу в моей жизни!"
+            ],
+            "text": "Овации стоя! Твои карты и мой голос... Мы были непобедимы! Толпа орет! *Хватает тебя за руки.* Скажи, что тоже это почувствовал!"
+        },
+        "stage_win_2": {
+            "text": "*Ее глаза блестят.* Никто никогда... *Кхм.* Отличное шоу. Профессионально. Я вообще не собираюсь плакать. Следующая лока!"
+        },
+        "stage_lose": {
+            "choices": [
+                "Я не мог играть, потому что ты не пела!",
+                "Окей"
+            ],
+            "text": "Ты играл так паршиво, что я забыла слова."
+        },
+        "stage_lose_2": {
+            "text": "*Мягко улыбается.* Реально так думаешь? Ладно, проехали. Куда дальше?"
+        },
+        "matrix_deep": {
+            "choices": [
+                "Ты тут кажешься другой. Более... настоящей.",
+                "Это место меняет тебя, Иори. Я волнуюсь."
+            ],
+            "text": "Снова в коде... *Здесь она другая. Спокойнее. Сфокусированнее.* Я слышу паттерны четче. Они прекрасны. Как музыка из цифр."
+        },
+        "matrix_deep_self": {
+            "text": "...Заметил? *Удивляется, потом смягчается.* Никто еще такого не говорил. Может, ты прав. Может, мне суждено быть тут."
+        },
+        "matrix_deep_worry": {
+            "text": "Меняет? *Пауза.* А может, я становлюсь той, кем должна. Код не осуждает. Он просто есть. Но спасибо за заботу."
+        },
+        "matrix_deep_2": {
+            "text": "Система генерит сложный челлендж. Я чувствую, как она тянет нас. Еще одна катка. *Берет тебя за руку.* Вместе?"
+        },
+        "matrix_deep_win": {
+            "text": "Победа... Но я не уверена, что хочу уходить. Код... он как дом. *Смотрит на тебя.* Хотеть и тебя, и это место — эгоистично?"
+        },
+        "matrix_deep_lose": {
+            "text": "Мы застряли глубже. Данные оборачиваются вокруг нас как одеяло. *Она спокойна.* Кажется, код пытается нас защитить."
+        },
+        "between_dates_1": {
+            "choices": [
+                "Потому что ты самая интересная из всех, кого я встречал.",
+                "Честно? Мне было скучно, а тут ты.",
+                "Стоп... Кто ты вообще? Ты слишком много знаешь о картах."
+            ],
+            "text": "*На ходу.* Эй, можно спросить? Зачем ты вообще согласился? Дейты, приключения... Обычно люди считают меня 'слишком странной'."
+        },
+        "between_sincere": {
+            "text": "*Останавливается.* ...Воу, нельзя такое говорить просто так. Мое сердце екнуло. Это медицинская аномалия."
+        },
+        "between_honest": {
+            "choices": [
+                "Ты точно не скучная. Я не то имел в виду.",
+                "Ну, карточные игры хотя бы веселые."
+            ],
+            "text": "Скучно?! Я... *Глубокий вдох.* Окей. Зато честно. Но ты же остался? Значит, я не так уж плоха."
+        },
+        "between_recovery": {
+            "text": "*В шутку толкает тебя локтем.* Хорошо выкрутился. Прощаю. В этот раз. Го сделаем следующий ран эпичным!"
+        },
+        "between_cold": {
+            "text": "*Замолкает на мгновение.* ...Ага. Карты. Ясно. Давай просто... выберем следующую локу."
+        },
+        "between_suspicious": {
+            "text": "*Вздрагивает.* Чего? Я просто люблю карты! Что за допрос? *Она явно что-то скрывает.* ...Плиз, давай просто выберем место?"
+        },
+        "pick_third": {
+            "choices": [
+                "Клумба!",
+                "Вглубь Джунглей!",
+                "Еще одно шоу на Сцене!",
+                "Самый низ Матрицы."
+            ],
+            "text": "Последняя остановка! Сделай ее незабываемой, ок? Хочу запомнить этот день. ...Слишком драматично? Плевать. Выбирай!"
+        },
+        "flower_date": {
+            "text": "О боже... *Молчит секунд пять.* Цветочные поля. Розы, лилии, подсолнухи, сакура... Это... это просто рай."
+        },
+        "flower_date_2": {
+            "choices": [
+                "Я выиграю это для нас. Ради всего этого.",
+                "Выиграем или проиграем, это был лучший день в моей жизни.",
+                "Что ты хотела мне сказать?"
+            ],
+            "text": "*Срывает цветок и прячет за ухо.* Под сакурой стоит столик. Последняя игра... а потом мне нужно кое-что тебе сказать."
+        },
+        "flower_tease": {
+            "text": "*Прикладывает палец к твоим губам.* Потом. Сначала карты. Признания потом. Так это работает. ...Наверное. Я раньше такого не делала."
+        },
+        "flower_date_3": {
+            "text": "Лепестки падают прямо на карты. Как сцена из аниме. *Тепло смотрит на тебя.* Давай сделаем это красиво."
+        },
+        "flower_win": {
+            "text": "Это было красиво... Прямо как сегодняшний день. Как ты. *Держит тебя за руку.* Не хочу, чтобы это кончалось. Скажи, что это не конец."
+        },
+        "flower_lose": {
+            "text": "Ты проиграл... но лепестки всё еще падают, а я всё еще здесь. *Улыбается.* Победа — не главное. Быть тут с тобой... вот что главное."
+        },
+        "jungle_final": {
+            "text": "Глубокие джунгли! Тут даже GPS плачет! *Раздвигает лианы.* Та обезьяна вернулась. Походу, она шла за нами!"
+        },
+        "jungle_final_2": {
+            "choices": [
+                "За приключения! За нас! За обезьяну!",
+                "Сделаем эту катку легендарной."
+            ],
+            "text": "Последняя дикая катка посреди джунглей. Обезьяна сидит на камне как мелкий судья. *Смеется.* Покажи класс!"
+        },
+        "jungle_final_3": {
+            "text": "Кажется, весь лес смотрит. Светлячки слетаются. Даже обезьяна на серьезных щах. *Шепчет.* Это наш момент."
+        },
+        "jungle_final_win": {
+            "text": "Джунгли признали нас чемпионами! Обезьяна дала тебе корону из листьев! *Плачет от смеха.* Это лучшая катастрофа в моей жизни."
+        },
+        "jungle_final_lose": {
+            "text": "Она опять сперла карты! И... мой цветок. Маленькая воровка! *Пытается не ржать.* Мы заблудились, и нас облутала обезьяна. Зато вместе."
+        },
+        "stage_final": {
+            "text": "Гранд-финал! Самая огромная толпа! *У нее дрожат руки.* В зале сидит скаут талантов. Это может изменить всё."
+        },
+        "stage_final_2": {
+            "choices": [
+                "Давай дадим им шоу, которое они не забудут!",
+                "Я играю для тебя, а не для толпы."
+            ],
+            "text": "Если всё пройдет идеально... получу контракт. Но я не уверена, что хочу этого, если придется... *Смотрит на тебя.* Давай просто сыграем. В последний раз."
+        },
+        "stage_final_3": {
+            "text": "*Сжимает твою руку.* ...Я знаю. От этого еще сложнее. Окей. Свет. Карты. Давай станем легендами."
+        },
+        "stage_final_win": {
+            "text": "Идеальное шоу! Скаут предлагает контракт! Мировой тур! Но... *Ее голос дрожит.* Придется уехать. Бросить всё. Бросить тебя."
+        },
+        "stage_final_lose": {
+            "text": "Провал. Скаут ушел. *Долго молчит.* Наверное, не судьба. Звездой мне не стать. Да и нам... не быть вместе. Верно?"
+        },
+        "matrix_final": {
+            "text": "Дно симуляции. Ядро. *Код струится вокруг нее как северное сияние.* Я вижу всё. Каждую переменную, каждую вероятность. Это... завораживает."
+        },
+        "matrix_final_2": {
+            "choices": [
+                "Я не отдам тебя коду!",
+                "Возможно, коду виднее..."
+            ],
+            "text": "Последний челлендж. Победишь — мы сами выберем судьбу. Проиграешь — код заберет меня. Навсегда. *Она выглядит умиротворенной.* Меня устроит любой исход."
+        },
+        "matrix_final_3": {
+            "text": "*Смотрит тебе в глаза последний раз.* Что бы ни случилось... спасибо. За то, что увидел меня. За то, что остался. А теперь... играй."
+        },
+        "matrix_final_win": {
+            "text": "Ты пробил барьер! Реальность возвращается. *Жадно глотает воздух.* Я всё еще слышу код. Теперь он часть меня. И ты тоже."
+        },
+        "matrix_final_lose": {
+            "text": "Код сделал выбор. *Она светится, потоки данных обвивают ее.* Это красиво. Теперь я вижу свой путь. Только нули, единицы... и ты."
+        },
+        "ending_forever": {
+            "text": "Знаешь что? К черту мир. Забудь обо всем. Давай просто играть в Fortiori... вечно. Ты дал мне чувство безопасности, смеялся со мной и не пытался меня изменить. По рукам?"
+        },
+        "ending_matrix": {
+            "text": "Код — не тюрьма, это свобода. Я чувствую каждую вероятность. И во всех таймлайнах я рада, что мы встретились. Прощай... или, может, это просто новое 'привет'."
+        },
+        "ending_stardom": {
+            "text": "Звонили из лейбла. Мировой тур, солд-ауты — всё, о чем я мечтала. Но ни в одной моей мечте не было кого-то вроде тебя. Я вернусь. Обещаю. Дождешься?"
+        },
+        "ending_dumped": {
+            "text": "Я старалась. Честно. Но ты сливал катки, грубил и дважды притащил меня в одно и то же место! Я заслуживаю лучшего. Мы расстаемся. Удали мой номер."
+        },
+        "ending_ancient": {
+            "text": "Эти древние фрески... смотри! Там два искателя приключений, которые решили пройти все испытания вместе. Эти руины с самого начала рассказывали нашу историю. Это всегда были мы."
+        },
+        "ending_secret": {
+            "text": "Ты уже понял, да? Я не просто случайная фанатка карт. Мой отец был тем, кто создал Fortiori. Я искала достойного напарника... для разработки Fortiori 2. Сыграешь со мной? В этот раз по-настоящему?"
+        },
+        "ending_chaotic": {
+            "text": "Это была полная катастрофа, и я кайфовала каждую секунду! Кража карт обезьяной, буллинг от зрителей, изгнание из замка... а ты просто стоял рядом и дурачился. Никогда не меняйся."
+        },
+        "hub_node": {
+            "text": "Куда дальше?"
+        },
+        "ancient_revisit": {
+            "text": "Снова руины! Теперь это место кажется родным. Меньше истории, больше 'нашего места'. Готов к еще одному раунду среди камней?"
+        },
+        "royal_revisit": {
+            "text": "Снова в горы. Воздух всё такой же чистый. Посмотрим, на чьей стороне 'Роял' удача в этот раз."
+        },
+        "synth_revisit": {
+            "text": "Опять неон! Этот вайб никогда не надоест. Погнали в ритм!"
+        },
+        "frosty_revisit": {
+            "text": "Назад в холод... Брр! Хорошо, что домик на месте. Карты у камина, раунд 2?"
+        },
+        "flower_revisit": {
+            "text": "Сад... Во второй раз он еще красивее. Осталась бы тут навсегда."
+        },
+        "jungle_revisit": {
+            "text": "Обезьяна вернулась! Кажется, она нас помнит. Бежим или играем? ...Играем!"
+        }
+    },
+    "epilogue": {
+        "ending_forever.0": "Вы с Иори каждый вечер играли в Fortiori бок о бок.",
+        "ending_forever.1": "Она смеялась, когда дебафф сносил тебе все карты, а ты — когда она крашила игру.",
+        "ending_forever.2": "Эти карты стали символом лучших моментов твоей жизни.",
+        "ending_forever.3": "И так, наконец-то, ты нашел свою половинку.",
+        "ending_matrix.0": "Иори растворилась в коде, став просто цифровой копией.",
+        "ending_matrix.1": "Идеальный образ человека. Всего лишь фикция.",
+        "ending_matrix.2": "Ты сохранил её копию, надеясь однажды вернуть её назад...",
+        "ending_matrix.3": "...или просто чтобы было с кем поболтать.",
+        "ending_stardom.0": "Дебютный трек Иори взлетел в топы чартов за неделю.",
+        "ending_stardom.1": "Она посвятила свой альбом 'Исправившемуся Геймеру Долли Максимусу'.",
+        "ending_stardom.2": "На свои гонорары она подарила тебе плашку на 64GB DDR6 5000MHz.",
+        "ending_stardom.3": "И жили они долго и счастливо.",
+        "ending_dumped.0": "Бро",
+        "ending_dumped.1": "Ты стопудово специально вышел на эту концовку.",
+        "ending_dumped.2": "Потому что иначе...",
+        "ending_dumped.3": "XDXDXDXDXDXDXXDXDXDXDXD",
+        "ending_ancient.0": "В древних руинах нашлась тайная комната только для вас двоих.",
+        "ending_ancient.1": "Иори перевела старые фрески — историю о двух героях, выбравших друг друга.",
+        "ending_ancient.2": "Вы обустроили жизнь среди камней, играя в карты при свете факелов.",
+        "ending_ancient.3": "Тот безымянный форт ты переименовал в честь своей любви — Форт Иори.",
+        "ending_pepper_spray.0": "Ты отбился от неадекватки, хотевшей тебя похитить на органы.",
+        "ending_pepper_spray.1": "Расследование вывело копов на подпольный синдикат.",
+        "ending_pepper_spray.2": "Не купившись на девушку, ты спас тысячи жизней.",
+        "ending_pepper_spray.3": "Ты стал лицом курса Мужской Самообороны.",
+        "ending_secret.0": "Иори раскрыла карты: она была не просто фанаткой Fortiori.",
+        "ending_secret.1": "Она — дочь создателя игры.",
+        "ending_secret.2": "Всё это время она искала напарника для разработки Fortiori 2.",
+        "ending_secret.3": "Твой скилл и понимание механик впечатлили ее.",
+        "ending_secret.4": "А заголовки гласили: 'Fortiori 2: Невинное благословение'.",
+        "ending_chaotic.0": "Инцидент с кражей от обезьяны сблизил вас.",
+        "ending_chaotic.1": "Вы сблизились благодаря Fortiori и BRAZILIAN DRUG DEALER 5 (и тому странному длинному названию).",
+        "ending_chaotic.2": "Иори иногда специально грубила официантам, чтобы посмотреть на твою реакцию.",
+        "ending_chaotic.3": "Или может она реально была токсиком.",
+        "ending_chaotic.4": "Но тебе было пофиг. Ведь у тебя была хот-девушка."
+    },
+    "splash": {
+        "from": "от",
+        "love": "с любовью <3"
+    }
+}

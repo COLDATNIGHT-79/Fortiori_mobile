@@ -1,0 +1,538 @@
+import pygame
+import sys
+import os 
+import config
+import options
+import animations
+import menu
+import game
+import wallpaper 
+import random
+import traceback
+import numpy
+
+# Import the new steam-less stats module
+from stats import player_stats
+import threading
+from sound_manager import sound_manager
+from background import SkyBackground
+
+# --- Pre-generated surfaces for performance ---
+crt_lines_surface = None
+curve_surface = None
+
+# --- Graphics Effects Functions ---
+_crt_cache = {}
+_curve_cache = {}
+
+def _q(i, steps=12):
+    return max(0, min(steps, int(round(i * steps))))
+
+def generate_crt_lines(width, height, intensity):
+    """Fast cached CRT scanlines."""
+    if intensity <= 0:
+        return None
+    qi = _q(intensity)
+    key = (width, height, qi)
+    if key in _crt_cache:
+        return _crt_cache[key]
+
+    line_height = 1
+    spacing = 2
+    alpha = int(30 + (qi / 12) * 70)
+
+    surf = pygame.Surface((width, height), pygame.SRCALPHA)
+    strip = pygame.Surface((width, line_height), pygame.SRCALPHA)
+    strip.fill((0, 0, 0, alpha))
+
+    for y in range(0, height, spacing * 2):
+        surf.blit(strip, (0, y))
+
+    _crt_cache[key] = surf
+    return surf
+
+def generate_screen_curve(width, height, intensity):
+    """Generates a screen curve overlay."""
+    if intensity <= 0:
+        return None
+    
+    qi = _q(intensity, steps=20)
+    key = (width, height, qi)
+    if key in _curve_cache:
+        return _curve_cache[key]
+        
+    curve_radius = int(width * 0.15 * (qi / 20))
+    if curve_radius < 1:
+        return None
+
+    overlay = pygame.Surface((width, height), pygame.SRCALPHA)
+    overlay.fill((0, 0, 0, 255))
+    pygame.draw.rect(overlay, (0, 0, 0, 0), (0, 0, width, height), border_radius=curve_radius)
+    _curve_cache[key] = overlay
+    return overlay
+
+# --- End Graphics Effects Functions ---
+
+def resource_path(relative_path):
+    try:
+        base_path = sys._MEIPASS
+    except Exception:
+        base_path = os.path.abspath(".")
+    return os.path.join(base_path, relative_path)
+
+def apply_video_settings_with_scaled(current_screen=None):
+    """Initializes the display with graceful fallbacks."""
+    if current_screen:
+        pygame.display.quit()
+        pygame.display.init()
+
+    width, height = options.game_settings['resolution']
+    is_fullscreen = options.game_settings['fullscreen']
+    
+    flags_to_try = [
+        {'flags': pygame.SCALED, 'name': 'SCALED'},
+        {'flags': pygame.OPENGL | pygame.DOUBLEBUF, 'name': 'OpenGL'},
+        {'flags': 0, 'name': 'Software'}
+    ]
+
+    new_screen = None
+    for mode in flags_to_try:
+        try:
+            final_flags = mode['flags']
+            if is_fullscreen:
+                final_flags |= pygame.FULLSCREEN
+
+            print(f"Attempting to create display with mode: {mode['name']} {'(Fullscreen)' if is_fullscreen else ''}")
+            new_screen = pygame.display.set_mode((width, height), final_flags)
+            print(f"✅ Success! Using {mode['name']} renderer.")
+            break
+        except pygame.error as e:
+            print(f"⚠️ Mode '{mode['name']}' failed. Error: {e}")
+            continue
+
+    if new_screen is None:
+        print("FATAL: Could not initialize display.")
+        sys.exit()
+
+    pygame.display.set_caption("Fortiori")
+    return new_screen
+
+def get_scaled_mouse_pos(screen_pos, screen_rect, virtual_surface_rect):
+    if virtual_surface_rect.width == 0 or virtual_surface_rect.height == 0: 
+        return (0, 0)
+    x_ratio = (screen_pos[0] - virtual_surface_rect.left) / virtual_surface_rect.width
+    y_ratio = (screen_pos[1] - virtual_surface_rect.top) / virtual_surface_rect.height
+    x_ratio = max(0, min(1, x_ratio))
+    y_ratio = max(0, min(1, y_ratio))
+    return (config.VIRTUAL_WIDTH * x_ratio, config.VIRTUAL_HEIGHT * y_ratio)
+
+def main():
+    global crt_lines_surface, curve_surface
+    pygame.init() 
+
+    try:
+        icon_surface = pygame.image.load(resource_path("Assets/game.ico"))
+        pygame.display.set_icon(icon_surface)
+    except pygame.error as e:
+        print(f"Warning: Could not load or set window icon 'game.ico': {e}")
+
+    options.load_settings()
+    # Perform startup checks (e.g., first launch)
+    player_stats.run_startup_checks()
+    
+    sound_manager.init_mixer()
+    sound_manager.load_sounds()
+    game.init_fonts()
+    menu.init_fonts()
+    game.init_ui()
+    menu.init_ui()
+    SCREEN = apply_video_settings_with_scaled()
+    VIRTUAL_SURFACE = pygame.Surface((config.VIRTUAL_WIDTH, config.VIRTUAL_HEIGHT))
+    DARK_BG = (30, 30, 35)
+    clock = pygame.time.Clock()
+    running = True
+    game_state = 'splash'
+    splash_texts = [
+        animations.SplashText([("from ", (255, 255, 255)), ("79GAMES", (222, 49, 99))], menu.LARGE_FONT, 3000),
+        animations.SplashText([("With love <3", (255, 255, 255))], menu.FONT, 3000)
+    ]
+    current_splash_index = 0
+    background_loader = {'background': None, 'thread': None}
+    def load_background_task(loader_dict):
+        loader_dict['background'] = SkyBackground(config.VIRTUAL_WIDTH, config.VIRTUAL_HEIGHT)
+    
+    menu_background = None
+    title_animation = animations.TitleDropAnimation(resource_path("Assets/title.png"), font=menu.EXTRA_LARGE_FONT, text="Fortiori")
+    wallpaper_scene = None
+    
+    crt_lines_surface = generate_crt_lines(config.VIRTUAL_WIDTH, config.VIRTUAL_HEIGHT, options.game_settings['crt_lines_intensity'])
+    curve_surface = generate_screen_curve(config.VIRTUAL_WIDTH, config.VIRTUAL_HEIGHT, options.game_settings['screen_curve_intensity'])
+        
+    while running:
+        dt = clock.tick(60)
+        sound_manager.update()
+        
+        screen_width, screen_height = SCREEN.get_size()
+        scale = min(screen_width / config.VIRTUAL_WIDTH, screen_height / config.VIRTUAL_HEIGHT)
+        scaled_width, scaled_height = int(config.VIRTUAL_WIDTH * scale), int(config.VIRTUAL_HEIGHT * scale)
+        offset_x, offset_y = (screen_width - scaled_width) / 2, (screen_height - scaled_height) / 2
+        virtual_surface_rect = pygame.Rect(offset_x, offset_y, scaled_width, scaled_height)
+        scaled_mouse_pos = get_scaled_mouse_pos(pygame.mouse.get_pos(), SCREEN.get_rect(), virtual_surface_rect)
+        
+        menu_states = [
+            'landing', 'play_options', 'options', 'credits', 'stats_page', 
+            'mode_selection', 'custom_game_setup'
+        ]
+
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT: 
+                if wallpaper_scene:
+                    wallpaper_scene.save_settings()
+                running = False
+                continue
+            
+            if game_state == 'wallpaper':
+                action = None
+                if wallpaper_scene:
+                    action = wallpaper_scene.handle_events(event, scaled_mouse_pos)
+                if action and action.get('action') == 'back_to_menu':
+                    game_state = 'landing'
+                    wallpaper_scene.save_settings()
+                if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
+                    game_state = 'landing'
+                    if wallpaper_scene: wallpaper_scene.save_settings()
+                continue
+
+            if game_state == 'splash':
+                if event.type in [pygame.MOUSEBUTTONDOWN, pygame.KEYDOWN] and current_splash_index < len(splash_texts):
+                    current_splash_index = len(splash_texts)
+                    sound_manager.play_sfx('ui_click')
+                continue
+
+            if game_state == 'landing' and title_animation.progress >= 1.0:
+                if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+                    if title_animation.rect.collidepoint(scaled_mouse_pos):
+                        title_animation.trigger_tap_effect()
+                        sound_manager.play_sfx('ui_click')
+            
+            result = None
+            if game_state in menu_states:
+                result = menu.handle_events(event, scaled_mouse_pos, game_state)
+            elif game_state in ['playing', 'title_anim']:
+                result = game.handle_events(event, scaled_mouse_pos)
+            
+            if result:
+                if 'new_state' in result or result.get('action') in ['exit', 'apply_video', 'toggle_sound', 'continue_game', 'apply_theme', 'open_settings']:
+                    sound_manager.play_sfx('ui_click')
+                
+                if 'new_state' in result:
+                    game_state = result['new_state']
+                    if game_state == 'wallpaper':
+                        print("🎨 Entered wallpaper mode.")
+                        if wallpaper_scene is None:
+                            fonts = {'small': menu.SMALL_FONT, 'regular': menu.FONT, 'large': menu.LARGE_FONT}
+                            wallpaper_scene = wallpaper.WallpaperScene(config.VIRTUAL_WIDTH, config.VIRTUAL_HEIGHT, fonts, resource_path)
+                        sound_manager.play_adaptive_music('main_menu')
+                    elif game_state in menu_states: 
+                        sound_manager.play_adaptive_music('main_menu')
+                
+                if 'game_config' in result:
+                    game.initialize_game(result['game_config'])
+                    if game.sky_background is None:
+                        game.sky_background = SkyBackground(config.VIRTUAL_WIDTH, config.VIRTUAL_HEIGHT)
+                    game.intro_animation.start()
+
+                if 'game_end_data' in result:
+                    game_data = result['game_end_data']
+                    print("🎮 Processing game end data...")
+                    player_stats.update_on_game_end(
+                        final_score=game_data.get('final_score', 0),
+                        won_game=game_data.get('won_game', False),
+                        max_cards_in_run=game_data.get('max_cards_held', 0),
+                        buffs_used_in_run=game_data.get('buffs_used', []),
+                        bosses_defeated_in_run=game_data.get('bosses_defeated', [])
+                    )
+                
+                action = result.get('action')
+                if action == 'apply_video': 
+                    SCREEN = apply_video_settings_with_scaled(SCREEN)
+                elif action == 'resize_fonts':
+                    print("⚙️ Resizing fonts and rebuilding UI...")
+                    menu.init_fonts()
+                    game.init_fonts()
+                    menu.init_ui()
+                    game.init_ui()
+                elif action == 'apply_theme':
+                    if menu_background:
+                        menu_background.change_theme()
+                    if game.sky_background:
+                        game.sky_background.change_theme()
+                    game.init_ui()
+                    menu.init_ui()
+                elif action == 'open_settings':
+                    game_state = 'options'
+                    menu.previous_menu_state = 'playing'
+                elif action == 'toggle_sound': 
+                    options.toggle_sound()
+                    sound_manager.update_music_volume()
+                elif action == 'update_music_volume': 
+                    sound_manager.update_music_volume()
+                elif action == 'update_crt_lines': 
+                    crt_lines_surface = generate_crt_lines(config.VIRTUAL_WIDTH, config.VIRTUAL_HEIGHT, options.game_settings['crt_lines_intensity'])
+                elif action == 'update_screen_curve':
+                    curve_surface = generate_screen_curve(config.VIRTUAL_WIDTH, config.VIRTUAL_HEIGHT, options.game_settings['screen_curve_intensity'])
+                elif action == 'exit': 
+                    if wallpaper_scene: wallpaper_scene.save_settings()
+                    running = False
+                elif action == 'continue_game':
+                    if game.load_game(): 
+                        game_state = 'playing'
+                    else: 
+                        game_state = 'mode_selection'
+                elif action == 'reset_stats':
+                    player_stats.reset_all_stats()
+                    print("📊 All stats have been reset!")
+
+        # Game state updates
+        if game_state == 'splash':
+            if background_loader['thread'] is None:
+                background_loader['thread'] = threading.Thread(target=load_background_task, args=(background_loader,))
+                background_loader['thread'].start()
+            if current_splash_index < len(splash_texts):
+                splash_texts[current_splash_index].update(dt)
+                if splash_texts[current_splash_index].is_finished():
+                    current_splash_index += 1
+            else:
+                if background_loader['thread'].is_alive():
+                    background_loader['thread'].join()
+                if menu_background is None and background_loader['background']:
+                    menu_background = background_loader['background']
+                game_state = 'landing'
+                sound_manager.play_adaptive_music('main_menu')
+        elif game_state in menu_states:
+            if menu_background: menu_background.update_for_menu(dt)
+            if game_state == 'landing': title_animation.update(dt, scaled_mouse_pos)
+        elif game_state in ['playing', 'title_anim']:
+            if game.sky_background is not None:
+                game.update(dt)
+        elif game_state == 'wallpaper':
+            if wallpaper_scene: wallpaper_scene.update(dt)
+        
+        # Drawing
+        VIRTUAL_SURFACE.fill(DARK_BG)
+        
+        if game_state == 'splash':
+            if current_splash_index < len(splash_texts):
+                splash_texts[current_splash_index].draw(VIRTUAL_SURFACE)
+        elif game_state in menu_states:
+            menu.draw(VIRTUAL_SURFACE, dt, game_state, menu_background, title_animation if game_state == 'landing' else None)
+        elif game_state == 'title_anim':
+            game.draw(VIRTUAL_SURFACE, dt, scaled_mouse_pos)
+            if game.intro_animation and not game.intro_animation.is_active: 
+                game_state = 'playing'
+        elif game_state == 'playing':
+            game.draw(VIRTUAL_SURFACE, dt, scaled_mouse_pos)
+        elif game_state == 'wallpaper':
+            if wallpaper_scene: wallpaper_scene.draw(VIRTUAL_SURFACE, dt)
+
+        # Apply visual effects
+        if crt_lines_surface:
+            VIRTUAL_SURFACE.blit(crt_lines_surface, (0, 0))
+        if curve_surface:
+            VIRTUAL_SURFACE.blit(curve_surface, (0,0))
+            
+        # Scale virtual surface to the screen
+        SCREEN.fill(DARK_BG)
+        scaled_surface = pygame.transform.scale(VIRTUAL_SURFACE, (scaled_width, scaled_height))
+        SCREEN.blit(scaled_surface, virtual_surface_rect.topleft)
+        pygame.display.flip()
+        
+    print("🛑 Shutting down game...")
+    print("💾 Saving final player stats...")
+    player_stats.save_stats()
+    options.save_settings()
+    pygame.quit()
+    sys.exit()
+
+if __name__ == '__main__':
+    main()
+
+
+    import json
+import os
+import traceback
+
+# Optional imports for game-specific data; they can be None if not present.
+try:
+    import buffs as bf
+except ImportError:
+    bf = None
+
+try:
+    import bosses as bb
+except ImportError:
+    bb = None
+
+STATS_FILE = 'stats.json'
+
+class PlayerStats:
+    def __init__(self):
+        self.high_score = 0
+        self.games_played = 0
+        self.games_won = 0
+        self.buffs_used = set()
+        self.bosses_defeated = set()
+        self.highest_cards_held = 0
+        self.consecutive_losses = 0
+        self.has_launched_before = False
+        self.tutorial_completed_steps = set()
+        self.load_stats()
+
+    def load_stats(self):
+        """Load player statistics from the JSON file."""
+        if not os.path.exists(STATS_FILE):
+            print("📄 No existing stats file found. Creating new stats.")
+            return
+            
+        try:
+            with open(STATS_FILE, 'r') as f:
+                stats_data = json.load(f)
+                self.high_score = int(stats_data.get('high_score', 0))
+                self.games_played = stats_data.get('games_played', 0)
+                self.games_won = stats_data.get('games_won', 0)
+                self.highest_cards_held = stats_data.get('highest_cards_held', 0)
+                self.consecutive_losses = stats_data.get('consecutive_losses', 0)
+                self.has_launched_before = stats_data.get('has_launched_before', False)
+                self.buffs_used = set(stats_data.get('buffs_used', []))
+                self.bosses_defeated = set(stats_data.get('bosses_defeated', []))
+                self.tutorial_completed_steps = set(stats_data.get('tutorial_completed_steps', []))
+                print(f"📊 Loaded stats: {self.games_played} games played, {self.games_won} won, high score: {self.high_score}")
+        except (json.JSONDecodeError, TypeError, ValueError) as e:
+            print(f"⚠️ Stats file is corrupted or invalid: {e}. Resetting to defaults.")
+
+    def save_stats(self):
+        """Saves the current stats to the JSON file."""
+        try:
+            stats_to_save = {
+                'high_score': str(self.high_score),
+                'games_played': self.games_played,
+                'games_won': self.games_won,
+                'highest_cards_held': self.highest_cards_held,
+                'consecutive_losses': self.consecutive_losses,
+                'has_launched_before': self.has_launched_before,
+                'buffs_used': list(self.buffs_used),
+                'bosses_defeated': list(self.bosses_defeated),
+                'tutorial_completed_steps': list(self.tutorial_completed_steps),
+            }
+            with open(STATS_FILE, 'w') as f:
+                json.dump(stats_to_save, f, indent=4)
+            print("💾 Stats saved successfully.")
+        except IOError as e:
+            print(f"❌ Could not save stats to file: {e}")
+
+    def run_startup_checks(self):
+        """Checks for first-time launch and sets the flag if needed."""
+        if not self.has_launched_before:
+            print("👋 Welcome! First time launch detected.")
+            self.has_launched_before = True
+            self.save_stats()
+        else:
+            print("👋 Welcome back!")
+
+    def get_bosses_defeated_once_display(self):
+        """Get a display string showing bosses defeated progress."""
+        if bb and hasattr(bb, 'BOSS_DATA'):
+            return f"{len(self.bosses_defeated)}/{len(bb.BOSS_DATA)}"
+        return "0/0"
+
+    def get_buffs_used_display(self):
+        """Get a display string showing buffs used progress."""
+        if bf and hasattr(bf, 'BUFF_DATA'):
+            return f"{len(self.buffs_used)}/{len(bf.BUFF_DATA)}"
+        return "0/0"
+
+    def get_win_rate(self):
+        """Calculate and return the win rate as a percentage."""
+        if self.games_played == 0:
+            return 0.0
+        return (self.games_won / self.games_played) * 100
+
+    def get_stats_summary(self):
+        """Get a comprehensive summary of all stats."""
+        return {
+            'games_played': self.games_played,
+            'games_won': self.games_won,
+            'win_rate': self.get_win_rate(),
+            'high_score': self.high_score,
+            'consecutive_losses': self.consecutive_losses,
+            'highest_cards_held': self.highest_cards_held,
+            'buffs_used_count': len(self.buffs_used),
+            'bosses_defeated_count': len(self.bosses_defeated),
+            'tutorial_progress': len(self.tutorial_completed_steps),
+            'has_launched_before': self.has_launched_before
+        }
+
+    def add_completed_tutorial_step(self, step_id):
+        """Adds a single completed tutorial step and saves the stats."""
+        if step_id not in self.tutorial_completed_steps:
+            print(f"🎓 Tutorial step '{step_id}' completed! Saving progress.")
+            self.tutorial_completed_steps.add(step_id)
+            self.save_stats()
+
+    def update_on_game_end(self, final_score, won_game, max_cards_in_run, buffs_used_in_run, bosses_defeated_in_run):
+        """Update all stats when a game ends."""
+        print(f"🎮 Game ended: Score={final_score}, Won={won_game}, Max Cards={max_cards_in_run}")
+        
+        # Update core stats
+        self.games_played += 1
+        if won_game:
+            self.games_won += 1
+            self.consecutive_losses = 0
+            print(f"🏆 Victory! Total wins: {self.games_won}")
+        else:
+            self.consecutive_losses += 1
+            print(f"💀 Loss. Consecutive losses: {self.consecutive_losses}")
+
+        # Update score and cards
+        if final_score > self.high_score:
+            print(f"🎯 New high score! {self.high_score} -> {final_score}")
+            self.high_score = final_score
+            
+        self.highest_cards_held = max(self.highest_cards_held, max_cards_in_run)
+        
+        # Update collections
+        old_buff_count = len(self.buffs_used)
+        old_boss_count = len(self.bosses_defeated)
+        
+        self.buffs_used.update(buffs_used_in_run)
+        self.bosses_defeated.update(set(bosses_defeated_in_run))
+        
+        new_buffs = len(self.buffs_used) - old_buff_count
+        new_bosses = len(self.bosses_defeated) - old_boss_count
+        
+        if new_buffs > 0:
+            print(f"✨ Used {new_buffs} new buff(s) this run!")
+        if new_bosses > 0:
+            print(f"👹 Defeated {new_bosses} new boss(es) this run!")
+        
+        # Save after all updates
+        self.save_stats()
+        
+    def reset_all_stats(self):
+        """Resets all player statistics to their default values."""
+        self.high_score = 0
+        self.games_played = 0
+        self.games_won = 0
+        self.buffs_used = set()
+        self.bosses_defeated = set()
+        self.highest_cards_held = 0
+        self.consecutive_losses = 0
+        # self.has_launched_before should probably persist, but can be reset if needed
+        # self.has_launched_before = False 
+        self.tutorial_completed_steps = set()
+        self.save_stats()
+        print("🔄 All player stats have been reset.")
+
+
+# Create a global instance for the game to use
+player_stats = PlayerStats()

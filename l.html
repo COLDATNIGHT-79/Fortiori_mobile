@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arjun Singh — PlaySuper</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<style>
+:root {
+  --bg: #06060a;
+  --lime: #c8ff00;
+  --white: #f0f0f4;
+  --muted: #3a3a48;
+  --red: #ff2d55;
+  --cyan: #00e5ff;
+  --border: #1a1a28;
+  --mid: #8a8a9a;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: var(--bg); color: var(--white); font-family: 'IBM Plex Mono', monospace; user-select: none; }
+
+/* ── ATMOSPHERE ── */
+#vignette  { position: fixed; inset: 0; z-index: 3; pointer-events: none; background: radial-gradient(ellipse at 50% 50%, transparent 40%, rgba(0,0,0,0.72) 100%); }
+#scanlines { position: fixed; inset: 0; z-index: 4; pointer-events: none; background: repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(0,0,0,0.06) 3px, rgba(0,0,0,0.06) 4px); }
+#grain     { position: fixed; inset: 0; z-index: 5; pointer-events: none; opacity: 0.05; }
+
+/* ── HUD ── */
+#progress { position: fixed; bottom: 0; left: 0; height: 2px; background: var(--lime); z-index: 90; transition: width 0.55s cubic-bezier(.4,0,.2,1); box-shadow: 0 0 8px var(--lime); }
+#counter  { position: fixed; bottom: 18px; right: 24px; font-size: 10px; letter-spacing: 0.2em; color: #44444f; z-index: 90; }
+#hint     { position: fixed; bottom: 18px; left: 24px; font-size: 10px; letter-spacing: 0.15em; color: #44444f; z-index: 90; transition: opacity 1.5s; }
+#slide-label { position: fixed; top: 24px; left: 28px; font-size: 10px; letter-spacing: 0.25em; color: #33333e; z-index: 90; text-transform: uppercase; }
+
+/* ── FORWARD BUTTON ── */
+#fwd-btn {
+  position: fixed; bottom: 52px; right: 24px;
+  z-index: 95; font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
+  background: transparent; border: 1px solid #2a2a3a; color: #707085;
+  padding: 9px 16px; cursor: pointer; transition: border-color 0.3s, color 0.3s, background 0.3s;
+}
+#fwd-btn:hover { border-color: var(--lime); color: var(--lime); background: rgba(200,255,0,0.05); }
+#fwd-btn.hide { opacity: 0; pointer-events: none; }
+
+/* ── SUMMARY BUTTON (last slide only) ── */
+#summary-btn {
+  position: fixed; bottom: 52px; left: 24px;
+  z-index: 95; font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
+  background: var(--lime); color: #000; border: none;
+  padding: 9px 16px; cursor: pointer; opacity: 0; pointer-events: none;
+  transition: opacity 0.4s;
+}
+#summary-btn.show { opacity: 1; pointer-events: all; }
+
+/* ── CUT / TRANSITIONS ── */
+#cut-overlay {
+  position: fixed; inset: 0; z-index: 100; pointer-events: none; overflow: hidden;
+}
+.cut-bar {
+  position: absolute; width: 100%; background: var(--lime);
+  transform: scaleX(0); transform-origin: left;
+}
+
+/* ── MODAL ── */
+#modal {
+  position: fixed; inset: 0; z-index: 200;
+  background: rgba(0,0,0,0.92);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; pointer-events: none; transition: opacity 0.3s;
+}
+#modal.open { opacity: 1; pointer-events: all; }
+#modal-inner {
+  width: min(90vw, 900px); aspect-ratio: 16/9; position: relative;
+  border: 1px solid var(--muted);
+}
+#modal-close {
+  position: absolute; top: -36px; right: 0;
+  background: none; border: none; color: var(--white);
+  font-family: 'IBM Plex Mono', monospace; font-size: 11px;
+  letter-spacing: 0.2em; cursor: pointer; padding: 4px 8px;
+}
+#modal-close:hover { color: var(--lime); }
+#modal iframe { width: 100%; height: 100%; border: none; display: block; }
+
+/* ── SLIDES ── */
+.slide {
+  position: fixed; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  flex-direction: column; padding: 80px;
+  opacity: 0; pointer-events: none;
+  transition: none;
+}
+.slide.in { opacity: 1; pointer-events: all; }
+
+/* ── TYPOGRAPHY ── */
+.display { font-family: 'Bebas Neue', sans-serif; line-height: 0.92; letter-spacing: 0.025em; }
+.lime { color: var(--lime); }
+
+/* ── GLITCH ── */
+.glitch { position: relative; display: inline-block; }
+.glitch::before, .glitch::after {
+  content: attr(data-text); position: absolute; top: 0; left: 0;
+  width: 100%; height: 100%; font-family: inherit; font-size: inherit;
+  line-height: inherit; pointer-events: none;
+}
+.glitch::before { color: var(--red); animation: g1 4s infinite; clip-path: polygon(0 18%, 100% 18%, 100% 38%, 0 38%); }
+.glitch::after  { color: var(--cyan); animation: g2 4s infinite; clip-path: polygon(0 62%, 100% 62%, 100% 80%, 0 80%); }
+@keyframes g1 { 0%,88%,100%{transform:translate(0);opacity:0} 89%{transform:translate(-5px,1px);opacity:1} 91%{transform:translate(5px,-2px);opacity:1} 93%{transform:translate(-3px,1px);opacity:1} 95%{transform:translate(0);opacity:0} }
+@keyframes g2 { 0%,84%,100%{transform:translate(0);opacity:0} 85%{transform:translate(5px,-1px);opacity:1} 87%{transform:translate(-5px,2px);opacity:1} 89%{transform:translate(4px,-1px);opacity:1} 91%{transform:translate(0);opacity:0} }
+
+/* ── SHARED COMPONENTS ── */
+.chapter { font-size: 10px; letter-spacing: 0.3em; color: var(--lime); text-transform: uppercase; margin-bottom: 18px; }
+.rule  { height: 1px; background: var(--muted); margin: 18px 0; }
+.rule.lime { background: var(--lime); width: 36px; }
+
+.tag { display: inline-block; font-size: 9px; letter-spacing: 0.15em; text-transform: uppercase; padding: 5px 11px; border: 1px solid #252535; color: #7070a0; margin: 0 6px 6px 0; }
+.tag.hi { border-color: var(--lime); color: var(--lime); }
+.tag.w  { border-color: rgba(200,255,0,.35); color: var(--lime); }
+
+.btn {
+  display: inline-block; font-size: 10px; letter-spacing: 0.18em;
+  text-transform: uppercase; padding: 10px 20px;
+  background: var(--lime); color: #000;
+  text-decoration: none; font-family: 'IBM Plex Mono', monospace;
+  font-weight: 500; margin-right: 8px; margin-bottom: 8px;
+  transition: opacity 0.2s; cursor: pointer; border: none;
+}
+.btn:hover { opacity: 0.8; }
+.btn.ghost { background: transparent; color: var(--white); border: 1px solid #2a2a3a; }
+.btn.ghost:hover { border-color: #555568; }
+
+.body-p { font-size: 12px; color: #8080a0; line-height: 1.9; max-width: 580px; margin-bottom: 20px; }
+.body-p em { color: var(--white); font-style: normal; }
+
+.exp-block { border-left: 2px solid var(--muted); padding: 14px 0 14px 22px; margin-bottom: 14px; }
+.exp-block.accent { border-left-color: var(--lime); }
+.exp-num  { font-size: 10px; letter-spacing: 0.2em; color: var(--lime); margin-bottom: 5px; }
+.exp-co   { font-family: 'Bebas Neue', sans-serif; font-size: clamp(20px, 2.8vw, 30px); letter-spacing: 0.04em; margin-bottom: 3px; color: var(--white); }
+.exp-role { font-size: 11px; color: #7070a0; line-height: 1.7; }
+
+.cert-row { display: flex; align-items: center; gap: 14px; padding: 10px 0; border-bottom: 1px solid #1a1a28; }
+.cert-row:last-child { border-bottom: none; }
+.cert-dot  { width: 5px; height: 5px; background: var(--lime); flex-shrink: 0; }
+.cert-name { font-size: 12px; color: var(--white); flex: 1; }
+.cert-date { font-size: 10px; color: #50506a; letter-spacing: 0.1em; }
+
+/* ── TRANSITION: WIPE ── */
+@keyframes wipeIn   { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0% 0 0); } }
+@keyframes dropIn   { from { transform: translateY(-100vh); } to { transform: translateY(0); } }
+@keyframes riseIn   { from { transform: translateY(100vh); } to { transform: translateY(0); } }
+@keyframes pushLeft { from { transform: translateX(100vw); } to { transform: translateX(0); } }
+@keyframes zoomIn   { from { transform: scale(0.3); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes rotateIn { from { transform: rotateY(90deg) translateX(20vw); opacity: 0; } to { transform: rotateY(0deg) translateX(0); opacity: 1; } }
+@keyframes fadeScaleIn { from { transform: scale(1.15); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+/* ── FU STAGGER ── */
+.fu { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fu.go { opacity: 1; transform: translateY(0); }
+.fu.go.d1 { transition-delay: 0.1s; } .fu.go.d2 { transition-delay: 0.22s; }
+.fu.go.d3 { transition-delay: 0.34s; } .fu.go.d4 { transition-delay: 0.46s; }
+.fu.go.d5 { transition-delay: 0.58s; } .fu.go.d6 { transition-delay: 0.70s; }
+.fu.go.d7 { transition-delay: 0.82s; }
+
+/* ── SLIDE-SPECIFIC ANIMATIONS ── */
+/* s1: typewriter */
+#s1 { background: #000; }
+.load { font-size: 13px; letter-spacing: 0.3em; color: #555565; overflow: hidden; white-space: nowrap; width: 0; border-right: 2px solid #555565; }
+#s1.in .load { animation: ttype 1.8s steps(40) 0.3s forwards, tblink 0.6s step-end infinite 2.1s; }
+.sub-load { font-size: 10px; letter-spacing: 0.2em; color: #2a2a3a; margin-top: 12px; opacity: 0; }
+#s1.in .sub-load { animation: fadeIn 0.6s 2.3s forwards; }
+@keyframes ttype  { to { width: 100%; } }
+@keyframes tblink { 50% { border-color: transparent; } }
+@keyframes fadeIn { to { opacity: 1; } }
+
+/* s2: zoom identity */
+#s2 { text-align: center; perspective: 800px; }
+#s2 .badge { font-size: 10px; letter-spacing: 0.3em; color: var(--lime); margin-bottom: 20px; text-transform: uppercase; }
+#s2 .iam  { color: #282838; }
+#s2 .name { color: var(--white); }
+#s2.in .slide-inner { animation: fadeScaleIn 0.7s cubic-bezier(0.16,1,0.3,1) forwards; }
+
+/* s3: wipe left */
+#s3 { align-items: flex-start; padding-left: clamp(40px, 12vw, 140px); }
+#s3.in .slide-inner { animation: wipeIn 0.6s cubic-bezier(.4,0,.2,1) forwards; }
+
+/* s4: rise from bottom */
+#s4 { align-items: flex-start; padding-left: clamp(40px, 12vw, 140px); }
+#s4.in .slide-inner { animation: riseIn 0.55s cubic-bezier(.22,1,.36,1) forwards; }
+
+/* s5: push from right */
+#s5 { align-items: flex-start; padding-left: clamp(40px, 12vw, 140px); }
+#s5.in .slide-inner { animation: pushLeft 0.55s cubic-bezier(.22,1,.36,1) forwards; }
+
+/* s6: rotate */
+#s6 { align-items: flex-start; padding-left: clamp(40px, 12vw, 140px); perspective: 800px; }
+#s6.in .slide-inner { animation: rotateIn 0.6s cubic-bezier(.22,1,.36,1) forwards; }
+
+/* s7: zoom */
+#s7 { text-align: center; }
+#s7.in .slide-inner { animation: zoomIn 0.65s cubic-bezier(.16,1,.3,1) forwards; }
+
+/* s8: drop */
+#s8 { text-align: center; }
+#s8.in .slide-inner { animation: dropIn 0.5s cubic-bezier(.22,1,.36,1) forwards; }
+
+/* s9: push left */
+#s9 { align-items: flex-start; padding-left: clamp(40px, 12vw, 140px); }
+#s9.in .slide-inner { animation: pushLeft 0.5s cubic-bezier(.22,1,.36,1) forwards; }
+
+/* s10: rise */
+#s10 { text-align: center; }
+#s10.in .slide-inner { animation: riseIn 0.55s cubic-bezier(.22,1,.36,1) forwards; }
+
+/* s11: wipe */
+#s11 { align-items: flex-start; padding-left: clamp(40px, 12vw, 140px); }
+#s11.in .slide-inner { animation: wipeIn 0.6s cubic-bezier(.4,0,.2,1) forwards; }
+
+.slide-inner { display: flex; flex-direction: column; width: 100%; height: 100%; align-items: inherit; justify-content: center; }
+
+/* s5 — project embed */
+.project-row { display: flex; gap: 32px; align-items: flex-start; flex-wrap: wrap; margin-bottom: 18px; }
+.project-info { flex: 1; min-width: 260px; }
+.project-visual { flex: 0 0 300px; }
+.steam-cover {
+  display: block; width: 300px; height: auto;
+  border: 1px solid #1e1e2c; position: relative;
+  transition: transform 0.3s; text-decoration: none;
+}
+.steam-cover:hover { transform: scale(1.03); }
+.steam-cover img { width: 100%; height: auto; display: block; }
+.steam-cover .cover-label {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  background: rgba(0,0,0,0.7); font-size: 9px; letter-spacing: 0.2em;
+  padding: 6px 10px; color: #7070a0; text-align: center;
+}
+
+/* s6 — game jam cover */
+.jam-cover {
+  display: block; width: 100%; max-width: 340px; position: relative;
+  border: 1px solid #252535; text-decoration: none; transition: transform 0.3s;
+}
+.jam-cover:hover { transform: scale(1.03); }
+.jam-cover-inner {
+  width: 100%; aspect-ratio: 16/9;
+  background: linear-gradient(135deg, #1a0808 0%, #2d0e0e 50%, #110505 100%);
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 8px;
+  padding: 20px;
+}
+.jam-cover-title { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 0.08em; color: #cc3333; text-align: center; line-height: 1.1; }
+.jam-cover-sub { font-size: 9px; letter-spacing: 0.2em; color: #555; text-transform: uppercase; }
+.jam-cover .cover-label { font-size: 9px; letter-spacing: 0.15em; color: #7070a0; padding: 6px 10px; background: rgba(0,0,0,0.6); text-align: center; }
+
+/* ── DA ART ── */
+.art-preview {
+  display: block; width: 120px; height: 120px; overflow: hidden;
+  border: 1px solid #1e1e2c; text-decoration: none; transition: transform 0.3s;
+  flex-shrink: 0;
+}
+.art-preview:hover { transform: scale(1.05); border-color: var(--lime); }
+.art-preview img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* ── SUMMARY OVERLAY ── */
+#summary {
+  position: fixed; inset: 0; z-index: 150;
+  background: #000; display: flex; align-items: center; justify-content: center;
+  opacity: 0; pointer-events: none; transition: opacity 0.4s;
+  overflow-y: auto;
+}
+#summary.open { opacity: 1; pointer-events: all; }
+.summary-inner {
+  max-width: 700px; width: 90%; padding: 60px 0;
+  display: flex; flex-direction: column; gap: 32px;
+}
+.summary-close {
+  position: fixed; top: 24px; right: 28px;
+  background: none; border: none; color: #505060; cursor: pointer;
+  font-family: 'IBM Plex Mono', monospace; font-size: 10px;
+  letter-spacing: 0.2em; text-transform: uppercase;
+}
+.summary-close:hover { color: var(--lime); }
+.sum-heading { font-family: 'Bebas Neue', sans-serif; font-size: 44px; color: var(--white); margin-bottom: 4px; }
+.sum-sub { font-size: 11px; color: #606075; letter-spacing: 0.15em; }
+.sum-block { border-top: 1px solid #1a1a28; padding-top: 20px; }
+.sum-label { font-size: 9px; letter-spacing: 0.3em; color: var(--lime); margin-bottom: 10px; text-transform: uppercase; }
+.sum-row { display: flex; justify-content: space-between; align-items: baseline; padding: 6px 0; border-bottom: 1px solid #0d0d18; }
+.sum-key { font-size: 11px; color: #8080a0; }
+.sum-val { font-size: 11px; color: var(--white); text-align: right; }
+.sum-val a { color: var(--lime); text-decoration: none; }
+.sum-val a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<div id="vignette"></div>
+<div id="scanlines"></div>
+<canvas id="grain"></canvas>
+<div id="cut-overlay"></div>
+
+<div id="progress" style="width:0%"></div>
+<div id="counter">01 / 11</div>
+<div id="hint">CLICK · SPACE · →</div>
+<div id="slide-label">PLAYSUPER · APPLICATION</div>
+
+<button id="fwd-btn">LET'S GO →</button>
+<button id="summary-btn" onclick="openSummary()">↗ FULL SUMMARY</button>
+
+<!-- ═══ MODAL ═══ -->
+<div id="modal">
+  <div id="modal-inner">
+    <button id="modal-close" onclick="closeModal()">✕ CLOSE</button>
+    <iframe id="modal-frame" src="" allowfullscreen></iframe>
+  </div>
+</div>
+
+<!-- ═══ SUMMARY ═══ -->
+<div id="summary">
+  <button class="summary-close" onclick="closeSummary()">✕ CLOSE SUMMARY</button>
+  <div class="summary-inner">
+    <div>
+      <div class="sum-heading">ARJUN SINGH</div>
+      <div class="sum-sub">PLAYSUPER APPLICATION SUMMARY · 2025</div>
+    </div>
+
+    <div class="sum-block">
+      <div class="sum-label">Identity</div>
+      <div class="sum-row"><span class="sum-key">Name</span><span class="sum-val">Arjun Singh</span></div>
+      <div class="sum-row"><span class="sum-key">Email</span><span class="sum-val"><a href="mailto:ajnimator@gmail.com">ajnimator@gmail.com</a></span></div>
+      <div class="sum-row"><span class="sum-key">Portfolio</span><span class="sum-val"><a href="https://thingscolddid.baby/" target="_blank">thingscolddid.baby</a></span></div>
+      <div class="sum-row"><span class="sum-key">Availability</span><span class="sum-val">From Monday</span></div>
+    </div>
+
+    <div class="sum-block">
+      <div class="sum-label">Projects Shipped</div>
+      <div class="sum-row"><span class="sum-key">Fortiori</span><span class="sum-val"><a href="https://store.steampowered.com/app/3926150/Fortiori/" target="_blank">Steam ↗</a></span></div>
+      <div class="sum-row"><span class="sum-key">Engine</span><span class="sum-val">Custom (hand-built)</span></div>
+      <div class="sum-row"><span class="sum-key">Bombay Guns Exchange</span><span class="sum-val"><a href="https://79gamescoldatnight.itch.io/bombay-guns-exchange" target="_blank">Itch.io ↗</a> · 1st Place</span></div>
+      <div class="sum-row"><span class="sum-key">Game Jam</span><span class="sum-val">Krafton × IIT Delhi · 8 Hours</span></div>
+      <div class="sum-row"><span class="sum-key">Art</span><span class="sum-val"><a href="https://www.deviantart.com/ajxcool79/art/You-know-who-I-am-1298028969" target="_blank">DeviantArt ↗</a></span></div>
+    </div>
+
+    <div class="sum-block">
+      <div class="sum-label">Experience</div>
+      <div class="sum-row"><span class="sum-key">Flying Ant Game Studios</span><span class="sum-val">8 months · Mobile Games</span></div>
+      <div class="sum-row"><span class="sum-key">Addverb</span><span class="sum-val">3 months · UX Tools</span></div>
+      <div class="sum-row"><span class="sum-key">B.Tech · NIET</span><span class="sum-val">Graduating 2027</span></div>
+    </div>
+
+    <div class="sum-block">
+      <div class="sum-label">Certifications (freeCodeCamp)</div>
+      <div class="sum-row"><span class="sum-key">Data Analysis with Python</span><span class="sum-val">Jun 2024</span></div>
+      <div class="sum-row"><span class="sum-key">Machine Learning with Python</span><span class="sum-val">Apr 2024</span></div>
+      <div class="sum-row"><span class="sum-key">College Algebra with Python</span><span class="sum-val">Apr 2024</span></div>
+    </div>
+
+    <div class="sum-block" style="border-top-color:#c8ff0030;">
+      <div style="font-family:'Bebas Neue',sans-serif; font-size:28px; color:var(--lime); margin-top: 10px;">READY TO START MONDAY.</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══════════ SLIDE 1: COLD OPEN ═══════════ -->
+<div class="slide" id="s1">
+  <div class="slide-inner" style="align-items:center; justify-content:center;">
+    <div class="load">LOADING PROFILE://ARJUN.SINGH_</div>
+    <div class="sub-load">SIGNAL ACQUIRED. INITIALISING.</div>
+  </div>
+</div>
+
+<!-- ═══════════ SLIDE 2: IDENTITY ═══════════ -->
+<div class="slide" id="s2">
+  <div class="slide-inner" style="align-items:center; justify-content:center; text-align:center;">
+    <div class="badge fu">PLAYSUPER · APPLICATION · 2025</div>
+    <div class="display iam fu d1" style="font-size:clamp(40px,7vw,72px);">I AM</div>
+    <div class="display name glitch fu d2" data-text="ARJUN SINGH" style="font-size:clamp(72px,13vw,148px);">ARJUN SINGH</div>
+  </div>
+</div>
+
+<!-- ═══════════ SLIDE 3: PHILOSOPHY ═══════════ -->
+<div class="slide" id="s3">
+  <div class="slide-inner">
+    <div class="chapter fu">— ON IDEAS</div>
+    <div class="display fu d1" style="font-size:clamp(34px,6vw,70px); color:#1e1e2e;">WHEN I THINK OF AN IDEA</div>
+    <div class="display fu d2" style="font-size:clamp(34px,6vw,70px);">I DON'T DRAW IT</div>
+    <div class="display fu d3" style="font-size:clamp(34px,6vw,70px); text-decoration:line-through; color:#1c1c2c;">ON PAPER.</div>
+    <div class="rule lime fu d4"></div>
+    <div class="display fu d5" style="font-size:clamp(40px,7vw,80px); color:var(--lime);">I STRAIGHT UP<br>BUILD IT.</div>
+    <p class="fu d6" style="font-size:11px; color:#505068; margin-top:14px; letter-spacing:0.1em;">— AND I ENJOY IT IN ITS VERY ROUGH STATE.</p>
+  </div>
+</div>
+
+<!-- ═══════════ SLIDE 4: AI STANCE ═══════════ -->
+<div class="slide" id="s4">
+  <div class="slide-inner">
+    <div class="chapter fu">— ON AI</div>
+    <div class="display fu d1" style="font-size:clamp(26px,4.2vw,50px); color:#252535; line-height:1.05;">I WAS BUILDING</div>
+    <div class="display fu d2" style="font-size:clamp(26px,4.2vw,50px); color:#252535; line-height:1.05; margin-bottom:8px;">BEFORE AI WAS A THING.</div>
+    <div class="rule fu d3" style="width:48px; background:#222232; margin: 12px 0;"></div>
+    <div class="display fu d4" style="font-size:clamp(26px,4.2vw,50px); color:#252535; line-height:1.05;">I'LL CONTINUE</div>
+    <div class="display fu d5" style="font-size:clamp(26px,4.2vw,50px); color:#252535; line-height:1.05; margin-bottom:12px;">IF ALL GOVTS BAN IT.</div>
+    <div class="display fu d6" style="font-size:clamp(30px,5.2vw,62px); color:var(--white); line-height:1.1;">BUT FOR AS LONG AS IT EXISTS —</div>
+    <div class="display fu d7" style="font-size:clamp(30px,5.2vw,62px); color:var(--lime);">IT IS MY ASSISTANT.</div>
+  </div>
+</div>
+
+<!-- ═══════════ SLIDE 5: FORTIORI ═══════════ -->
+<div class="slide" id="s5">
+  <div class="slide-inner">
+    <div class="chapter fu">— CHAPTER 01 / STEAM</div>
+    <div class="project-row">
+      <div class="project-info">
+        <div class="display fu d1" style="font-size:clamp(54px,9vw,110px);">FORTIORI</div>
+        <div style="display:flex; flex-wrap:wrap; gap:0; margin-bottom:16px;" class="fu d2">
+          <span class="tag hi">Steam · Shipped</span>
+          <span class="tag">Solo Dev</span>
+          <span class="tag">Custom Engine</span>
+        </div>
+        <p class="body-p fu d3">A full game. Built solo. Not on Unity, not on Unreal — on a <em>custom engine I made</em>. AI-generated code, torn apart and rebuilt by me. It's on Steam right now.</p>
+        <div class="fu d4">
+          <a href="https://store.steampowered.com/app/3926150/Fortiori/" class="btn" target="_blank">STEAM PAGE ↗</a>
+          <button class="btn ghost" onclick="openModal('https://www.youtube.com/embed/nRIovRDnXkU?autoplay=1')">▶ GAMEPLAY TRAILER</button>
+          <button class="btn ghost" onclick="openModal('https://www.youtube.com/embed/taPJGqBfNwc?autoplay=1')">▶ DEV VLOG</button>
+        </div>
+      </div>
+      <div class="project-visual fu d3" style="transition-delay:0.28s;">
+        <a href="https://store.steampowered.com/app/3926150/Fortiori/" target="_blank" class="steam-cover">
+          <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3926150/header.jpg"
+               alt="Fortiori on Steam"
+               onerror="this.parentElement.style.background='#101018'; this.style.display='none'; this.parentElement.querySelector('.cover-label').textContent='FORTIORI — VIEW ON STEAM →';">
+          <div class="cover-label">FORTIORI ON STEAM →</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ SLIDE 6: BOMBAY GUNS EXCHANGE ═══════════ -->
+<div class="slide" id="s6">
+  <div class="slide-inner">
+    <div class="chapter fu">— CHAPTER 02 / GAME JAM</div>
+    <div class="project-row">
+      <div class="project-info">
+        <div class="display fu d1" style="font-size:clamp(44px,8vw,100px); line-height:0.92; margin-bottom:16px;">BOMBAY GUNS<br>EXCHANGE</div>
+        <div style="display:flex; flex-wrap:wrap; margin-bottom:16px;" class="fu d2">
+          <span class="tag w">🏆 &nbsp;1ST PLACE</span>
+          <span class="tag">Krafton × IIT Delhi</span>
+          <span class="tag">8 Hours</span>
+        </div>
+        <p class="body-p fu d3">Made in 8 hours at the Krafton Game Jam at IIT Delhi. Built fast, turbocharged by AI. Shockingly — it won first place.</p>
+        <div class="fu d4">
+          <a href="https://79gamescoldatnight.itch.io/bombay-guns-exchange" class="btn" target="_blank">PLAY ON ITCH.IO ↗</a>
+        </div>
+      </div>
+      <div class="project-visual fu d3" style="transition-delay:0.28s;">
+        <a href="https://79gamescoldatnight.itch.io/bombay-guns-exchange" target="_blank" class="jam-cover">
+          <div class="jam-cover-inner">
+            <div class="jam-cover-title">BOMBAY GUNS<br>EXCHANGE</div>
+            <div class="jam-cover-sub">🏆 1st Place · Krafton × IIT Delhi</div>
+            <div style="margin-top:8px; font-size:9px; letter-spacing:0.15em; color:#333348;">BUILT IN 8 HOURS</div>
+          </div>
+          <div class="cover-label">PLAY ON ITCH.IO →</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ SLIDE 7: UNIVERSE ═══════════ -->
+<div class="slide" id="s7">
+  <div class="slide-inner" style="align-items:center; text-align:center;">
+    <div class="display fu" style="font-size:clamp(32px,5.5vw,62px); color:#1e1e28; margin-bottom:8px;">I HAVE</div>
+    <div class="display fu d1" style="font-size:clamp(42px,8vw,90px); line-height:1; margin-bottom:8px;">
+      A LOO<span style="color:#1e1e28;">OOOOOO</span>OT MORE STUFF.
+    </div>
+    <div class="display fu d2" style="font-size:clamp(38px,7vw,80px); color:var(--lime); margin-bottom:16px;">SO I BUILT A WEBSITE.</div>
+    <p class="fu d3" style="font-size:11px; color:#505068; margin-bottom:24px; letter-spacing:0.1em;">because of course i did.</p>
+    <a href="https://thingscolddid.baby/" class="btn fu d4" target="_blank">THINGSCOLDDID.BABY →</a>
+  </div>
+</div>
+
+<!-- ═══════════ SLIDE 8: ANYWAYS ═══════════ -->
+<div class="slide" id="s8">
+  <div class="slide-inner" style="align-items:center; text-align:center;">
+    <div class="display fu" style="font-size:clamp(72px,14vw,148px); color:var(--white);">anyways.</div>
+    <p class="fu d1" style="font-size:12px; color:#505068; margin-top:18px; letter-spacing:0.15em;">let's speak business.</p>
+  </div>
+</div>
+
+<!-- ═══════════ SLIDE 9: EXPERIENCE ═══════════ -->
+<div class="slide" id="s9">
+  <div class="slide-inner" style="align-items:flex-start; padding-left:clamp(40px,12vw,140px);">
+    <div class="chapter fu">— BUSINESS / EXPERIENCE</div>
+    <div style="width:100%; max-width:640px; margin-top:8px;">
+      <div class="exp-block accent fu d1">
+        <div class="exp-num">08 MONTHS</div>
+        <div class="exp-co">FLYING ANT GAME STUDIOS</div>
+        <div class="exp-role">Mobile Games · Unity · Full production pipeline<br>From concept to live deployment.</div>
+      </div>
+      <div class="exp-block fu d2">
+        <div class="exp-num">03 MONTHS</div>
+        <div class="exp-co">ADDVERB</div>
+        <div class="exp-role">UX tooling for internal teams and clients.<br>They'd never seen tools that easy to learn — detail unmatched.</div>
+      </div>
+      <div class="exp-block fu d3">
+        <div class="exp-num" style="color:#505068;">ONGOING</div>
+        <div class="exp-co" style="color:#606078;">B.TECH · NIET, GREATER NOIDA</div>
+        <div class="exp-role">Graduating 2027. Mostly learning by building.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ SLIDE 10: CERTS + ART ═══════════ -->
+<div class="slide" id="s10">
+  <div class="slide-inner" style="align-items:flex-start; padding-left:clamp(40px,12vw,140px);">
+    <div class="chapter fu">— SELF-TAUGHT / EXTRAS</div>
+    <div class="display fu d1" style="font-size:clamp(16px,2vw,22px); color:#252535; letter-spacing:0.06em; margin-bottom:18px;">CERTIFICATIONS · FREECODECAMP</div>
+    <div style="width:100%; max-width:560px;" class="fu d2">
+      <div class="cert-row">
+        <div class="cert-dot"></div>
+        <span class="cert-name">Data Analysis with Python</span>
+        <span class="cert-date">Jun 2024</span>
+      </div>
+      <div class="cert-row">
+        <div class="cert-dot"></div>
+        <span class="cert-name">Machine Learning with Python</span>
+        <span class="cert-date">Apr 2024</span>
+      </div>
+      <div class="cert-row">
+        <div class="cert-dot"></div>
+        <span class="cert-name">College Algebra with Python</span>
+        <span class="cert-date">Apr 2024</span>
+      </div>
+    </div>
+    <div class="rule fu d3" style="width:100%; max-width:560px; background:#1a1a28; margin-top:22px;"></div>
+    <div class="fu d4" style="margin-top:16px; display:flex; align-items:center; gap:16px; max-width:560px; flex-wrap:wrap;">
+      <a href="https://www.deviantart.com/ajxcool79/art/You-know-who-I-am-1298028969" target="_blank" class="art-preview" title="See Arjun's Art on DeviantArt">
+        <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/7a12f65d-8b8c-4a64-bfe1-1949fa0f7b05/dj3mbzh-0a4ae437-8b32-4a86-9c36-92e86640b8d2.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzdhMTJmNjVkLThiOGMtNGE2NC1iZmUxLTE5NDlmYTBmN2IwNVwvZGozbenh6aC0wYTRhZTQzNy04YjMyLTRhODYtOWMzNi05MmU4NjY0MGI4ZDIuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.xxx"
+             alt="Arjun's Art"
+             onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22><rect fill=%22%230d0d18%22 width=%22120%22 height=%22120%22/><text x=%2260%22 y=%2268%22 text-anchor=%22middle%22 fill=%22%23333345%22 font-size=%2211%22 font-family=%22monospace%22>ART</text></svg>'">
+      </a>
+      <div>
+        <p style="font-size:12px; color:#7070a0; line-height:1.8;">also — i can draw a little bit.</p>
+        <a href="https://www.deviantart.com/ajxcool79/art/You-know-who-I-am-1298028969" target="_blank" style="color:var(--lime); text-decoration:none; font-size:10px; letter-spacing:0.1em;">SEE FOR YOURSELF → DEVIANTART</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ SLIDE 11: CLOSER ═══════════ -->
+<div class="slide" id="s11">
+  <div class="slide-inner" style="align-items:center; text-align:center;">
+    <div class="display fu" style="font-size:clamp(13px,1.6vw,17px); color:#1e1e2c; letter-spacing:0.2em; margin-bottom:14px;">IF YOU'RE STILL READING —</div>
+    <div class="display fu d1" style="font-size:clamp(58px,10.5vw,122px); line-height:0.92; color:var(--white);">
+      I'M READY<br>
+      <span style="color:var(--lime);">TO START</span><br>
+      MONDAY.
+    </div>
+    <div class="rule lime fu d2" style="margin:28px auto;"></div>
+    <div class="fu d3" style="font-size:12px; color:#606078;">
+      see ya.
+      &nbsp;·&nbsp;
+      <a href="https://thingscolddid.baby/" target="_blank" style="color:var(--lime); text-decoration:none;">thingscolddid.baby</a>
+      &nbsp;·&nbsp;
+      <a href="mailto:ajnimator@gmail.com" style="color:#7070a0; text-decoration:none;">ajnimator@gmail.com</a>
+    </div>
+  </div>
+</div>
+
+
+<script>
+/* ─── GRAIN ─── */
+(function(){
+  const c = document.getElementById('grain');
+  const ctx = c.getContext('2d');
+  function resize(){ c.width = innerWidth; c.height = innerHeight; }
+  resize(); window.addEventListener('resize', resize);
+  function tick(){
+    const w = c.width, h = c.height;
+    const img = ctx.createImageData(w, h);
+    const d = img.data;
+    for(let i=0;i<d.length;i+=4){ const v=Math.random()*255|0; d[i]=d[i+1]=d[i+2]=v; d[i+3]=30; }
+    ctx.putImageData(img,0,0);
+    requestAnimationFrame(tick);
+  }
+  tick();
+})();
+
+/* ─── TRANSITIONS CONFIG ─── */
+// Each entry: { type, color }
+// Types: 'bars-h', 'bars-v', 'diagonal', 'flash', 'wipe-full', 'iris'
+const TRANSITIONS = [
+  { type: 'bars-v',    color: '#c8ff00' },  // 1→2
+  { type: 'wipe-full', color: '#c8ff00' },  // 2→3
+  { type: 'bars-h',    color: '#00e5ff' },  // 3→4
+  { type: 'diagonal',  color: '#c8ff00' },  // 4→5
+  { type: 'flash',     color: '#ff2d55' },  // 5→6
+  { type: 'bars-v',    color: '#c8ff00' },  // 6→7
+  { type: 'wipe-full', color: '#ffffff' },  // 7→8
+  { type: 'diagonal',  color: '#c8ff00' },  // 8→9
+  { type: 'bars-h',    color: '#00e5ff' },  // 9→10
+  { type: 'iris',      color: '#c8ff00' },  // 10→11
+];
+
+const fwdLabels = [
+  "LET'S GO →",
+  "KEEP READING →",
+  "THERE'S MORE →",
+  "NEXT CHAPTER →",
+  "I'M LISTENING →",
+  "AND? →",
+  "SERIOUSLY THOUGH →",
+  "SHOW ME MORE →",
+  "ONE MORE →",
+  "ALMOST THERE →",
+  "FINAL SLIDE →"
+];
+
+const TOTAL = 11;
+let cur = 0, busy = false;
+
+const progEl  = document.getElementById('progress');
+const cntEl   = document.getElementById('counter');
+const hintEl  = document.getElementById('hint');
+const labelEl = document.getElementById('slide-label');
+const fwdBtn  = document.getElementById('fwd-btn');
+const sumBtn  = document.getElementById('summary-btn');
+const cutEl   = document.getElementById('cut-overlay');
+
+const slideLabels = [
+  'COLD OPEN','IDENTITY','PHILOSOPHY','ON AI',
+  'CHAPTER 01','CHAPTER 02','AND MORE','ANYWAYS',
+  'EXPERIENCE','EDUCATION','CLOSER'
+];
+
+function pad(n){ return String(n).padStart(2,'0'); }
+
+/* ─── TRANSITIONS ─── */
+function runTransition(idx, cb){
+  const cfg = TRANSITIONS[Math.min(idx, TRANSITIONS.length-1)] || { type:'flash', color:'#c8ff00' };
+  cutEl.innerHTML = '';
+
+  if(cfg.type === 'bars-v'){
+    const N = 5;
+    for(let i=0;i<N;i++){
+      const b = document.createElement('div');
+      b.style.cssText = `position:absolute;top:0;bottom:0;left:${i/N*100}%;width:${100/N}%;background:${cfg.color};transform:scaleY(0);transform-origin:${i%2===0?'top':'bottom'};`;
+      cutEl.appendChild(b);
+      gsap.to(b, { scaleY:1, duration:0.22, delay:i*0.04, ease:'power2.in',
+        onComplete: i===N-1 ? ()=> { cb(); gsap.to(cutEl.children, { scaleY:0, duration:0.22, stagger:0.04, ease:'power2.out', delay:0.05 }); } : null
+      });
+    }
+  } else if(cfg.type === 'bars-h'){
+    const N = 4;
+    for(let i=0;i<N;i++){
+      const b = document.createElement('div');
+      b.style.cssText = `position:absolute;left:0;right:0;top:${i/N*100}%;height:${100/N}%;background:${cfg.color};transform:scaleX(0);transform-origin:${i%2===0?'left':'right'};`;
+      cutEl.appendChild(b);
+      gsap.to(b, { scaleX:1, duration:0.22, delay:i*0.05, ease:'power2.in',
+        onComplete: i===N-1 ? ()=> { cb(); gsap.to(cutEl.children, { scaleX:0, duration:0.22, stagger:0.04, ease:'power2.out', delay:0.05 }); } : null
+      });
+    }
+  } else if(cfg.type === 'diagonal'){
+    const b = document.createElement('div');
+    b.style.cssText = `position:absolute;inset:-50%;background:${cfg.color};transform:skewX(-12deg) scaleX(0);transform-origin:left;`;
+    cutEl.appendChild(b);
+    gsap.to(b, { scaleX:1, duration:0.28, ease:'power3.in', onComplete: ()=>{
+      cb();
+      gsap.to(b, { scaleX:0, transformOrigin:'right', duration:0.28, ease:'power3.out', delay:0.05 });
+    }});
+  } else if(cfg.type === 'flash'){
+    const b = document.createElement('div');
+    b.style.cssText = `position:absolute;inset:0;background:${cfg.color};opacity:0;`;
+    cutEl.appendChild(b);
+    gsap.to(b, { opacity:1, duration:0.1, onComplete: ()=>{ cb(); gsap.to(b, { opacity:0, duration:0.2, delay:0.05 }); }});
+  } else if(cfg.type === 'wipe-full'){
+    const b = document.createElement('div');
+    b.style.cssText = `position:absolute;inset:0;background:${cfg.color};transform:scaleX(0);transform-origin:left;`;
+    cutEl.appendChild(b);
+    gsap.to(b, { scaleX:1, duration:0.3, ease:'power3.in', onComplete: ()=>{
+      cb();
+      gsap.to(b, { scaleX:0, transformOrigin:'right', duration:0.3, ease:'power3.out', delay:0.04 });
+    }});
+  } else if(cfg.type === 'iris'){
+    const b = document.createElement('div');
+    b.style.cssText = `position:absolute;inset:0;background:${cfg.color};clip-path:circle(0% at 50% 50%);`;
+    cutEl.appendChild(b);
+    gsap.to(b, { clipPath:'circle(150% at 50% 50%)', duration:0.35, ease:'power2.in', onComplete: ()=>{
+      cb();
+      gsap.to(b, { clipPath:'circle(0% at 50% 50%)', duration:0.35, ease:'power2.out', delay:0.05 });
+    }});
+  }
+}
+
+/* ─── ACTIVATE ─── */
+function activate(n){
+  const el = document.getElementById('s'+n);
+  el.classList.add('in');
+  requestAnimationFrame(()=> requestAnimationFrame(()=>{
+    el.querySelectorAll('.fu').forEach(x => x.classList.add('go'));
+  }));
+  progEl.style.width = (n/TOTAL*100)+'%';
+  cntEl.textContent  = pad(n)+' / '+pad(TOTAL);
+  labelEl.textContent = slideLabels[n-1] || '';
+  if(n > 1) hintEl.style.opacity = '0';
+
+  // Forward button
+  if(n >= TOTAL){
+    fwdBtn.classList.add('hide');
+    sumBtn.classList.add('show');
+  } else {
+    fwdBtn.classList.remove('hide');
+    sumBtn.classList.remove('show');
+    fwdBtn.textContent = fwdLabels[Math.min(n, fwdLabels.length-1)];
+  }
+}
+
+function deactivate(n){
+  const el = document.getElementById('s'+n);
+  el.classList.remove('in');
+  el.querySelectorAll('.fu').forEach(x => x.classList.remove('go'));
+}
+
+function go(n){
+  if(busy || n < 1 || n > TOTAL) return;
+  busy = true;
+  const transIdx = (cur - 1);
+  runTransition(transIdx, ()=>{
+    if(cur > 0) deactivate(cur);
+    cur = n;
+    activate(cur);
+  });
+  setTimeout(()=>{ busy = false; }, 700);
+}
+
+function next(){ go(cur+1); }
+function prev(){ go(cur-1); }
+
+// INIT
+go(1);
+setTimeout(next, 3300);
+
+// Controls
+document.addEventListener('click', e => {
+  if(e.target.closest('#fwd-btn') || e.target.closest('#summary-btn') || e.target.closest('#modal') || e.target.closest('#summary') || e.target.closest('.btn') || e.target.closest('.steam-cover') || e.target.closest('.jam-cover') || e.target.closest('.art-preview')) return;
+  next();
+});
+document.addEventListener('keydown', e => {
+  if(e.key==='ArrowRight'||e.key===' '){ e.preventDefault(); next(); }
+  if(e.key==='ArrowLeft'){ e.preventDefault(); prev(); }
+  if(e.key==='Escape'){ closeModal(); closeSummary(); }
+});
+let tx=0;
+document.addEventListener('touchstart', e=>{ tx=e.touches[0].clientX; },{passive:true});
+document.addEventListener('touchend', e=>{
+  const dx=tx-e.changedTouches[0].clientX;
+  if(Math.abs(dx)>44){ dx>0?next():prev(); }
+});
+
+fwdBtn.addEventListener('click', e=>{ e.stopPropagation(); next(); });
+
+/* ─── MODAL ─── */
+function openModal(src){
+  document.getElementById('modal-frame').src = src;
+  document.getElementById('modal').classList.add('open');
+}
+function closeModal(){
+  document.getElementById('modal').classList.remove('open');
+  document.getElementById('modal-frame').src = '';
+}
+document.getElementById('modal').addEventListener('click', e=>{
+  if(e.target === document.getElementById('modal')) closeModal();
+});
+
+/* ─── SUMMARY ─── */
+function openSummary(){ document.getElementById('summary').classList.add('open'); }
+function closeSummary(){ document.getElementById('summary').classList.remove('open'); }
+</script>
+</body>
+</html>
